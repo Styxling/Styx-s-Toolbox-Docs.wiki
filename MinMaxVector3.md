@@ -1,0 +1,125 @@
+## MinMaxVector3
+Delivers a dictionary with the minimum size, the maximum size, and a randomly generated Vector3 value based on them:
+```lua
+{
+	min : Vector3,
+	max : Vector3,
+	value : Vector3
+}
+```
+
+# Input Types
+```lua
+{
+	label : string,
+	default : (See below),
+	limits : (See below), -- optional
+	precision : number, -- optional
+	key : string -- optional
+}
+```
+
+# Basic Example
+```lua
+{
+	type = "MinMaxVector3",
+	label = "Leaf size",
+	default = {
+		min = {
+			x = 10,
+			y = 8,
+			z = 10
+		},
+		max = {
+			x = 20,
+			y = 16,
+			z = 20
+		}
+	}
+}
+```
+The delivered response for the above example, presuming the user did not enter any values, would be:
+```lua
+{
+	{
+		min = Vector3.new(10, 8, 10),
+		max = Vector3.new(20, 16, 20),
+		value = Vector3.new() -- Size would be randomly generated based on the min and max values
+	},
+}
+```
+
+# Default Value
+The default value should be a dictionary with the keys "min" and "max" which can equal numbers or dictionaries. Here are some examples:
+```lua
+default = {
+	min = 0,
+	max = 10
+} -- This would make the default minimum value equal to Vector3.new(0, 0, 0) and the maximum value Vector3.new(10, 10, 10)
+```
+```lua
+default = {
+	min = {
+		x = 1,
+		y = 3,
+		z = 20
+	},
+	max = {
+		x = 10,
+		y = 5,
+		z = 21
+	}
+} -- This would make the default minimum value equal to Vector3.new(1, 3, 20) and the maximum value Vector3.new(10, 5, 21)
+```
+These can be mixed. For example, the min value can be a number while the max is a dictionary. If no default is provided, all values will be zero.
+
+# Limits
+The min and max properties of limits can be equal to numbers or dictionaries that place constraints on each axis. These limitations are written exactly like the default value.
+```lua
+limits = {
+	min = {
+		x = 1,
+		y = 2,
+		z = 3
+	},
+	max = {
+		x = 14,
+		y = 15,
+		z = 16
+	}
+}
+```
+```lua
+limits = {
+	min = 0, -- The x, y, and z values will have a minimum possible value of 0
+	max = {
+		x = 14,
+		y = 15,
+		z = 16
+	}
+}
+```
+```lua
+limits = {
+	min = {
+		x = 1,
+		y = 2,
+		z = 3
+	},
+	max = 20 -- The x, y, and z values will have a maximum possible value of 20
+}
+```
+If min or max are dictionaries, you can omit a key to remove the restriction for that axis.
+```lua
+limits = {
+	min = {
+		x = 1,
+		z = 3
+	},
+	max = {
+		x = 14,
+		y = 15
+	}
+}
+```
+In the above example, the Y axis has no lower bound and the Z axis has no upper bound.
