@@ -1,4 +1,3 @@
-# MinMaxVector3
 Delivers a dictionary with the minimum size, the maximum size, and a randomly generated Vector3 value based on them:
 ```lua
 {
