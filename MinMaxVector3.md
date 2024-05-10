@@ -7,7 +7,7 @@ Delivers a dictionary with the minimum size, the maximum size, and a randomly ge
 }
 ```
 
-### Input Types
+## Input Types
 ```lua
 {
 	label : string,
@@ -18,7 +18,7 @@ Delivers a dictionary with the minimum size, the maximum size, and a randomly ge
 }
 ```
 
-### Basic Example
+## Basic Example
 ```lua
 {
 	type = "MinMaxVector3",
@@ -48,7 +48,7 @@ The delivered response for the above example, presuming the user did not enter a
 }
 ```
 
-### Default Value
+## Default Value
 The default value should be a dictionary with the keys "min" and "max" which can equal numbers or dictionaries. Here are some examples:
 ```lua
 default = {
@@ -72,7 +72,7 @@ default = {
 ```
 These can be mixed. For example, the min value can be a number while the max is a dictionary. If no default is provided, all values will be zero.
 
-### Limits
+## Limits
 The min and max properties of limits can be equal to numbers or dictionaries that place constraints on each axis. These limitations are written exactly like the default value.
 ```lua
 limits = {
