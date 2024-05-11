@@ -10,6 +10,7 @@ Delivers a dictionary with the minimum size, the maximum size, and a randomly ge
 ## Input Types
 ```lua
 {
+	type : string,
 	label : string,
 	default : {min : Vector3, max : Vector3},
 	limits : {min : Vector3, max : Vector3}, -- optional
