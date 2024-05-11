@@ -60,27 +60,27 @@ Check each page to know what properties must be provided and what properties are
 
 # Types
 Boolean <br>
-CFrame
-Color
-CustomEnum
-Enum
-FirstSelect
-Instance
-Instances
-Label
-Material
-Message
-MinMax
-MinMaxSlider
-MinMaxVector2
-MinMaxVector3
-MouseClick
-Number
-Part
-Selection
-Slider
-String
-UDim
-UDim2
-Vector2
-Vector3
+CFrame <br>
+Color <br>
+CustomEnum <br>
+Enum <br>
+FirstSelect <br>
+Instance <br>
+Instances <br>
+Label <br>
+Material <br>
+Message <br>
+MinMax <br>
+MinMaxSlider <br>
+MinMaxVector2 <br>
+MinMaxVector3 <br>
+MouseClick <br>
+Number <br>
+Part <br>
+Selection <br>
+Slider <br>
+String <br>
+UDim <br>
+UDim2 <br>
+Vector2 <br>
+Vector3 <br>
