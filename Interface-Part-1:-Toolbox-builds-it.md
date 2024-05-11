@@ -1,0 +1,85 @@
+One of the key features of the toolbox is that it can generate UIs for your tools as needed and pass on data to your functions. In order for the toolbox to know what buttons you need for your tool, you'll need to create a module named "Buttons" and put it inside your tool module. This new module should return a table, the contents of which will follow a very specific format.
+
+## The basics
+For each function you want your tool to have, create a table inside the table being returned. It needs to contain 3 pieces of data: The text to display in the interface, the name of the function in the tool (EX: function module.Go() -> "Go") and a table containing argument information. Each argument type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
+```lua
+{
+	"A Function", "Main", {
+		{
+			type = "Number",
+			label = "Count",
+			default = 3
+		},
+		{
+			type = "Number",
+			label = "AnotherVariable",
+			default = 1
+		},
+	}
+}
+```
+The toolbox would use this information to create a button labeled "A Function" that would take the user to a page containing two properties, "Count" and "AnotherVariable", and a RUN button. When the RUN button is clicked, the function in the associated tool named "Main" would be run. The arguments, in this case, will be passed in the order provided.
+
+## Advanced
+Lets say you have a lot of arguments to pass, and you don't want your functions to look like
+```lua
+function TreeMaker2.Generate(Branches, Height, HeightDecrease, Height_Is_Percent, Rotation, Width, WidthDecrease, Iterations, LeafWidth, LeafSize, Bark, Leaves)
+```
+You may want to consider using keys. In each argument you add for a function in the Buttons module, along with properties such as type and label you can add one named "key" which is equal to a string.
+```lua
+{
+	"A Function", "Main", {
+		{
+			type = "Number",
+			label = "Count",
+			default = 3,
+			key = "count"
+		},
+		{
+			type = "Number",
+			label = "Another Variable",
+			default = 1,
+			key = "another" -- This doesn't have to match the label, but it is recommended you keep them similar.
+		},
+	}
+}
+```
+Now when we run the associated function we send a single argument to it that we'll be calling a packet. The packet for the example about would look like so:
+```lua
+Packet = {
+	count = 3,
+	another = 1
+}
+```
+Note that if ANY arguments have keys, the system will ignore arguments WITHOUT keys.
+Tip: Using custom types can help you keep track of what key/value pairs a packet will contain.
+
+## Argument types
+Check each page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to number-based arguments or setting a maximum length to the string argument. Some argument types will also return single results while others will return a dictionary containing multiple pieces of data, such as CustomEnum and MinMaxVector3, while something like MouseClick changes the trigger for executing the function.
+
+# Types
+Boolean
+CFrame
+Color
+CustomEnum
+Enum
+FirstSelect
+Instance
+Instances
+Label
+Material
+Message
+MinMax
+MinMaxSlider
+MinMaxVector2
+MinMaxVector3
+MouseClick
+Number
+Part
+Selection
+Slider
+String
+UDim
+UDim2
+Vector2
+Vector3
