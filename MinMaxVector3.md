@@ -41,11 +41,9 @@ Delivers a dictionary with the minimum size, the maximum size, and a randomly ge
 The delivered response for the above example, presuming the user did not enter any values, would be:
 ```lua
 {
-	{
-		min = Vector3.new(10, 8, 10),
-		max = Vector3.new(20, 16, 20),
-		value = Vector3.new() -- Size would be randomly generated based on the min and max values
-	},
+	min = Vector3.new(10, 8, 10),
+	max = Vector3.new(20, 16, 20),
+	value = Vector3.new() -- Size would be randomly generated based on the min and max values
 }
 ```
 
