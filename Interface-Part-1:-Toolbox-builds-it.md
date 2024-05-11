@@ -52,13 +52,14 @@ Packet = {
 }
 ```
 Note that if ANY arguments have keys, the system will ignore arguments WITHOUT keys.
+
 Tip: Using custom types can help you keep track of what key/value pairs a packet will contain.
 
 ## Argument types
 Check each page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to number-based arguments or setting a maximum length to the string argument. Some argument types will also return single results while others will return a dictionary containing multiple pieces of data, such as CustomEnum and MinMaxVector3, while something like MouseClick changes the trigger for executing the function.
 
 # Types
-Boolean
+Boolean <br>
 CFrame
 Color
 CustomEnum
