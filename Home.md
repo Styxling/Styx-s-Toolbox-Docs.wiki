@@ -1,7 +1,27 @@
-## Welcome to the docs for Styx's Toolbox!
+## Introduction
 
-This documentation will help you create vital parts of your own tools to be used in the toolbox. 
+This wiki serves to help you create vital parts of your own tools to be used in the toolbox. 
 
 Styx's Toolbox, simply referred to as the toolbox for the rest of the documentation, is a plugin for Roblox studio born out of my very, very cluttered plugin menu. Having made a number of plugins for my own personal use, I became tired of having them taking up space and figured they would work well as a mega plugin that would simply serve as a hub for these custom tools. It quickly snowballed into something much grander, eventually requiring most of its code to be redone from scratch for the sake of clarity, polish, and usefulness.
 
 I'm extremely proud of the toolbox and hope that you'll find creating your own additions to it to be easily done.
+
+## Creating your plugin to house custom tools.
+Open the toolbox in Roblox Studio, navigate to the settings (gear icon in the upper left corner of the main menu) and scroll to the bottom. You'll find a button labeled "Spawn Template" which will create a template plugin and template tool for you. It is important that you use the template as it contains vital code and attributes that the toolbox needs to find your custom content.
+
+Publishing this plugin works the same as publishing any other plugin. Upon publishing, it will automatically be loaded into the toolbox.
+If you don't know how to publish a plugin, [here's a link to the official Roblox guide on it!](https://create.roblox.com/docs/studio/plugins)
+
+## Understanding the structure
+
+Inside your template plugin you'll find two folders: "Tools" which is for storing tools (in the form of ModuleScripts as the top-level object) and "Utils" which stores anything you want your tools to have easy access to.
+
+You'll need a basic idea of the structure of the toolbox so you can access things like the plugin mouse.
+The structure is as follows:
+```
+  Top-Level Plugin Object
+    Utils : Folder
+    Tools : Folder
+    Bindable : BindableEvent
+```
+Your custom tools will be moved into the Tools folder before being run, and the contents of the Utils folder in your tools will be added to the Utils folder. Be mindful of what you name your stuff; the last thing you want is for a util module to share the name with another!
