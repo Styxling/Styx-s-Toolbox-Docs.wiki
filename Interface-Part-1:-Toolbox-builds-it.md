@@ -51,6 +51,10 @@ Packet = {
 	another = 1
 }
 ```
+Now the example function above can look like
+```lua
+function TreeMaker2.Generate(packet)
+```
 Note that if ANY arguments have keys, the system will ignore arguments WITHOUT keys.
 <br>Tip: Using custom types can help you keep track of what key/value pairs a packet will contain.
 
