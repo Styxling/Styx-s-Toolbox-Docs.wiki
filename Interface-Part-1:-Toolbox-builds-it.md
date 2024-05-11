@@ -20,7 +20,7 @@ For each function you want your tool to have, create a table inside the table be
 ```
 The toolbox would use this information to create a button labeled "A Function" that would take the user to a page containing two properties, "Count" and "AnotherVariable", and a RUN button. When the RUN button is clicked, the function in the associated tool named "Main" would be run. The arguments, in this case, will be passed in the order provided.
 
-## Advanced
+## Keys
 Lets say you have a lot of arguments to pass, and you don't want your functions to look like
 ```lua
 function TreeMaker2.Generate(Branches, Height, HeightDecrease, Height_Is_Percent, Rotation, Width, WidthDecrease, Iterations, LeafWidth, LeafSize, Bark, Leaves)
@@ -52,8 +52,19 @@ Packet = {
 }
 ```
 Note that if ANY arguments have keys, the system will ignore arguments WITHOUT keys.
+<br>Tip: Using custom types can help you keep track of what key/value pairs a packet will contain.
 
-Tip: Using custom types can help you keep track of what key/value pairs a packet will contain.
+## runOnChange
+The runOnChange property can be assigned to an argument and allows your tool to receive live updates for certain arguments.
+```lua
+runOnChange : {
+	_function : (any)
+	-- Extra data can be stored here so it can be passed to _function
+}
+```
+When an argument's value is changed (EX: the user changes a number) the function assigned to _function will be executed with two arguments passed:<br>
+- The argument's new value <br>
+- runOnChange
 
 ## Argument types
 Check each page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to number-based arguments or setting a maximum length to the string argument. Some argument types will also return single results while others will return a dictionary containing multiple pieces of data, such as CustomEnum and MinMaxVector3, while something like MouseClick changes the trigger for executing the function.
