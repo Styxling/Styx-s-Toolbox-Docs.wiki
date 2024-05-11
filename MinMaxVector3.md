@@ -11,8 +11,8 @@ Delivers a dictionary with the minimum size, the maximum size, and a randomly ge
 ```lua
 {
 	label : string,
-	default : (See below),
-	limits : (See below), -- optional
+	default : {min : Vector3, max : Vector3},
+	limits : {min : Vector3, max : Vector3}, -- optional
 	precision : number, -- optional
 	key : string -- optional
 }
@@ -56,51 +56,33 @@ default = {
 	max = 10
 } -- This would make the default minimum value equal to Vector3.new(0, 0, 0) and the maximum value Vector3.new(10, 10, 10)
 ```
+The min and max values can also be equal to tables or Vector3 values. If using a table, you can use "x", "y", and "z" as indexes or simply put the numbers in the numerical order you wish them to be in.
 ```lua
 default = {
-	min = {
-		x = 1,
-		y = 3,
-		z = 20
-	},
-	max = {
-		x = 10,
-		y = 5,
-		z = 21
-	}
+	min = Vector3.new(1, 3, 20),
+	max = {10, 3, 20} -- This could also be written as {x=10, y=3, z=20}, but the two methods SHOULD NEVER be mixed.
 } -- This would make the default minimum value equal to Vector3.new(1, 3, 20) and the maximum value Vector3.new(10, 5, 21)
 ```
 These can be mixed. For example, the min value can be a number while the max is a dictionary. If no default is provided, all values will be zero.
+
 
 ## Limits
 The min and max properties of limits can be equal to numbers or dictionaries that place constraints on each axis. These limitations are written exactly like the default value.
 ```lua
 limits = {
-	min = {
-		x = 1,
-		y = 2,
-		z = 3
-	},
-	max = {
-		x = 14,
-		y = 15,
-		z = 16
-	}
+	min = Vector3.new(1, 2, 3),
+	max = Vector3.new(14, 15, 16)
 }
 ```
 ```lua
 limits = {
 	min = 0, -- The x, y, and z values will have a minimum possible value of 0
-	max = {
-		x = 14,
-		y = 15,
-		z = 16
-	}
+	max = Vector3.new(14, 15, 16)
 }
 ```
 ```lua
 limits = {
-	min = {
+	min = { -- This is simply another way you can enter these values.
 		x = 1,
 		y = 2,
 		z = 3
