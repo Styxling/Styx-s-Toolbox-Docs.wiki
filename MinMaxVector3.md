@@ -43,7 +43,7 @@ The delivered response for the above example, presuming the user did not enter a
 {
 	min = Vector3.new(10, 8, 10),
 	max = Vector3.new(20, 16, 20),
-	value = Vector3.new() -- Size would be randomly generated based on the min and max values
+	value = Vector3.new() -- Values would be randomly generated based on the min and max values
 }
 ```
 
