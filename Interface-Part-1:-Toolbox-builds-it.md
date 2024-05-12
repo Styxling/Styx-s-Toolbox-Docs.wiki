@@ -4,7 +4,9 @@ One of the key features of the toolbox is that it can generate UIs for your tool
 For each function you want your tool to have, create a table inside the table being returned. It needs to contain 3 pieces of data: The text to display in the interface, the name of the function in the tool (EX: function module.Go() -> "Go") and a table containing argument information. Each argument type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
 ```lua
 {
-	"A Function", "Main", {
+	label = "A Function", 
+	functionName = "Main", 
+	arguments = {
 		{
 			type = "Number",
 			label = "Count",
@@ -19,6 +21,8 @@ For each function you want your tool to have, create a table inside the table be
 }
 ```
 The toolbox would use this information to create a button labeled "A Function" that would take the user to a page containing two properties, "Count" and "AnotherVariable", and a RUN button. When the RUN button is clicked, the function in the associated tool named "Main" would be run. The arguments, in this case, will be passed in the order provided.
+
+Functions will appear in the UI that they are in your Buttons module.
 
 ## Keys
 Lets say you have a lot of arguments to pass, and you don't want your functions to look like
