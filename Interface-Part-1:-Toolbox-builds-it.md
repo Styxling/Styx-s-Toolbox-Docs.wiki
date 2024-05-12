@@ -62,10 +62,10 @@ Now the example function above can look like
 ```lua
 function TreeMaker2.Generate(packet)
 ```
-Note that if ANY arguments have keys, the system will ignore arguments WITHOUT keys.
+**Note that if ANY arguments have keys, the system will assign numerical indexes for arguments without keys.**
 <br>Tip: Using custom types can help you keep track of what key/value pairs a packet will contain.
 
-### runOnChange
+## runOnChange
 The runOnChange property can be assigned to an argument and allows your tool to receive live updates for certain arguments.
 ```lua
 runOnChange : {
@@ -77,10 +77,9 @@ When an argument's value is changed (EX: the user changes a number) the function
 - The argument's new value <br>
 - runOnChange
 
-## Argument Types
+# Argument Types
 Check each page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to number-based arguments or setting a maximum length to the string argument. Some argument types will also return single results while others will return a dictionary containing multiple pieces of data, such as CustomEnum and MinMaxVector3, while something like MouseClick changes the trigger for executing the function.
 
-### Types
 Boolean <br>
 CFrame <br>
 Color <br>
