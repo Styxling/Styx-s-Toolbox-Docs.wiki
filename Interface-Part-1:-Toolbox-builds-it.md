@@ -78,13 +78,15 @@ Boolean <br>
 CFrame <br>
 Color <br>
 CustomEnum <br>
+Dropdown <br>
 Enum <br>
 FirstSelect <br>
+Header <br>
 Instance <br>
 Instances <br>
 Label <br>
 Material <br>
-Message <br>
+MessageBox <br>
 MinMax <br>
 MinMaxSlider <br>
 MinMaxVector2 <br>
