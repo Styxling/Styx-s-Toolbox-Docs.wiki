@@ -8,9 +8,9 @@ For each function you want your tool to have, create a table inside the table be
 	functionName = "Main", 
 	arguments = {
 		{ -- This table is an argument
-			type = "Number",
-			label = "Count",
-			default = 3
+			type = "Number", -- The type of argument
+			label = "Count", -- What the argument will appear labeled as in the UI
+			default = 3 -- The default value. This is always optional
 		},
 		{ -- This table is another argument
 			type = "Number",
