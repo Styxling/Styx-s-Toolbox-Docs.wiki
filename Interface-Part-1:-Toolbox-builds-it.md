@@ -7,12 +7,12 @@ For each function you want your tool to have, create a table inside the table be
 	label = "A Function", 
 	functionName = "Main", 
 	arguments = {
-		{
+		{ -- This table is an argument
 			type = "Number",
 			label = "Count",
 			default = 3
 		},
-		{
+		{ -- This table is another argument
 			type = "Number",
 			label = "AnotherVariable",
 			default = 1
@@ -23,6 +23,9 @@ For each function you want your tool to have, create a table inside the table be
 The toolbox would use this information to create a button labeled "A Function" that would take the user to a page containing two properties, "Count" and "AnotherVariable", and a RUN button. When the RUN button is clicked, the function in the associated tool named "Main" would be run. The arguments, in this case, will be passed in the order provided.
 
 Functions will appear in the UI that they are in your Buttons module.
+
+# Arguments
+In order for the toolbox to build your UI, it needs to know what data to send to a function. This is where the "arguments" table comes in. **Scroll to the bottom of the page for the list of arguments & their documentation to know what properties they take and how they work.**
 
 ## Keys
 Lets say you have a lot of arguments to pass, and you don't want your functions to look like
@@ -62,7 +65,7 @@ function TreeMaker2.Generate(packet)
 Note that if ANY arguments have keys, the system will ignore arguments WITHOUT keys.
 <br>Tip: Using custom types can help you keep track of what key/value pairs a packet will contain.
 
-## runOnChange
+### runOnChange
 The runOnChange property can be assigned to an argument and allows your tool to receive live updates for certain arguments.
 ```lua
 runOnChange : {
@@ -74,10 +77,10 @@ When an argument's value is changed (EX: the user changes a number) the function
 - The argument's new value <br>
 - runOnChange
 
-## Argument types
+## Argument Types
 Check each page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to number-based arguments or setting a maximum length to the string argument. Some argument types will also return single results while others will return a dictionary containing multiple pieces of data, such as CustomEnum and MinMaxVector3, while something like MouseClick changes the trigger for executing the function.
 
-# Types
+### Types
 Boolean <br>
 CFrame <br>
 Color <br>
