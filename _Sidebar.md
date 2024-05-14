@@ -1,0 +1,5 @@
+[Home](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki)
+[Creating Tools](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Creating-Tools)
+[Interface Part 1: Toolbox builds it](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it)
+[Interface Part 2: You Make It](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-You-Make-It)
+[Bindable Keys](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Bindable-Keys)
