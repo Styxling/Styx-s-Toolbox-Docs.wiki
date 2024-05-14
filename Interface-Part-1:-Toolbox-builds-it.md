@@ -1,6 +1,6 @@
 One of the key features of the toolbox is that it can generate UIs for your tools as needed and pass on data to your functions. In order for the toolbox to know what buttons you need for your tool, you'll need to create a module named "Buttons" and put it inside your tool module. This new module should return a table, the contents of which will follow a very specific format.
 
-## The basics
+# The basics
 For each function you want your tool to have, create a table inside the table being returned. It needs to contain 3 pieces of data: The text to display in the interface, the name of the function in the tool (EX: function module.Go() -> "Go") and a table containing argument information. Each argument type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
 ```lua
 {
