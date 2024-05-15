@@ -18,10 +18,11 @@ Bindable:Invoke("load", KEY : string)
 Bindable:Invoke("load", TABLE : {})
 	-- By sending through a table of strings, such as {"settingName", "anotherSetting"}, this returns a dictionary using these strings as keys whose values are pulled from the plugin settings JSON.
 
-Bindable:Invoke("openColorPicker", COLOR3 : Color3, FUNCTION : (Color3))
+Bindable:Invoke("openColorPicker", COLOR : Color3 | BrickColor, FUNCTION : (Color3))
 	-- Opens the custom color picker for your use. 
 	-- The color passed through is the "default" color that the picker will start on and return if the "cancel" button is pressed, and the function passed is what the picker will execute any time the color is changed, allowing for live updates to whatever you're recoloring. 
 	-- If the color picker is opened while the picker is still open, the color picker will run its cancel function before setting up the new color and function.
+	-- If the COLOR argument is a BrickColor value, the picker will automatically open in BrickColor mode. Note that the value sent to the function will ALWAYS be a Color3 value, however you can easily convert it to a BrickColor value.
 ```
 
 If you wish to run a method of plugin, the string will be one of the methods of plugin and the following arguments the same arguments you want passed to the method.
