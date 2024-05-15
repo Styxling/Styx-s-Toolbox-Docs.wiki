@@ -25,3 +25,9 @@ The structure is as follows:
     Bindable : BindableEvent
 ```
 Your custom tools will be moved into the Tools folder before being run, and the contents of the Utils folder in your tools will be added to the Utils folder. Be mindful of what you name your stuff; the last thing you want is for a util module to share the name with another!
+
+Pages:
+[Creating Tools](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Creating-Tools)
+[Interface Part 1: Toolbox builds it](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it)
+[Interface Part 2: You Make It](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-You-Make-It)
+[Bindable Keys](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Bindable-Keys)
