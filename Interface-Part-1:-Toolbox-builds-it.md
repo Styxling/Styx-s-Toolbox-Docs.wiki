@@ -27,7 +27,7 @@ For each function you want your tool to have, create a table inside the table be
 The toolbox would use this information to create a button labeled "A Function" that would take the user to a page containing two properties, "Count" and "AnotherVariable", and a RUN button. When the RUN button is clicked, the function in the associated tool named "Main" would be run. The arguments, in this case, will be passed in the order provided.
 
 Functions will appear in the UI that they are in your Buttons module.
-
+___
 # Arguments
 In order for the toolbox to build your UI, it needs to know what data to send to a function. This is where the "arguments" table comes in. **Scroll to the bottom of the page for the list of arguments & their documentation to know what properties they take and how they work.**
 
@@ -94,7 +94,7 @@ The runOnChange property can be given to an argument and allows your tool to rec
 runOnChange : (any)
 ```
 When an argument's value is changed (EX: the user changes a number) runOnChange will executed and have the argument's new value sent as the only argument.
-
+___
 # Argument Types
 Check each page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to number-based arguments or setting a maximum length to the string argument. Some argument types will also return single results while others will return a dictionary containing multiple pieces of data, such as CustomEnum and MinMaxVector3, while something like MouseClick changes the trigger for executing functions.
 
