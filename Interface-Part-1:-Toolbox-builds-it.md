@@ -66,8 +66,27 @@ Now the example function above can look like
 ```lua
 function TreeMaker2.Generate(packet)
 ```
-**Note that if ANY arguments have keys, the system will assign numerical indexes for arguments without keys.**
-<br>Tip: Using custom types can help you keep track of what key/value pairs a packet will contain.
+If you want to use true key/value pairs for your arguments rather than using the "key" property, you may do so:
+```lua
+{
+	"A Function", "Main", {
+		count = {
+			type = "Number",
+			label = "Count",
+			default = 3
+		},
+		another = {
+			type = "Number",
+			label = "Another Variable",
+			default = 1
+		},
+	}
+}
+```
+But take care in noting that the system will assign the "key" property based on the key used.
+
+**Note that if ANY arguments have keys, the system will use the packet system. Any arguments without keys will be found via their numerical index.**
+<br>Tip: Using custom lua types can help you keep track of what key/value pairs a packet will contain.
 
 ## runOnChange
 The runOnChange property can be given to an argument and allows your tool to receive live updates for changes made to an argument's value in the UI.
