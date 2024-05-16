@@ -36,37 +36,7 @@ Lets say you have a lot of arguments to pass, and you don't want your functions 
 ```lua
 function TreeMaker2.Generate(Branches, Height, HeightDecrease, Height_Is_Percent, Rotation, Width, WidthDecrease, Iterations, LeafWidth, LeafSize, Bark, Leaves)
 ```
-You may want to consider using keys. In each argument you add for a function in the Buttons module, along with properties such as type and label you can add one named "key" which is equal to a string.
-```lua
-{
-	"A Function", "Main", {
-		{
-			type = "Number",
-			label = "Count",
-			default = 3,
-			key = "count"
-		},
-		{
-			type = "Number",
-			label = "Another Variable",
-			default = 1,
-			key = "another" -- This doesn't have to match the label, but it is recommended you keep them similar.
-		},
-	}
-}
-```
-Now when we run the associated function we send a single argument to it that we'll be calling a packet. The packet for the example about would look like so:
-```lua
-Packet = {
-	count = 3,
-	another = 1
-}
-```
-Now the example function above can look like
-```lua
-function TreeMaker2.Generate(packet)
-```
-If you want to use true key/value pairs for your arguments rather than using the "key" property, you may do so:
+You may want to consider using keys.
 ```lua
 {
 	"A Function", "Main", {
@@ -83,9 +53,19 @@ If you want to use true key/value pairs for your arguments rather than using the
 	}
 }
 ```
-But take care in noting that the system will assign the "key" property based on the key used.
+Now when we run the associated function we send a single argument to it that we'll be calling a packet. The packet for the example about would look like so:
+```lua
+Packet = {
+	count = 3,
+	another = 1
+}
+```
+Now the example function above can look like
+```lua
+function TreeMaker2.Generate(packet)
+```
 
-**Note that if ANY arguments have keys, the system will use the packet system. Any arguments without keys will be found via their numerical index.**
+**Note that if ANY arguments have keys, the toolbox will use the packet system for the function. Any arguments without keys will be found via their numerical index.**
 <br>Tip: Using custom lua types can help you keep track of what key/value pairs a packet will contain.
 
 ## runOnChange
