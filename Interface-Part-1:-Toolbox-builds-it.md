@@ -1,4 +1,8 @@
-One of the key features of the toolbox is that it can generate UIs for your tools as needed and pass on data to your functions. In order for the toolbox to know what buttons you need for your tool, you'll need to create a module named "Buttons" and put it inside your tool module. This new module should return a table, the contents of which will follow a very specific format.
+One of the key features of the toolbox is that it can generate UIs for your tools as needed and pass on data to your functions. There are two ways to tell the toolbox what it needs to build for your interface:<br>
+**1.** The tool (which is just a dictionary of functions) has a key named "Buttons" that is equal to a table containing the instructions.<br>
+**2.** A module named "Buttons" is placed in the tool's module and returns only a table containing the instructions.
+
+The instructions table follows a very specific format which we'll now be going over.
 
 # The basics
 For each function you want your tool to have, create a table inside the table being returned. It needs to contain 3 pieces of data: The text to display in the interface, the name of the function in the tool (EX: function module.Go() -> "Go") and a table containing argument information. Each argument type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
@@ -66,25 +70,19 @@ function TreeMaker2.Generate(packet)
 <br>Tip: Using custom types can help you keep track of what key/value pairs a packet will contain.
 
 ## runOnChange
-The runOnChange property can be assigned to an argument and allows your tool to receive live updates for certain arguments.
+The runOnChange property can be given to an argument and allows your tool to receive live updates for changes made to an argument's value in the UI.
 ```lua
-runOnChange : {
-	_function : (any)
-	-- Extra data can be stored here so it can be passed to _function
-}
+runOnChange : (any)
 ```
-When an argument's value is changed (EX: the user changes a number) the function assigned to _function will be executed with two arguments passed:<br>
-- The argument's new value <br>
-- runOnChange
+When an argument's value is changed (EX: the user changes a number) runOnChange will executed and have the argument's new value sent as the only argument.
 
 # Argument Types
-Check each page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to number-based arguments or setting a maximum length to the string argument. Some argument types will also return single results while others will return a dictionary containing multiple pieces of data, such as CustomEnum and MinMaxVector3, while something like MouseClick changes the trigger for executing the function.
+Check each page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to number-based arguments or setting a maximum length to the string argument. Some argument types will also return single results while others will return a dictionary containing multiple pieces of data, such as CustomEnum and MinMaxVector3, while something like MouseClick changes the trigger for executing functions.
 
 Boolean <br>
 CFrame <br>
 Color <br>
-CustomEnum <br>
-Dropdown <br>
+Dropdown / CustomEnum <br>
 Enum <br>
 FirstSelect <br>
 Header <br>
@@ -92,14 +90,14 @@ Instance <br>
 Instances <br>
 Label <br>
 Material <br>
-MessageBox <br>
+MaterialVariant <br>
 MinMax <br>
 MinMaxSlider <br>
 MinMaxVector2 <br>
 MinMaxVector3 <br>
 MouseClick <br>
 Number <br>
-Part <br>
+Output <br>
 Selection <br>
 Slider <br>
 String <br>
