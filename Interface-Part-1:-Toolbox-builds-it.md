@@ -62,7 +62,7 @@ Packet = {
 	another = 1
 }
 ```
-Now the example function above can look like
+Now the example function from the start of this section can look like
 ```lua
 function TreeMaker2.Generate(packet)
 ```
