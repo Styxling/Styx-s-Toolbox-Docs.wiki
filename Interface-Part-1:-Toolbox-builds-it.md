@@ -31,6 +31,8 @@ ___
 # Arguments
 In order for the toolbox to build your UI, it needs to know what data to send to a function. This is where the "arguments" table comes in. **Scroll to the bottom of the page for the list of arguments & their documentation to know what properties they take and how they work.**
 
+Arguments will be delivered in the order you have them in the "arguments" table _unless_ you use **keys**.
+
 ## Keys
 Lets say you have a lot of arguments to pass, and you don't want your functions to look like
 ```lua
@@ -39,7 +41,9 @@ function TreeMaker2.Generate(Branches, Height, HeightDecrease, Height_Is_Percent
 You may want to consider using keys. Keys are a property of a button that changes how the argument values are passed to your functions.
 ```lua
 {
-	"A Function", "Main", {
+	label = "A Function", 
+	functionName = "Main", 
+	arguments = {
 		{
 			type = "Number",
 			label = "Count",
