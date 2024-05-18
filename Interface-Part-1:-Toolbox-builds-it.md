@@ -1,13 +1,11 @@
-One of the key features of the toolbox is that it can generate UIs for your tools as needed and pass on data to your functions. There are two ways to tell the toolbox what it needs to build for your interface:<br>
-**1.** The tool (which is just a dictionary of functions) has a key named "Buttons" that is equal to a table containing the instructions.<br>
-**2.** A module named "Buttons" is placed in the tool's module and returns only a table containing the instructions.
+One of the key features of the toolbox is that it can generate UIs for your tools as needed and pass on data to your functions. To achieve this, create a tool in the table returned by your module named "GUI". In here is where we'll put
 
 The instructions table follows a very specific format which we'll now be going over.
 
 # The basics
-For each function you want your tool to have, create a table inside the table being returned. It needs to contain 3 pieces of data: The text to display in the interface, the name of the function in the tool (EX: function module.Go() -> "Go") and a table containing argument information. Each argument type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
+For each function you want your tool to have, create a new table inside the GUI table. It needs to contain 3 pieces of data: The text to display in the interface, the name of the function in the tool (EX: function module.Go() -> "Go") and a table containing argument information. Each argument type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
 ```lua
-{
+{ -- This table goes directly into the table named "GUI". The order you put these tables in changes the order they'll appear in the Toolbox's UI.
 	label = "A Function", 
 	functionName = "Main", 
 	arguments = {
@@ -24,9 +22,8 @@ For each function you want your tool to have, create a table inside the table be
 	}
 }
 ```
-The toolbox would use this information to create a button labeled "A Function" that would take the user to a page containing two properties, "Count" and "AnotherVariable", and a RUN button. When the RUN button is clicked, the function in the associated tool named "Main" would be run. The arguments, in this case, will be passed in the order provided.
+The toolbox would use the information in the above example to create a button labeled "A Function" that would take the user to a page containing two properties ("Count" and "AnotherVariable"), and a RUN button. When the RUN button is clicked, the function in the associated tool named "Main" will be run. The arguments, in this case, will be passed in the order provided.
 
-Functions will appear in the UI that they are in your Buttons module.
 ___
 # Arguments
 In order for the toolbox to build your UI, it needs to know what data to send to a function. This is where the "arguments" table comes in. **Scroll to the bottom of the page for the list of arguments & their documentation to know what properties they take and how they work.**
