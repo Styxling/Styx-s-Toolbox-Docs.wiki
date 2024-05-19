@@ -77,3 +77,6 @@ The runOnChange property can be given to an argument and allows your tool to rec
 runOnChange : (any)
 ```
 When an argument's value is changed (EX: the user changes a number) runOnChange will executed and have the argument's new value sent as the only argument.
+
+# Argument Types
+Visit the [Argument Types](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Argument-Types) page to view a list with links to the different argument types you can use in your tool's UI.
