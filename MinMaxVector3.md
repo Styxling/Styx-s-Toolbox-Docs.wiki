@@ -25,16 +25,8 @@ Delivers a dictionary with the minimum size, the maximum size, and a randomly ge
 	type = "MinMaxVector3",
 	label = "Leaf size",
 	default = {
-		min = {
-			x = 10,
-			y = 8,
-			z = 10
-		},
-		max = {
-			x = 20,
-			y = 16,
-			z = 20
-		}
+		min = Vector3.new(10, 8, 10),
+		max = Vector3.new(20, 16, 20)
 	}
 }
 ```
