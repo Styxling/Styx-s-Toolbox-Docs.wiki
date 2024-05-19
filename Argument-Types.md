@@ -16,8 +16,8 @@ Material <br>
 MaterialVariant <br>
 MinMax <br>
 MinMaxSlider <br>
-MinMaxVector2 <br>
-MinMaxVector3 <br>
+[MinMaxVector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector2) <br>
+[MinMaxVector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector3) <br>
 MouseClick <br>
 Number <br>
 Selection <br>
@@ -29,7 +29,7 @@ Vector2 <br>
 Vector3 <br>
 
 ## Cosmetic Types
-Header <br>
+[Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header) <br>
 Label <br>
 Line <br>
 
