@@ -24,10 +24,30 @@ The structure is as follows:
     Tools : Folder
     Bindable : BindableEvent
 ```
-Your custom tools will be moved into the Tools folder before being run, and the contents of the Utils folder in your tools will be added to the Utils folder. Be mindful of what you name your stuff; the last thing you want is for a util module to share the name with another!
+The contents of your plugin's Utils folder will be moved into the toolbox's Utils folder, then your custom tools will be moved into the Tools folder. At that point, the tool modules will be run. Be mindful of what you name your stuff; the last thing you want is for a util module to share the name with another!
 
-Pages:
-[Creating Tools](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Creating-Tools)
-[Interface Part 1: Toolbox builds it](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it)
-[Interface Part 2: You Make It](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-You-Make-It)
-[Bindable Keys](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Bindable-Keys)
+## The Basics of Tools
+First, create a ModuleScript or use the one provided inside the template's "Tools" folder. This will go into your "Tools" folder. This ModuleScript is referred to as a tool.
+
+Your module will need to return a set of functions. **To be crystal clear: these must be FUNCTIONS, not methods.** The toolbox cannot work _directly_ with custom classes.
+
+If your tool doesn't need to be active at all times (EX: your tool does things via you clicking in the workspace, but you'd rather it not do that if you have another tool open) you'll need for your tool to have the following functions:
+```lua
+local tool = {}
+function tool.Activate()
+	-- Does something
+end
+				
+function tool.Deactivate()
+	-- Undoes something
+end
+	
+return tool
+```
+Whenever the toolbox opens your tool (brings up its UI) it will run Activate and when the UI is closed it will run Deactivate. If these functions don't exist, the toolbox simply won't run them, so if you don't have a need for them don't feel inclined to include them.
+
+If you need access to the PluginMouse or want to save user data between sessions, visit the [Bindable Keys](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Bindable-Keys) page.<br>
+If you want access to some useful helper functions and/or want your tool's actions to be recorded to ChangeHistoryService, pay the [The Built-In Util](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/The-built%E2%80%90in-Util) page a visit.
+
+If you want the toolbox to build a UI for your tool, visit [Interface Part 1: Toolbox builds it](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it).<br>
+If you have your own UI, visit [Interface Part 2: You Make It](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-You-Make-It).
