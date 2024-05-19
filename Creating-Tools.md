@@ -49,65 +49,65 @@ script.Parent.Parent.Utils.Main
 ```
 The main function you'll need to know about is the "Record" function.
 ```lua
-Util.GetCFrameFromMouseHit(raycastResult : RaycastResult) : CFrame
+function Util.GetCFrameFromMouseHit(raycastResult : RaycastResult) : CFrame
 	-- Returns a CFrame based on the surface normal of a RaycastResult.
 	-- Useful for placing objects so that their orientation matches that of the surface they're being placed on.
 
-Util.GetNumberFromTextbox(TextBox : TextBox, MinValue : number, MaxValue : number) : number
-	-- Gets a number from a textbox's Text property. If no number is found, it will try to get a number from the
-	-- PlaceholderText property.
-	-- MinValue and MaxValue are each optional.
+function Util.GetPercent(input : number, min : number, max : number) : number
+	-- Returns a clamped number between 0 and 1 that describes how far between the min and max the input is. 
+	-- For example, if input is 10, min is 0, and max is 20, the return value would be 0.5.
+	-- If input is less than min, 0 is returned. If input is greater than max, 1 is returned.
 
-Util.GetPercent(input : number, min : number, max : number) : number
-	-- Input a number between between min and max and figure out how far, in percentage, that number is between the two.
-	-- 0% = min, 100% = max.
-	-- The input is clamped by the min and max values!
-
-Util.MinMaxRandom(Data : {min : number, max : number}) : double
-	-- Accepts a table with the keys min and max. Returns a random double between the two by multiplying both numbers by 1000 then dividing the random number by 1000
-	-- "rand" is a custom type seen below.
-	-- Used by some UIs for cleaner code.
-
-Util._getRotationBetween(u : Vector3, v : Vector3, axis : Vector3) : CFrame
-	-- Companion to Util._getSurfaceCF.
-
-Util._getSurfaceCF(part : BasePart, wnormal : Vector3) : CFrame
-	-- Companion to Util.GetCFrameFromMouseHit. Returns the CFrame of the surface normal.
-
-Util.Highlight(Color : Color3, Adornee : Instance, AutoVanish : boolean) : Highlight?
+function Util.Highlight(Color : Color3, Adornee : Instance, AutoVanish : boolean) : Highlight
 	-- Creates a Highlight object with the given color. Adornee can be nil.
 	-- If AutoVanish is true, the highlight will fade away and be destroyed after 1.5 seconds; intended to be use as a visual effect.
 
-Util.Lerp(A : number, B : number, T : number) : number
+function Util.Lerp(A : number, B : number, T : number) : number
 	-- Lerps between A and B based on T which is a number between 0 and 1.
 	-- https://en.wikipedia.org/wiki/Linear_interpolation
 
-Util.MergeDictionaries(AddTo : {}, AddFrom : {}, canOverWrite : boolean) : {}
-	-- Merges contents from AddFrom into AddTo. if canOverWrite is true, contents in AddTo can be overwritten!
+function Util.MergeDictionaries(AddTo : {}, AddFrom : {}, canOverWrite : boolean) : {}
+	-- Merges contents from AddFrom into AddTo. If canOverWrite is true, contents in AddTo can be overwritten by those in AddFrom.
 	-- Returns AddTo.
 
-Util.MouseHit(mouse : Mouse) : RaycastResult?
-	-- Takes the plugin mouse as an argument. That can be gotten by any module by passing the string "mouse" to
-	-- the BindableFunction named "Bindable" inside the PluginCore script.
+function Util.MinMaxRandom(Data : {min : number, max : number}) : number
+	-- Accepts a dictionary with the keys min and max. Returns a random double between the two.
+
+function Util.MouseHit(mouse : PluginMouse) : RaycastResult?
+	-- Takes the plugin mouse as an argument. That can be gotten by any module by passing the string "mouse" to the BindableFunction named "Bindable" inside the PluginCore script.
 	-- Returns a RaycastResult if a valid RaycastResult is created and the RaycastReult.Instance value is NOT nil.
+	-- Note that this will ignore water.
 
-Util.ScaleModel(model : Instance, scale : number, AutoVanish : boolean)
-	-- Scales a model with math.
+function Util.NewStyxPart(Part : BasePart, CanCollide : boolean) : BasePart
+	-- Clones a given BasePart and sets specific properties to those of Styxling's liking:
+		-- Archivable = true
+		-- CanCollide = CanCollide == true
+		-- CanQuery = true
+		-- CanTouch = false
+		-- Anchored = true
+	-- If no BasePart is provided, one is created.
+	-- Clears attributes on the cloned part.
 
-Util.SelectionBox(Color : Color3, Adornee : Instance, AutoVanish : boolean) : SelectionBox
+function Util.Random(Min : number, Max : number) : number
+	-- Unlike math.random() which returns an integer, this returns a number that can have up to three decimal places.
+
+function Util.Record(name : string, func : Function, ... : any) : any
+	-- Does a ChangeHistoryService recording and wraps the provided function in a pcall before running it. If the toolbox's Unsafe Mode is enabled, the function will NOT be wrapped in a pcall and no recordings will be made to ChangeHistoryService.
+	-- The name is used in the text argument for ChangeHistoryService:TryBeginRecording(string)
+	-- Additional arguments passed will be sent to the provided function as arguments.
+
+function Util.Round(x : number, p : number) : number
+	-- Returns x but rounded based on p. P represents the nearest number divisible by to round to (EX: 10, 1, 0.1, 0.001, 0.0001)
+	-- This means that if p is 0.2 and x is 10.578 it will return 10.6.
+	-- Note that floating point errors may occur.
+
+function Util.ScaleModel(model : Instance, scale : number, scaleNonBaseParts : boolean)
+	-- Scales a model around its origin. If scaleNonBaseParts is true, lights will have their range scaled and SurfaceGuis will have their PixelsPerStud/CanvasSize scaled.
+
+function Util.SelectionBox(Color : Color3, Adornee : Instance, AutoVanish : boolean) : SelectionBox
 	-- Creates a SelectionBox with the given color. Adornee can be nil.
 	-- If AutoVanish is true, the SelectionBox will fade away and be destroyed after 1.5 seconds; intended to be use as a visual effect.
 
-Util.Random(Min : number, Max : number) : double
-	-- Returns a double between the Min and Max arguments.	
-
-Util.Record(name : string, func : Function, ... : any) : any
-	-- Does a ChangeHistoryService recording.
-	-- The string is used in the text argument for ChangeHistoryService:TryBeginRecording(string)
-	-- The provided function will be wrapped in a pcall. The ... represents any arguments you want to pass to the function.
-	-- Note that if the toolbox is in Unsafe Mode, changes will NOT be recorded and the function won't be wrapped in a pcall.
-
-Uril.Round(x : number, p : number)
-	-- Returns x but rounded based on p. P represents the digit place to round to (EX: 10, 1, 0.1, 0.001, 0.0001)
-	-- P can be any number you want; if P were set to 2, x would be rounded to the nearest number divisible by 2.
+function Util.VanishEffect(Object : (Highlight | SelectionBox))
+	-- Makes a Highlight or SelectionBox vanish before it is destroyed.
 ```
