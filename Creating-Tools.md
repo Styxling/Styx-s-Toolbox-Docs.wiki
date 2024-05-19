@@ -20,5 +20,5 @@ return tool
 ```
 Whenever the toolbox opens your tool (brings up its UI) it will run Activate and when the UI is closed it will run Deactivate. If these functions don't exist, the toolbox simply won't run them, so if you don't have a need for them don't feel inclined to include them.
 
-[Bindable Keys](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Bindable-Keys)
+[Bindable Keys](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Bindable-Keys)<br>
 [The Built-In Util](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/The-built%E2%80%90in-Util)
