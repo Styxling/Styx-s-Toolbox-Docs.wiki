@@ -1,4 +1,4 @@
-The BindableFunction can return and/or execute a number of useful functions for your tools. When invoking the bindable, the first argument passed will ALWAYS be a string which tells the PluginCore script what to do.
+The BindableFunction can return and/or execute a number of useful functions for your tools, giving your tools the same abilities as the top-level plugin script. When invoking the bindable, the first argument passed will ALWAYS be a string which tells the PluginCore script what to do.
 
 [It is highly advised that you familiarize yourself with the plugin class.](https://create.roblox.com/docs/reference/engine/classes/Plugin)
 
