@@ -77,33 +77,3 @@ The runOnChange property can be given to an argument and allows your tool to rec
 runOnChange : (any)
 ```
 When an argument's value is changed (EX: the user changes a number) runOnChange will executed and have the argument's new value sent as the only argument.
-___
-# Argument Types
-Check each page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to number-based arguments or setting a maximum length to the string argument. Some argument types will also return single results while others will return a dictionary containing multiple pieces of data, such as CustomEnum and MinMaxVector3, while something like MouseClick changes the trigger for executing functions.
-
-Boolean <br>
-CFrame <br>
-Color <br>
-Dropdown / CustomEnum <br>
-Enum <br>
-FirstSelect <br>
-Header <br>
-Instance <br>
-Instances <br>
-Label <br>
-Material <br>
-MaterialVariant <br>
-MinMax <br>
-MinMaxSlider <br>
-MinMaxVector2 <br>
-MinMaxVector3 <br>
-MouseClick <br>
-Number <br>
-Output <br>
-Selection <br>
-Slider <br>
-String <br>
-UDim <br>
-UDim2 <br>
-Vector2 <br>
-Vector3 <br>
