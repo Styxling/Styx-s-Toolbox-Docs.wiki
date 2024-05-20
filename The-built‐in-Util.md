@@ -6,7 +6,7 @@ script.Parent.Parent.Utils.Main
 ```
 The main function you'll need to know about is the "Record" function.
 ```lua
-function Util.GetCFrameFromMouseHit(raycastResult : RaycastResult) : CFrame
+function Util.GetCFrameFromRaycastResult(raycastResult : RaycastResult) : CFrame
 	-- Returns a CFrame based on the surface normal of a RaycastResult.
 	-- Useful for placing objects so that their orientation matches that of the surface they're being placed on.
 
@@ -30,10 +30,10 @@ function Util.MergeDictionaries(AddTo : {}, AddFrom : {}, canOverWrite : boolean
 function Util.MinMaxRandom(Data : {min : number, max : number}) : number
 	-- Accepts a dictionary with the keys min and max. Returns a random double between the two.
 
-function Util.MouseHit(mouse : PluginMouse) : RaycastResult?
+function Util.MouseHit(mouse : PluginMouse, dontIgnoreWater : boolean) : RaycastResult?
 	-- Takes the plugin mouse as an argument. That can be gotten by any module by passing the string "mouse" to the BindableFunction named "Bindable" inside the PluginCore script.
 	-- Returns a RaycastResult if a valid RaycastResult is created and the RaycastReult.Instance value is NOT nil.
-	-- Note that this will ignore water.
+	-- Note that this will ignore water unless dontIgnoreWater is true.
 
 function Util.NewStyxPart(Part : BasePart, CanCollide : boolean) : BasePart
 	-- Clones a given BasePart and sets specific properties to those of Styxling's liking:
