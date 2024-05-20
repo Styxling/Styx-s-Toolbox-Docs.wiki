@@ -39,7 +39,7 @@ If you don't want the default run button, you may remove it by adding the noRunB
 ```
 ___
 # Arguments
-In order for the toolbox to build your UI, it needs to know what data to send to a function. This is where the "arguments" table comes in. **Scroll to the bottom of the page for the list of arguments & their documentation to know what properties they take and how they work.**
+In order for the toolbox to build your UI, it needs to know what data to send to a function. This is where the "arguments" table comes in. [You can find a list of argument types and their documentation by clicking here.](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Argument-Types)
 
 Arguments will be delivered in the order you have them in the "arguments" table _unless_ you use **keys**.
 
