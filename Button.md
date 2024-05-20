@@ -25,7 +25,7 @@ Does not deliver anything and instead serves to expand functionality of your too
 Pressing the button in the UI would cause "Something Funny!" to be printed in the output.
 
 ## _function
-The function executed when the button is pressed. If you wish for it to execute a function in your tool while still having all the argument data sent to the function set _function to be a string of the function's name.
+The function executed when the button is pressed. If you wish for it to execute a function in your tool while still having all the argument data sent along, set _function to a string of the function's name.
 ```lua
 -- Let's say I want this function to be what the button runs
 function Tool.Run(argument : string)
