@@ -21,6 +21,7 @@ Does not deliver anything and instead serves to expand functionality of your too
 		print('Something Funny!') -- Please laugh my sense of humor is all I have left
 	end
 }
+```
 Pressing the button in the UI would cause "Something Funny!" to be printed in the output.
 
 ## _function
