@@ -24,6 +24,19 @@ For each function you want your tool to have, create a new table inside the GUI 
 ```
 The toolbox would use the information in the above example to create a button labeled "A Function" that would take the user to a page containing two properties ("Count" and "AnotherVariable"), and a RUN button. When the RUN button is clicked, the function in the associated tool named "Main" will be run. The arguments, in this case, will be passed in the order provided.
 
+## Removing the run button.
+If you don't want the default run button, you may remove it by adding the noRunButton property and setting it to true. Note that if you have a MouseClick argument type in your arguments then the run button will be hidden anyway as the system will instead run the function when the user clicks their mouse. For more info on why you may wish to omit the run button, visit the Button argument page linked on the page listing arguments. ->
+
+```lua
+{
+	label = "A Function", 
+	functionName = "Main",
+	noRunButton = true,
+	arguments = {
+	-- Input arguments here
+	}
+}
+```
 ___
 # Arguments
 In order for the toolbox to build your UI, it needs to know what data to send to a function. This is where the "arguments" table comes in. **Scroll to the bottom of the page for the list of arguments & their documentation to know what properties they take and how they work.**
