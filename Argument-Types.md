@@ -4,24 +4,23 @@ Check each page to know what properties must be provided and what properties are
 Some argument types will return single results while others will return a dictionary containing multiple pieces of data, such as Dropdown and MinMaxVector3, while something like MouseClick changes the trigger for executing functions.
 
 ## Main Types
-Boolean <br>
-CFrame <br>
+[Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean) <br>
+BrickColor <br>
+[CFrame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CFrame) <br>
 Color <br>
 Dropdown / CustomEnum <br>
 Enum <br>
-FirstSelect <br>
-Instance <br>
-Instances <br>
+[Instances](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances) <br>
 Material <br>
 MaterialVariant <br>
-MinMax <br>
-MinMaxSlider <br>
+[MinMax](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMax) <br>
+[MinMaxSlider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxSlider) <br>
 [MinMaxVector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector2) <br>
 [MinMaxVector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector3) <br>
 MouseClick <br>
-Number <br>
-Selection <br>
-Slider <br>
+[Number](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Number) <br>
+[Selection](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection) <br>
+[Slider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Slider) <br>
 String <br>
 UDim <br>
 UDim2 <br>
