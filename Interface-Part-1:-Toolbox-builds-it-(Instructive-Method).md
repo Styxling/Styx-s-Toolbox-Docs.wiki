@@ -45,7 +45,7 @@ Check each argument type's page to know what properties must be provided and wha
 
 Some argument types will return single results while others will return a dictionary containing multiple pieces of data, such as Dropdown and MinMaxVector3, while something like MouseClick changes the trigger for executing functions. Some argument types return nothing at all and are therefor considered cosmetic arguments.
 
-## Main Types
+### Main Types
 [Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean) <br>
 BrickColor <br>
 [CFrame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CFrame) <br>
@@ -69,12 +69,12 @@ UDim2 <br>
 Vector2 <br>
 Vector3 <br>
 
-## Cosmetic Types
+### Cosmetic Types
 [Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header) <br>
 Label <br>
 Line <br>
 
-## Other Types
+### Other Types
 Button <br>
 Output <br>
 
@@ -121,9 +121,9 @@ function TreeMaker2.Generate(packet)
 **Note that if ANY arguments have keys, the toolbox will use the packet system for the function. Any arguments without keys will be found via their numerical index.**
 <br>Tip: Using custom lua types can help you keep track of what key/value pairs a packet will contain.
 
-## runOnChange
-The runOnChange property can be given to an argument and allows your tool to receive live updates for changes made to an argument's value in the UI.
+## onChange
+The onChange property can be given to an argument and allows your tool to receive live updates for changes made to an argument's value in the UI.
 ```lua
-runOnChange : (any)
+onChange: (any)
 ```
-When an argument's value is changed (EX: the user changes a number) runOnChange will executed and have the argument's new value sent as the only argument.
+When an argument's value is changed (EX: the user changes a number) onChange will executed and have the argument's new value and the argument's name sent as arguments.
