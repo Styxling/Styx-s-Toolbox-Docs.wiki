@@ -39,7 +39,44 @@ If you don't want the default run button, you may remove it by adding the noRunB
 ```
 ___
 # Arguments
-In order for the toolbox to build your UI, it needs to know what data to send to a function. This is where the "arguments" table comes in. You can find a list of argument types and their documentation at the bottom of this page.
+In order for the toolbox to build your UI, it needs to know what data to send to a function. This is where the "arguments" table comes in.
+
+Check each argument type's page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to many number-based types or setting a maximum length to the string argument. 
+
+Some argument types will return single results while others will return a dictionary containing multiple pieces of data, such as Dropdown and MinMaxVector3, while something like MouseClick changes the trigger for executing functions. Some argument types return nothing at all and are therefor considered cosmetic arguments.
+
+## Main Types
+[Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean) <br>
+BrickColor <br>
+[CFrame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CFrame) <br>
+Color <br>
+Dropdown / CustomEnum <br>
+Enum <br>
+[Instances](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances) <br>
+Material <br>
+MaterialVariant <br>
+[MinMax](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMax) <br>
+[MinMaxSlider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxSlider) <br>
+[MinMaxVector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector2) <br>
+[MinMaxVector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector3) <br>
+MouseClick <br>
+[Number](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Number) <br>
+[Selection](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection) <br>
+[Slider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Slider) <br>
+String <br>
+UDim <br>
+UDim2 <br>
+Vector2 <br>
+Vector3 <br>
+
+## Cosmetic Types
+[Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header) <br>
+Label <br>
+Line <br>
+
+## Other Types
+Button <br>
+Output <br>
 
 Arguments will be delivered in the order you have them in the "arguments" table _unless_ you use **keys**.
 
@@ -90,43 +127,3 @@ The runOnChange property can be given to an argument and allows your tool to rec
 runOnChange : (any)
 ```
 When an argument's value is changed (EX: the user changes a number) runOnChange will executed and have the argument's new value sent as the only argument.
-
-# Argument Types
-Check each page to know what properties must be provided and what properties are optional. There's a lot you can do with these arguments, such as setting limits to many number-based types or setting a maximum length to the string argument. 
-
-Some argument types will return single results while others will return a dictionary containing multiple pieces of data, such as Dropdown and MinMaxVector3, while something like MouseClick changes the trigger for executing functions.
-
-This part of the documentation only applies if you're having the toolbox build you a UI based on instructions. If you want to have more control over the UI and access to some additional functionality at the cost of needing to do things more manually, you'll want to visit Argument Types (Constructive)
-
-## Main Types
-[Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean) <br>
-BrickColor <br>
-[CFrame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CFrame) <br>
-Color <br>
-Dropdown / CustomEnum <br>
-Enum <br>
-[Instances](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances) <br>
-Material <br>
-MaterialVariant <br>
-[MinMax](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMax) <br>
-[MinMaxSlider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxSlider) <br>
-[MinMaxVector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector2) <br>
-[MinMaxVector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector3) <br>
-MouseClick <br>
-[Number](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Number) <br>
-[Selection](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection) <br>
-[Slider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Slider) <br>
-String <br>
-UDim <br>
-UDim2 <br>
-Vector2 <br>
-Vector3 <br>
-
-## Cosmetic Types
-[Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header) <br>
-Label <br>
-Line <br>
-
-## Other Types
-Button <br>
-Output <br>
