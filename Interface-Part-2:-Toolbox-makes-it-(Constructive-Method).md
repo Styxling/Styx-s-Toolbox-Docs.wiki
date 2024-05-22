@@ -1,0 +1,96 @@
+If you want finer control over the UI the toolbox creates for you, such as the ability to set up multiple listeners for argument value changes or the ability to set the argument value from your tool, you'll want to go with the Constructive Method. Unlike the Instructive Method, this one is more involved.
+
+# Creating the UI
+To create a GUI for your tool (including the buttons on the main menu) you'll first need to require the module named Interface found in the root folder of the plugin. From there, you'll need to use the "new" constructor to create the UI:
+```lua
+Interface.new(module : ModuleScript) -- The module argument must be the module that is your tool.
+```
+With a new interface created, you now can begin creating pages.
+
+# Creating pages
+A page is where arguments are shown as editable properties. Pages are intended for use with a single function, however there are certainly cases where it makes sense for multiple functions to be run from a single page.
+
+```lua
+Interface:addPage(name : string, _function : string | (any) -> nil)
+```
+Creates a new Page class of the given name. The _function can be a string (representing a function returned by your tool) or a function. If nothing is provided for the _function argument, no RUN button will be added. Though that may seem like a bad thing, the Button argument type exists to fill a similar purpose, allowing you to have multiple functions tied to a page.
+
+```lua
+Interface:getPage(name : string)
+```
+Returns a Page class of the given name if one exists.
+
+```lua
+Builder:RunFunction(_function : string, ...)
+```
+Runs a function of the following name in your tool. The ... will be passed on to the function.
+
+# Page class methods
+```lua
+Page:GetArgument(name : string)
+```
+Returns an argument with the given name if one exists. To be clear: this is not for getting argument types but rather an argument you created with one of the argument creation methods seen below.
+
+```lua
+Page:GetPacket(args : {[string] : any})
+```
+Generates a packet which is a dictionary where the values are taken from arguments you've created and provided to the method.
+```lua
+local packet = Page:GetPacket({
+name = NameArgument, -- NameArgument is a variable equal to the return value from running Page:String()
+color = ColorArgument -- ColorArgument is a variable equal to the return value from running Page:Color()
+})
+
+-- The above would return something like
+{
+	name = "Some text",
+	color = Color3.new(1, 1, 1)
+}
+```
+If you'd rather have the values numerically indexed, you can do that as well:
+```lua
+local packet = Page:GetPacket({
+NameArgument, -- NameArgument is a variable equal to the return value from running Page:String()
+ColorArgument -- ColorArgument is a variable equal to the return value from running Page:Color()
+})
+
+-- The above would return something like
+{
+	[1] = "Some text",
+	[2] = Color3.new(1, 1, 1)
+}
+```
+
+# Adding arguments to pages (Page class methods continued)
+## Main Types
+Boolean <br>
+BrickColor <br>
+CFrame <br>
+Color <br>
+Dropdown / CustomEnum <br>
+Enum <br>
+Instances <br>
+Material <br>
+MaterialVariant <br>
+MinMax <br>
+MinMaxSlider <br>
+MinMaxVector2 <br>
+MinMaxVector3 <br>
+MouseClick <br>
+Number< br>
+Selection <br>
+Slider <br>
+String <br>
+UDim <br>
+UDim2 <br>
+Vector2 <br>
+Vector3 <br>
+
+## Cosmetic Types
+Header <br>
+Label <br>
+Line <br>
+
+## Other Types
+Button <br>
+Output <br>
