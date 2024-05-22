@@ -3,6 +3,8 @@ Check each page to know what properties must be provided and what properties are
 
 Some argument types will return single results while others will return a dictionary containing multiple pieces of data, such as Dropdown and MinMaxVector3, while something like MouseClick changes the trigger for executing functions.
 
+This part of the documentation only applies if you're having the toolbox build you a UI based on instructions. If you want to have more control over the UI and access to some additional functionality at the cost of needing to do things more manually, you'll want to visit Argument Types (Constructive)
+
 ## Main Types
 [Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean) <br>
 BrickColor <br>
