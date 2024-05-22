@@ -1,6 +1,6 @@
-One of the key features of the toolbox is that it can generate UIs for your tools as needed and pass on data to your functions. To achieve this, create a tool in the table returned by your module named "GUI". In here is where we'll put
+One of the key features of the toolbox is its built-in interface and ability to construct an interface for your tools. Of the two methods to achieve this, the Instructive Method is fairly simple at the cost of allowing less control over the interface after it has been generated.
 
-The instructions table follows a very specific format which we'll now be going over.
+To start, create a table inside the value returned by your module named "GUI". In here is where we'll put the instructions. The contents of this table must follow a very specific format which we'll now be going over.
 
 # The basics
 For each function you want your tool to have, create a new table inside the GUI table. It needs to contain 3 pieces of data: The text to display in the interface, the name of the function in the tool (EX: function module.Main() -> "Main") and a table containing argument information. Each argument type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
@@ -92,4 +92,4 @@ runOnChange : (any)
 When an argument's value is changed (EX: the user changes a number) runOnChange will executed and have the argument's new value sent as the only argument.
 
 # Argument Types
-Visit the [Argument Types](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Argument-Types) page to view a list with links to the different argument types you can use in your tool's UI.
+Visit the [Argument Types (Instructive)](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Argument-Types-(Instructive)) page to view a list with links to the different argument types you can use in your tool's UI.
