@@ -4,9 +4,10 @@ Delivers an array of instances that are grabbed from the player's current select
 ```lua
 {
 	type : string,
-	maxItems : number, -- Optional; if not included, there is no limit to the number of items in the array.
-	whitelist : {string}, -- Optional
-	blacklist : {string} -- Optional
+	label : string, -- optional
+	maxItems : number, -- optional; if not included, there is no limit to the number of items in the array.
+	whitelist : {string}, -- optional
+	blacklist : {string} -- optional
 }
 ```
 Note that you cannot use a whitelist and a blacklist at the same time. If both are given, only the whitelist will be used.
