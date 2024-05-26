@@ -5,7 +5,7 @@ Delivers a Vector2.
 {
 	type : string,
 	label : string,
-	default : Vector2,
+	default : Vector2, -- Anything not provided is replaced with a 0.
 	limits : {min : Vector2, max : Vector2}, -- optional
 	precision : number, -- optional
 	key : string -- optional
