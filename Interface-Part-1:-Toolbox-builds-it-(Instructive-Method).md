@@ -53,30 +53,30 @@ Color <br>
 Dropdown / CustomEnum <br>
 Enum <br>
 [Instances](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)) <br>
-Material <br>
+[Material](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Material-(Instructive)) <br>
 MaterialVariant <br>
 [MinMax](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMax-(Instructive)) <br>
 [MinMaxSlider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxSlider-(Instructive)) <br>
 [MinMaxVector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector2-(Instructive)) <br>
 [MinMaxVector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector3-(Instructive)) <br>
-[MouseClick](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MouseClick-(Instructive))) <br>
+[MouseClick](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MouseClick-(Instructive)) <br>
 [Number](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Number-(Instructive)) <br>
 [Selection](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection-(Instructive)) <br>
 [Slider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Slider-(Instructive)) <br>
-String <br>
-UDim <br>
-UDim2 <br>
-Vector2 <br>
-Vector3 <br>
+[String](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/String-(Instructive)) <br>
+[UDim](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/UDim-(Instructive)) <br>
+[UDim2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/UDim2-(Instructive)) <br>
+[Vector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Vector2-(Instructive)) <br>
+[Vector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Vector3-(Instructive)) <br>
 
 ### Cosmetic Types
 [Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header-(Instructive)) <br>
-Label <br>
+[Label](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Label-(Instructive)) <br>
 Line <br>
 
 ### Other Types
-Button <br>
-Output <br>
+[Button](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Button-(Instructive)) <br>
+[Output](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Output-(Instructive)) <br>
 
 Arguments will be delivered in the order you have them in the "arguments" table _unless_ you use **keys**.
 
@@ -122,8 +122,10 @@ function TreeMaker2.Generate(packet)
 <br>Tip: Using custom lua types can help you keep track of what key/value pairs a packet will contain.
 
 ## onChange
-The onChange property can be given to an argument and allows your tool to receive live updates for changes made to an argument's value in the UI.
+The onChange property can be given to an argument and allows your tool to receive live updates for changes made to an argument's value in the UI. For example:
 ```lua
-onChange: (any)
+onChange = function(value, label)
+	print(value)
+end
 ```
 When an argument's value is changed (EX: the user changes a number) onChange will executed and have the argument's new value and the argument's name sent as arguments.
