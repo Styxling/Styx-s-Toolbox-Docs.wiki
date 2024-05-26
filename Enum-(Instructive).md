@@ -7,7 +7,7 @@ Creates a dropdown UI containing all EnumItems in a given Enum type. If you wish
 {
 	type : string,
 	enum : Enum,
-	default : EnumItem | string, -- If blank, defaults to the first item in the table returned by the GetEnumItems() method of Enum types.
+	default : EnumItem | string,  -- If no default value is provided, the value defaults to the first item in the table returned by the GetEnumItems() method of Enum types.
 	key : string -- optional
 }
 ```
