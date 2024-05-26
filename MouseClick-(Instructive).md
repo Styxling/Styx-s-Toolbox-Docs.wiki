@@ -22,7 +22,7 @@ If this argument type is used, the button to access the argument value input scr
 ## Basic Example
 ```lua
 {
-	type = "MouseHit",
+	type = "MouseClick",
 	label = "Leaf size",
 }
 ```
