@@ -24,8 +24,8 @@ Delivers a string.
 The min and max properties of limits constrain the length of the input. These limitations are written like so:
 ```lua
 limits = {
-	min = 0, -- Note that this cannot be less than 0; attempting to set it to something negative will result in it being corrected to 0
-	max = 10
+	min = 4, -- Note that this cannot be less than 0; attempting to set it to something negative will result in it being corrected to 0
+	max = 200
 }
 ```
 You are allowed to omit "min" or "max" if you wish there to be no constraint in that direction, so to speak:
