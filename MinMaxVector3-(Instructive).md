@@ -58,7 +58,7 @@ These can be mixed. For example, the min value can be a number while the max is 
 
 
 ## Limits
-The min and max properties of limits can be equal to numbers or dictionaries that place constraints on each axis. These limitations are written exactly like the default value.
+The min and max values can also be equal to tables, or Vector3 values. If using a table, you can use "x", "y", and "z" as indexes or simply put the numbers in the numerical order you wish them to be in.
 ```lua
 limits = {
 	min = Vector3.new(1, 2, 3),
