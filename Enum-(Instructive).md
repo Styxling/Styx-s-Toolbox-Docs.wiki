@@ -1,6 +1,6 @@
 Returns an EnumItem.
 
-Creates a dropdown UI containing all EnumItems in a given Enum type.
+Creates a dropdown UI containing all EnumItems in a given Enum type. If you wish to constrict the options, consider using a Dropdown argument type and then converting the return value into an EnumItem.
 
 ## Input Types
 ```lua
