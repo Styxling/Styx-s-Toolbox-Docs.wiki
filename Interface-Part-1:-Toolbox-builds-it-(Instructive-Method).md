@@ -46,23 +46,23 @@ Check each argument type's page to know what properties must be provided and wha
 Some argument types will return single results while others will return a dictionary containing multiple pieces of data, such as Dropdown and MinMaxVector3, while something like MouseClick changes the trigger for executing functions. Some argument types return nothing at all and are therefor considered cosmetic arguments.
 
 ### Main Types
-[Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean) <br>
+[Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean-(Instructive)) <br>
 BrickColor <br>
-[CFrame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CFrame) <br>
+[CFrame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CFrame-(Instructive)) <br>
 Color <br>
 Dropdown / CustomEnum <br>
 Enum <br>
-[Instances](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances) <br>
+[Instances](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)) <br>
 Material <br>
 MaterialVariant <br>
-[MinMax](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMax) <br>
-[MinMaxSlider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxSlider) <br>
-[MinMaxVector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector2) <br>
-[MinMaxVector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector3) <br>
-MouseClick <br>
-[Number](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Number) <br>
-[Selection](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection) <br>
-[Slider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Slider) <br>
+[MinMax](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMax-(Instructive)) <br>
+[MinMaxSlider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxSlider-(Instructive)) <br>
+[MinMaxVector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector2-(Instructive)) <br>
+[MinMaxVector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector3-(Instructive)) <br>
+[MouseClick](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MouseClick-(Instructive))) <br>
+[Number](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Number-(Instructive)) <br>
+[Selection](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection-(Instructive)) <br>
+[Slider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Slider-(Instructive)) <br>
 String <br>
 UDim <br>
 UDim2 <br>
@@ -70,7 +70,7 @@ Vector2 <br>
 Vector3 <br>
 
 ### Cosmetic Types
-[Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header) <br>
+[Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header-(Instructive)) <br>
 Label <br>
 Line <br>
 
