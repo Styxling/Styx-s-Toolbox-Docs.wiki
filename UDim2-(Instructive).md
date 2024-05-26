@@ -5,7 +5,7 @@ Delivers a UDim2.
 {
 	type : string,
 	label : string,
-	default : Vector3,
+	default : UDim2,
 	limits : {min : UDim2, max : UDim2}, -- optional
 	precision : number, -- optional
 	key : string -- optional
