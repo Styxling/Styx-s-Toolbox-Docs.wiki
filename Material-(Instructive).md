@@ -1,4 +1,4 @@
-Creates an Enum argument type, setting the Enum argument type's "enum" property to Enum.Material.
+Creates an [Enum argument type](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Enum-(Instructive)), setting the Enum argument type's "enum" property to Enum.Material.
 
 ## Input Types
 ```lua
