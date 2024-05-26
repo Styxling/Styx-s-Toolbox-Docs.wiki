@@ -12,7 +12,7 @@ Value is equal to the string provided and Id refers to the string's placement in
 {
 	type : string,
 	values : {string},
-	default : string | number, -- If blank, defaults to the first item in the values table.
+	default : string | number, -- If no default value is provided, the value defaults to the first item in the values table.
 	key : string -- optional
 }
 ```
