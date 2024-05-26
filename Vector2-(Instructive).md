@@ -1,7 +1,5 @@
 Delivers a Vector2.
 
-```
-
 ## Input Types
 ```lua
 {
