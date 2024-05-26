@@ -5,7 +5,7 @@ Delivers a number.
 {
 	type : string,
 	label : string,
-	default : number,
+	default : number, -- If no default is provided, this will be set to 0.
 	limits : {min : number, max : number},
 	precision : number, -- optional
 	key : string -- optional
