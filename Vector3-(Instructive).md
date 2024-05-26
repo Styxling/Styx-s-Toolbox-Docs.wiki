@@ -5,7 +5,7 @@ Delivers a Vector3.
 {
 	type : string,
 	label : string,
-	default : Vector3,
+	default : Vector3, -- Anything not provided is replaced with a 0.
 	limits : {min : Vector3, max : Vector3}, -- optional
 	precision : number, -- optional
 	key : string -- optional
