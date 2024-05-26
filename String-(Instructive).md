@@ -5,7 +5,7 @@ Delivers a string.
 {
 	type : string,
 	label : string,
-	default : string,
+	default : string, -- Defaults to a blank string if no default value is provided.
 	limits : {min : number, max : number}, -- optional
 	key : string -- optional
 }
@@ -21,7 +21,7 @@ Delivers a string.
 ```
 
 ## Limits
-The min and max properties of limits constrain the length of the input. If the user attempts to input a value less than the minimum, the system will replace their input with the last valid input. If the user attempts to input a value above the maximum, it will get cut off until it is the same length as the maximum. The limitations are written like so:
+The min and max properties of limits constrain the length of the input. If the user attempts to input a value less than the minimum, the system will replace their input with the last valid input. If the user attempts to input a value above the maximum, it will get cut off at the same length as the maximum. The limitations are written like so:
 ```lua
 limits = {
 	min = 4, -- Note that this cannot be less than 0; attempting to set it to something negative will result in it being corrected to 0
