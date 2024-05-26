@@ -12,7 +12,7 @@ Delivers a dictionary with the minimum size, the maximum size, and a randomly ge
 {
 	type : string,
 	label : string,
-	default : {min : Vector3, max : Vector3},
+	default : {min : Vector3, max : Vector3}, -- If a default value is missing, the value will default to 0. 
 	limits : {min : Vector3, max : Vector3}, -- optional
 	precision : number, -- optional
 	key : string -- optional
