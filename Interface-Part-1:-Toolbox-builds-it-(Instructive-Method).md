@@ -47,14 +47,14 @@ Some argument types will return single results while others will return a dictio
 
 ### Main Types
 [Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean-(Instructive)) <br>
-BrickColor <br>
+[BrickColor](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/BrickColor-(Instructive)) <br>
 [CFrame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CFrame-(Instructive)) <br>
-Color <br>
-Dropdown / CustomEnum <br>
-Enum <br>
+[Color](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Color-(Instructive)) <br>
+[Dropdown / CustomEnum](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Dropdown---CustomEnum-(Instructive)) <br>
+[Enum](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Enum-(Instructive)) <br>
 [Instances](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)) <br>
 [Material](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Material-(Instructive)) <br>
-MaterialVariant <br>
+[MaterialVariant](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MaterialVariant-(Instructive)) <br>
 [MinMax](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMax-(Instructive)) <br>
 [MinMaxSlider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxSlider-(Instructive)) <br>
 [MinMaxVector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector2-(Instructive)) <br>
@@ -72,7 +72,7 @@ MaterialVariant <br>
 ### Cosmetic Types
 [Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header-(Instructive)) <br>
 [Label](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Label-(Instructive)) <br>
-Line <br>
+[Line](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Line-(Instructive)) <br>
 
 ### Other Types
 [Button](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Button-(Instructive)) <br>
