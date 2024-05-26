@@ -47,7 +47,7 @@ default = {
 	max = 10
 } -- This would make the default minimum value equal to Vector2.new(0, 0) and the maximum value Vector2.new(10, 10)
 ```
-The min and max values can also be equal to tables or Vector2 values. If using a table, you can use "x", "y", and "z" as indexes or simply put the numbers in the numerical order you wish them to be in.
+The min and max values can also be equal to tables, or Vector2 values. If using a table, you can use "x" and "y" as indexes or simply put the numbers in the numerical order you wish them to be in.
 ```lua
 default = {
 	min = Vector2.new(1, 3),
