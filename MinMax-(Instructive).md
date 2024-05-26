@@ -12,7 +12,7 @@ Delivers a dictionary with the minimum value, the maximum value, and a randomly 
 {
 	type : string,
 	label : string,
-	default : {min : number, max : number},
+	default : {min : number, max : number} | number, -- Values not provided default to 0
 	limits : {min : number, max : number}, -- optional
 	precision : number, -- optional
 	key : string -- optional
@@ -42,7 +42,7 @@ The delivered response for the above example, presuming the user did not enter a
 ## Default Value
 The default value should be a dictionary with the keys "min" and "max", however you can also enter a single number if you want the two to be equal:
 ```lua
-default = 5 -- This would make the default minimum value equal 5 and the maximum value equal to 5 as well
+default = 5 -- This would make the default min and max values both equal 5
 ```
 
 ## Limits
