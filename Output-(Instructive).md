@@ -8,7 +8,8 @@ When changing the TextLabel's text, the toolbox will automatically resize the fr
 ```lua
 {
 	type : string,
-	text : string
+	text : string,
+	key : string -- optional
 }
 ```
 
