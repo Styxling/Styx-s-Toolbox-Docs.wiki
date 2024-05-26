@@ -124,8 +124,16 @@ function TreeMaker2.Generate(packet)
 ## onChange
 The onChange property can be given to an argument and allows your tool to receive live updates for changes made to an argument's value in the UI. For example:
 ```lua
-onChange = function(value, label)
+onChange = function(value, label, metadata)
 	print(value)
 end
 ```
-When an argument's value is changed (EX: the user changes a number) onChange will executed and have the argument's new value and the argument's name sent as arguments.
+When an argument's value is changed (EX: the user changes a number) onChange will executed and have the argument's new value, the argument's name, and the custom metadata property sent as arguments.
+
+## Metadata
+The metadata property is an optional additional property that can contain any information the user wishes. It is sent to functions set to argument's onChange property. It exists so that, if the label isn't specific enough to identify the source of the signal, your code can use the metadata to identify the source.
+
+Example:
+```lua
+metadata = {id = 1}
+```
