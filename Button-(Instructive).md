@@ -1,4 +1,4 @@
-Does not deliver anything and instead serves to expand functionality of your tools.
+Does not deliver anything and instead serves to expand the functionality of your tools.
 
 ## Input Types
 ```lua
@@ -7,8 +7,7 @@ Does not deliver anything and instead serves to expand functionality of your too
 	label : string,
 	color : Color3, -- optional
 	textColor : Color3, -- optional
-	_function : () -> nil,
-	key : string -- optional, unused
+	_function : () -> nil
 }
 ```
 
@@ -18,7 +17,7 @@ Does not deliver anything and instead serves to expand functionality of your too
 	type = "Button",
 	label = "Say Something Funny!", -- Keep this relatively short
 	_function = function()
-		print('Something Funny!') -- Please laugh my sense of humor is all I have left
+		print('Something Funny!') -- Please laugh; my sense of humor is all I have left
 	end
 }
 ```
