@@ -5,7 +5,7 @@ Delivers a CFrame value.
 {
 	type : string,
 	label : string,
-	default : CFrame | Vector3,
+	default : CFrame | Vector3, -- If no default value is provided, this will default to CFrame.new(0, 0, 0)
 	key : string -- optional
 }
 ```
@@ -16,7 +16,6 @@ Unlike other number-based argument types, the CFrame type cannot have its value 
 {
 	type = "CFrame",
 	label = "Position",
-	default = CFrame.new(0, 0, 0)
+	default = CFrame.new(0, 0, 0) -- Can also be a Vector3 value
 }
 ```
-The default value can also be written as a Vector3.
