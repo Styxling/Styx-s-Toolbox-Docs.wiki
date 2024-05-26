@@ -5,7 +5,7 @@ Delivers a Color3.
 {
 	type : string,
 	label : string,
-	default : Color3 | BrickColor,
+	default : Color3 | BrickColor, -- If no default value is provided, the value defaults to Color3.new(1, 1, 1)
 	key : string -- optional
 }
 ```
