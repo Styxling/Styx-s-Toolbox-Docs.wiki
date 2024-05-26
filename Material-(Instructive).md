@@ -4,7 +4,7 @@ Creates an [Enum argument type](https://github.com/Styxling/Styx-s-Toolbox-Docs/
 ```lua
 {
 	type : string,
-	default : EnumItem | string, -- If blank, defaults to the first item in the table returned by Enum.Material:GetEnumItems()
+	default : EnumItem | string, --  -- If no default value is provided, the value defaults to the first item in the table returned by Enum.Material:GetEnumItems()
 	key : string -- optional
 }
 ```
