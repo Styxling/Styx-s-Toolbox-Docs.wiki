@@ -29,8 +29,8 @@ The function executed when the button is pressed. The values returned by your ot
 You can also set _function to a string to execute a function returned by the tool; this is only really useful if you store the instructions for your buttons in a different module from the rest of your tool's code.
 ```lua
 -- Let's say I want this function to be what the button runs
-function Tool.Run(argument : string)
-	print(argument)
+function Tool.Run(input : string)
+	print(input)
 end
 ```
 ```lua
@@ -39,6 +39,11 @@ end
 	type = "Button",
 	label = "Run a thing",
 	_function = "Run"
+}
+{ -- This argument's value will get passed on to any functions run from the UI
+	type = "String",
+	label = "Input",
+	default = "Hello World!"
 }
 ```
 This allows you to run multiple different functions from one set of arguments.
