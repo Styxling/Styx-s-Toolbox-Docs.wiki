@@ -5,7 +5,7 @@ Delivers a boolean (true/false).
 {
 	type : string,
 	label : string,
-	default : boolean,
+	default : boolean, -- If no default is provided, the value will default to "false"
 	key : string -- optional
 }
 ```
