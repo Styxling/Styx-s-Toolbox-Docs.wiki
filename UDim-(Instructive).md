@@ -5,7 +5,7 @@ Delivers a UDim (Scale and Offset).
 {
 	type : string,
 	label : string,
-	default : UDim,
+	default : UDim, -- Anything not provided is replaced with a 0.
 	limits : {min : UDim, max : UDim}, -- optional
 	precision : number, -- optional
 	key : string -- optional
