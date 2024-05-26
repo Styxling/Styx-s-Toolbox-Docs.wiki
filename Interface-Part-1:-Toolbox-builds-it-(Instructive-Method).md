@@ -85,7 +85,7 @@ Lets say you have a lot of arguments to pass, and you don't want your functions 
 ```lua
 function TreeMaker2.Generate(Branches, Height, HeightDecrease, Height_Is_Percent, Rotation, Width, WidthDecrease, Iterations, LeafWidth, LeafSize, Bark, Leaves)
 ```
-You may want to consider using keys. Keys are a property of a button that changes how the argument values are passed to your functions.
+You may want to consider using keys. Keys are a property of an argument that changes how the argument values are passed to your functions.
 ```lua
 {
 	label = "A Function", 
