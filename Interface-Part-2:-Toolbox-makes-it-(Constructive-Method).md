@@ -39,8 +39,8 @@ Page:GetPacket(args : {[string] : any})
 Generates a packet which is a dictionary where the values are taken from arguments you've created and provided to the method.
 ```lua
 local packet = Page:GetPacket({
-name = NameArgument, -- NameArgument is a variable equal to the return value from running Page:String()
-color = ColorArgument -- ColorArgument is a variable equal to the return value from running Page:Color()
+	name = NameArgument, -- NameArgument is an element/argument type created with the method Page:String()
+	color = ColorArgument -- ColorArgument is an element/argument type created with the method Page:Color()
 })
 
 -- The above would return something like
@@ -52,8 +52,8 @@ color = ColorArgument -- ColorArgument is a variable equal to the return value f
 If you'd rather have the values numerically indexed, you can do that as well:
 ```lua
 local packet = Page:GetPacket({
-NameArgument, -- NameArgument is a variable equal to the return value from running Page:String()
-ColorArgument -- ColorArgument is a variable equal to the return value from running Page:Color()
+	NameArgument, -- NameArgument is a variable equal to the return value from running Page:String()
+	ColorArgument -- ColorArgument is a variable equal to the return value from running Page:Color()
 })
 
 -- The above would return something like
@@ -64,6 +64,22 @@ ColorArgument -- ColorArgument is a variable equal to the return value from runn
 ```
 
 # Adding arguments to pages (Page class methods continued)
+Argument elements can be added in two ways: An element-specific constructor shown on the documentation pages linked below, or using a catch-all constructor that takes the name of the argument type as its first argument:
+```lua
+Page:MakeArg(_type : string, Data : {any})
+-- _type is the name of the argument type (EX: "String", "Color", "Dropdown")
+-- Data is a dictionary of properties. See the pages linked below for details regarding what properties each type requires.
+
+-- Example:
+local EntityName = Page:MakeArg("String", {
+	label = "Entity Name",
+	default = "Bobert",
+	limits = {
+		max = 20 -- max character length of user's input
+	}
+})
+```
+
 ## Main Types
 [Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean-(Constructive)) <br>
 BrickColor <br>
