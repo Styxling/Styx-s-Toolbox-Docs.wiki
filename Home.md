@@ -7,7 +7,7 @@ Styx's Toolbox, simply referred to as the toolbox for the rest of the documentat
 I'm extremely proud of the toolbox and hope that you'll find creating your own additions to it to be an easy process once learned.
 
 ## Creating your plugin to house custom tools.
-Open the toolbox in Roblox Studio, navigate to the settings (gear icon in the upper left corner of the main menu) and scroll to the bottom. You'll find a button labeled "Spawn Template" which will create a template plugin and template tool for you. It is important that you use the template as it contains vital code and attributes that the toolbox needs to find your custom content.
+In the toolbox plugin widget, navigate to the settings (gear icon in the upper left corner of the main menu) and scroll to the bottom. You'll find a button labeled "Spawn Template" which will create a template plugin and template tool for you. It is important that you use the template as it contains vital code and attributes that the toolbox needs to find your custom content.
 
 Publishing this plugin works the same as publishing any other plugin. Upon publishing, it will automatically be loaded into the toolbox.
 If you don't know how to publish a plugin, [here's a link to the official Roblox guide on it!](https://create.roblox.com/docs/studio/plugins)
