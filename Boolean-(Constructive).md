@@ -1,7 +1,7 @@
 Delivers a boolean (true/false value).
 
 ```lua
-Page:Boolean(Data : TypeData) -- Creates a new Boolean class and UI
+Page:Boolean(Data : TypeData) -- Constructor method of Page
 ```
 
 ## TypeData
