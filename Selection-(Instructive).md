@@ -1,4 +1,4 @@
-Delivers an array of instances that are grabbed from the player's current selection when the function is executed. If you want users to set instances BEFORE running the function, use the [Instances argument type](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances).
+Delivers an array of instances that are grabbed from the player's current selection when the function is executed. If you want users to set instances BEFORE running the function, use the [Instances argument type](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)).
 
 ## Input Types
 ```lua
