@@ -50,7 +50,7 @@ Some argument types will return single results while others will return a dictio
 [BrickColor](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/BrickColor-(Instructive)) <br>
 [CFrame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CFrame-(Instructive)) <br>
 [Color](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Color-(Instructive)) <br>
-[Dropdown / CustomEnum](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Dropdown---CustomEnum-(Instructive)) <br>
+[Dropdown / CustomEnum](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CustomEnum-(Instructive)) <br>
 [Enum](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Enum-(Instructive)) <br>
 [Instances](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)) <br>
 [Material](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Material-(Instructive)) <br>
