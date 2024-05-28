@@ -27,7 +27,7 @@ Uses the Basic Example as reference
 ```lua
 bool:Hide() -- Hides the UI
 bool:Show() -- Shows the UI
-bool:GetValue() -- Gets the current value
+bool:GetValue() -> boolean -- Gets the current value
 bool:SetValue(value : boolean) -- Sets the current value
 bool:GetValueChangedSignal((boolean, string, {any}) -> nil) -- Sets up a listener that fires when the value is changed. Sends the current value, the element's label text, and the metadata table if one exists for the element.
 ```
