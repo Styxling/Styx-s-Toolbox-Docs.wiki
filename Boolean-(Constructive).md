@@ -1,23 +1,24 @@
 Delivers a boolean (true/false value).
 
 ```lua
-Page:Boolean(Data) -- Creates a new Boolean class and UI
+Page:Boolean(Data : TypeData) -- Creates a new Boolean class and UI
 ```
 
 ## Input Types
 ```lua
-Data = {
-    label : string,
-    default : boolean,
-    key : string -- optional
+TypeData = {
+	label : string,
+	default : boolean,
+	header : any, -- optional; if set to a header argument type, it will become a child of that type and be able to hidden by it
+	key : string -- optional
 }
 ```
 
 ## Basic Example
 ```lua
 local bool = Page:Boolean({
-    label = "Activated",
-    default = true
+	label = "Activated",
+	default = true
 })
 ```
 
@@ -28,5 +29,5 @@ bool:Hide() -- Hides the UI
 bool:Show() -- Shows the UI
 bool:GetValue() -- Gets the current value
 bool:SetValue(value : boolean) -- Sets the current value
-bool:GetValueChangedSignal((boolean, string) -> nil) -- Sets up a listener that fires when the value is changed. Sends the current value and the element's label text.
+bool:GetValueChangedSignal((boolean, string, {any}) -> nil) -- Sets up a listener that fires when the value is changed. Sends the current value, the element's label text, and the metadata table if one exists for the element.
 ```
