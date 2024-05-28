@@ -1,3 +1,4 @@
+_Also known as a Dropdown; either name can be used for the "type" property._
 Returns a dictionary:
 ```lua
 {
