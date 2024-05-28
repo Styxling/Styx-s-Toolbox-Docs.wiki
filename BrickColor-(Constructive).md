@@ -1,7 +1,7 @@
 Delivers a BrickColor value.
 
 ```lua
-Page:BrickColor(Data : TypeData) -- Creates a new Boolean class and UI
+Page:BrickColor(Data : TypeData) -- Constructor method of Page
 ```
 
 ## TypeData
