@@ -29,5 +29,5 @@ bool:Hide() -- Hides the UI
 bool:Show() -- Shows the UI
 bool:GetValue() -> boolean -- Gets the current value
 bool:SetValue(value : boolean) -- Sets the current value
-bool:GetValueChangedSignal(_function : (boolean, string, {any}) -> nil) -- Sets up a listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
+bool:GetValueChangedSignal(_function : (boolean, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
 ```
