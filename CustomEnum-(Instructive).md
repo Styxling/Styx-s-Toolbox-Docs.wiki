@@ -23,7 +23,7 @@ Value is equal to a string from the provided values property while Id is that st
 ```lua
 {
 	type = "Dropdown", -- This can also be "CustomEnum"
-	values = {"North", "South", "East", "West"}
+	values = {"North", "South", "East", "West"},
 	default = 1 -- This can either be a string from the values above or a number describing the default value's position in the values table.
 }
 ```
