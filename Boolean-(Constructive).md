@@ -4,7 +4,7 @@ Delivers a boolean (true/false value).
 Page:Boolean(Data : TypeData) -- Creates a new Boolean class and UI
 ```
 
-## Input Types
+## TypeData
 ```lua
 TypeData = {
 	label : string,
