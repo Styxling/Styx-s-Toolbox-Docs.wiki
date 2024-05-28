@@ -1,4 +1,4 @@
-Delivers an array of instances. Unlike the [Selection argument type](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection) which retrieves whatever the user has selected when they execute a function, this argument type allows for instances to be selected and saved in advance.
+Delivers an array of instances. Unlike the [Selection argument type](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection-(Instructive)) which retrieves whatever the user has selected when they execute a function, this argument type allows for instances to be selected and saved in advance.
 
 Right clicking on the UI sets your current selection as the value. Left clicking causes the current value, if one is present, to be selected.
 
