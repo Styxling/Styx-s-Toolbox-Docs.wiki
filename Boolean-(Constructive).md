@@ -9,7 +9,7 @@ Page:Boolean(Data : TypeData) -- Creates a new Boolean class and UI
 TypeData = {
 	label : string,
 	default : boolean, -- Defaults to false
-	header : any, -- optional; if set to a header argument type, it will become a child of that type and be able to hidden by it
+	header : any, -- optional; if set to an existing header, it will become a child of that type and be able to hidden by it
 	key : string -- optional
 }
 ```
