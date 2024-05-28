@@ -12,7 +12,7 @@ Right clicking on the UI sets your current selection as the value. Left clicking
 	blacklist : {string} -- optional
 }
 ```
-Note that you cannot use a whitelist and a blacklist at the same time. If both are given, only the whitelist will be used.
+_Note that you cannot use a whitelist and a blacklist at the same time. If both are given, only the whitelist will be used._
 
 ## Basic Example
 ```lua
@@ -21,9 +21,6 @@ Note that you cannot use a whitelist and a blacklist at the same time. If both a
 	label = "Parts"
 }
 ```
-
-## maxItems
-This property allows you to set a maximum number of items that will be accepted at any given time. Note that this does not mean you can simply add on to the existing list of items saved; any time you set the items by clicking on the right side of the UI you will overwrite the list of items completely.
 
 ## Whitelists and blacklists
 These lists are to be filled with strings for the various ClassNames or Super Classes you want to be whitelisted/blacklisted.
