@@ -8,7 +8,7 @@ Page:Boolean(Data : TypeData) -- Creates a new Boolean class and UI
 ```lua
 TypeData = {
 	label : string,
-	default : boolean,
+	default : boolean, -- Defaults to false
 	header : any, -- optional; if set to a header argument type, it will become a child of that type and be able to hidden by it
 	key : string -- optional
 }
