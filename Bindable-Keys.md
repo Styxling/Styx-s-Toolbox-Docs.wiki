@@ -5,7 +5,7 @@ local plugin = script:FindFirstAncestorWhichIsA("Plugin")
 
 ***
 
-The BindableFunction can return and/or execute a number of useful functions for your tools, giving your tools the same abilities as the top-level plugin script without needing to get the plugin. When invoking the bindable, the first argument passed will ALWAYS be a string which tells the PluginCore script what to do.
+The [BindableFunction](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki#understanding-the-structure) can return and/or execute a number of useful functions for your tools, giving your tools the same abilities as the top-level plugin script without needing to get the plugin. When invoking the bindable, the first argument passed will ALWAYS be a string which tells the PluginCore script what to do.
 
 [It is highly advised that you familiarize yourself with the plugin class.](https://create.roblox.com/docs/reference/engine/classes/Plugin)
 
