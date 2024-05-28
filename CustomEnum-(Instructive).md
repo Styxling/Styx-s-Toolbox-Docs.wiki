@@ -1,13 +1,13 @@
 _Also known as a Dropdown; either name can be used for the "type" property._
 
-Returns a dictionary:
+Delivers a dictionary:
 ```lua
 {
 	Value : string,
 	Id : number
 }
 ```
-Value is equal to the string provided and Id refers to the string's placement in the values property.
+Value is equal to a string from the provided values property while Id is that string's placement in said table.
 
 ## Input Types
 ```lua
