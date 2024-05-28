@@ -82,8 +82,8 @@ local EntityName = Page:MakeArg("String", {
 
 ## Main Types
 [Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean-(Constructive)) <br>
-BrickColor <br>
-CFrame <br>
+[BrickColor](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/BrickColor-(Constructive)) <br>
+[CFrame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CFrame-(Constructive)) <br>
 Color <br>
 Dropdown / CustomEnum <br>
 Enum <br>
