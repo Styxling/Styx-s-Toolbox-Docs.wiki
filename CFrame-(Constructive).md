@@ -1,7 +1,7 @@
 Delivers a CFrame value.
 
 ```lua
-Page:CFrame(Data : TypeData) -- Creates a new Boolean class and UI
+Page:CFrame(Data : TypeData) -- Constructor method of Page
 ```
 
 ## TypeData
