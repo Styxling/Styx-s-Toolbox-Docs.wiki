@@ -1,4 +1,11 @@
-The BindableFunction can return and/or execute a number of useful functions for your tools, giving your tools the same abilities as the top-level plugin script. When invoking the bindable, the first argument passed will ALWAYS be a string which tells the PluginCore script what to do.
+Note: Much of this page only came to be because I, in my infinite wisdom, never realized you could get the plugin class from any script other than the top level script of the plugin. It is recommended that you use something like this instead of anything on this page save for the "openColorPicker" function:
+```lua
+local plugin = script:FindFirstAncestorWhichIsA("Plugin")
+```
+
+***
+
+The BindableFunction can return and/or execute a number of useful functions for your tools, giving your tools the same abilities as the top-level plugin script without needing to get the plugin. When invoking the bindable, the first argument passed will ALWAYS be a string which tells the PluginCore script what to do.
 
 [It is highly advised that you familiarize yourself with the plugin class.](https://create.roblox.com/docs/reference/engine/classes/Plugin)
 
