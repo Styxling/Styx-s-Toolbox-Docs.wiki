@@ -46,7 +46,6 @@ return tool
 ```
 Whenever the toolbox opens your tool (brings up its UI) it will run Activate and when the UI is closed it will run Deactivate. If these functions don't exist, the toolbox simply won't run them, so if you don't have a need for them don't feel inclined to include them.
 
-If you need access to the PluginMouse or want to save user data between sessions, visit the [Bindable Keys](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Bindable-Keys) page.<br>
 If you want access to some useful helper functions and/or want your tool's actions to be recorded to ChangeHistoryService, pay the [The Built-In Util](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/The-built%E2%80%90in-Util) page a visit.
 
 If you want the toolbox to build a UI for your tool, visit [Interface Part 1: Toolbox builds it](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it).<br>
