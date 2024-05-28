@@ -1,5 +1,7 @@
 If you want finer control over the UI the toolbox creates for you, such as the ability to set up multiple listeners for argument value changes or the ability to set the argument value from your tool, you'll want to go with the Constructive Method. Unlike the Instructive Method, this one is more involved.
 
+*Note that the Constructive Method documentation includes a page for the Frame argument type which allows for easy custom UI elements to be added to the generated interface.*
+
 # Creating the UI
 To create a GUI for your tool (including the buttons on the main menu) you'll first need to require the module named Interface found in the root folder of the plugin. From there, you'll need to use the "new" constructor to create the UI:
 ```lua
@@ -63,7 +65,7 @@ ColorArgument -- ColorArgument is a variable equal to the return value from runn
 
 # Adding arguments to pages (Page class methods continued)
 ## Main Types
-Boolean <br>
+[Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean-(Constructive)) <br>
 BrickColor <br>
 CFrame <br>
 Color <br>
@@ -90,7 +92,7 @@ Vector3 <br>
 Header <br>
 Label <br>
 Line <br>
+Frame <br>
 
 ## Other Types
 Button <br>
-Output <br>
