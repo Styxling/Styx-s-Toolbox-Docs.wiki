@@ -1,4 +1,4 @@
-Note: Much of this page only came to be because I, in my infinite wisdom, never realized you could get the plugin class from any script other than the top level script of the plugin. It is recommended that you use something like this instead of anything on this page save for the "openColorPicker" function:
+Note: Much of this page only came to be because I, in my infinite wisdom, didn't realize until much later that you could get the plugin class from any script other than the top level script of the plugin. It is recommended that you use something like this instead of anything on this page save for the "openColorPicker" function:
 ```lua
 local plugin = script:FindFirstAncestorWhichIsA("Plugin")
 ```
