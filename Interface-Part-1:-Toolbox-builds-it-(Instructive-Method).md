@@ -45,6 +45,8 @@ Check each argument type's page to know what properties must be provided and wha
 
 Some argument types will return single results while others will return a dictionary containing multiple pieces of data, such as Dropdown and MinMaxVector3, while something like MouseClick changes the trigger for executing functions. Some argument types return nothing at all and are therefor considered cosmetic arguments.
 
+_Note that not all properties for each type are listed on their pages; some universal properties are listed further below on this page, such as [keys](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys), [onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange), and [metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)._
+
 ### Main Types
 [Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean-(Instructive)) <br>
 [BrickColor](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/BrickColor-(Instructive)) <br>
