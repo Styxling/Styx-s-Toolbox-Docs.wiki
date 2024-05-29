@@ -6,6 +6,7 @@ Delivers a dictionary with the minimum value, the maximum value, and a randomly 
 	value : number
 }
 ```
+Unlike the MinMax argument type, the MinMaxSlider includes two sliders that allow the user to change the min and max values rather than text boxes.
 
 ## Input Types
 ```lua
