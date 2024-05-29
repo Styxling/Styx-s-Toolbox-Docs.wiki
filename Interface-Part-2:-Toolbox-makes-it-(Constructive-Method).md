@@ -96,11 +96,11 @@ local EntityName = Page:MakeArg("String", {
 [MinMaxVector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector3-(Constructive)) <br>
 [MouseClick](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MouseClick-(Constructive)) <br>
 [Number](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Number-(Constructive)) <br>
-Selection <br>
-Slider <br>
-String <br>
-UDim <br>
-UDim2 <br>
+[Selection](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection-(Constructive)) <br>
+[Slider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Slider-(Constructive)) <br>
+[String](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/String-(Constructive)) <br>
+[UDim](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/UDim-(Constructive)) <br>
+[UDim2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/UDim2-(Constructive)) <br>
 Vector2 <br>
 Vector3 <br>
 
