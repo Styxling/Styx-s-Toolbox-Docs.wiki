@@ -1,4 +1,4 @@
-Delivers a number.
+Delivers a number. Unlike a Number argument type, this one has a slider as part of its UI and MUST have limits set in its properties.
 
 ## Input Types
 ```lua
