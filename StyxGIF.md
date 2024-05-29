@@ -21,8 +21,9 @@ Displays a pixel animation of Styxling's avatar lying on their side, judging you
 ***
 
 # StyxGIF (Constructive)
+This """argument type""" has no dedicated constructor method in Page and must use the MakeArg method of Page instead
 ```lua
-Page:StyxGIF(Data : TypeData) -- Constructor method of Page
+Page:MakeArg("StyxGIF", Data : TypeData) -- Universal constructor method of Page
 ```
 
 ## TypeData
@@ -37,7 +38,7 @@ TypeData = {
 
 ## Basic Example
 ```lua
-local styx = Page:StyxGIF()
+local styx = Page:MakeArg("StyxGIF", {scaleType = Enum.ScaleType.Fit})
 ```
 
 ## Methods
