@@ -11,6 +11,7 @@ TypeData = {
 	label : string,
 	default : Color3 | BrickColor, -- If no default value is provided, this will default to Color3.new(1, 1, 1)
 	header : any, -- optional; if set to an existing header, it will become a child of that type and be able to hidden by it
+	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
 	key : string -- optional
 }
 ```
