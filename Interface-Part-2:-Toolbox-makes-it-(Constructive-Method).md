@@ -87,15 +87,15 @@ local EntityName = Page:MakeArg("String", {
 [Color](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Color-(Constructive)) <br>
 [Dropdown / CustomEnum](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CustomEnum-(Constructive)) <br>
 [Enum](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Enum-(Constructive)) <br>
-Instances <br>
-Material <br>
-MaterialVariant <br>
-MinMax <br>
-MinMaxSlider <br>
-MinMaxVector2 <br>
-MinMaxVector3 <br>
-MouseClick <br>
-Number< br>
+[Instances](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Constructive)) <br>
+[Material](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Material-(Constructive)) <br>
+[MaterialVariant](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MaterialVariant-(Constructive)) <br>
+[MinMax](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMax-(Constructive)) <br>
+[MinMaxSlider](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxSlider-(Constructive)) <br>
+[MinMaxVector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector2-(Constructive)) <br>
+[MinMaxVector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MinMaxVector3-(Constructive)) <br>
+[MouseClick](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/MouseClick-(Constructive)) <br>
+[Number](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Number-(Constructive)) <br>
 Selection <br>
 Slider <br>
 String <br>
