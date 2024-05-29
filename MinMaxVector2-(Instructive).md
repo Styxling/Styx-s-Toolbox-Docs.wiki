@@ -35,7 +35,7 @@ The delivered response for the above example, presuming the user did not enter a
 {
 	min = Vector2.new(12, 12),
 	max = Vector2.new(32, 32),
-	value = Vector2.new() -- Values would be randomly generated based on the min and max values
+	value = Vector2.new(?, ?) -- Values would be randomly generated based on the min and max values
 }
 ```
 
