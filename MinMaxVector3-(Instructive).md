@@ -51,7 +51,7 @@ The min and max values can also be equal to tables or Vector3 values. If using a
 ```lua
 default = {
 	min = Vector3.new(1, 3, 20),
-	max = {10, 3, 20} -- This could also be written as {x=10, y=3, z=20}, but the two methods SHOULD NEVER be mixed.
+	max = {10, 5, 21} -- This could also be written as {x=10, y=3, z=20}, but the two methods SHOULD NEVER be mixed.
 } -- This would make the default minimum value equal to Vector3.new(1, 3, 20) and the maximum value Vector3.new(10, 5, 21)
 ```
 These can be mixed. For example, the min value can be a number while the max is a dictionary. If no default is provided, all values will be zero.
