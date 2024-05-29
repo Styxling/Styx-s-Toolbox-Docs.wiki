@@ -38,4 +38,4 @@ You can also set limits to a number to set the max (min will default to 0):
 ```lua
 limits = 128
 ```
-<b>Note that there is always a minimum character count of 0.</b>
+<b>Note that there is always an absolute minimum character count of 0; the minimum value you set cannot be lower than 0.</b>
