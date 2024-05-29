@@ -1,4 +1,5 @@
 You're a rather nosy one, aren't you?
+
 ![yeah, i'm judging you](https://lh3.googleusercontent.com/u/0/drive-viewer/AKGpihYwHN9ENqAms2EXHQGcOwlli9f1BQE6UesfOc4f4jB5IagUd_9cPWAwk8HXMg3-qud147V2Gw1u1mCeF-IBQnHBMgQ7IEmB-Q=w1163-h953)
 
 As a reward for your efforts, here's the documentation for a hidden argument type. This type doesn't return anything and is purely cosmetic.
