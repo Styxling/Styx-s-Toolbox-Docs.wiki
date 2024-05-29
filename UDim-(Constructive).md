@@ -19,9 +19,9 @@ TypeData = {
 
 ## Basic Example
 ```lua
-local num = Page:Number({
-	label = "Explosions",
-	default = 5
+local udim = Page:UDim({
+	label = "Frame Size",
+	default = UDim.new(0.5, 10)
 })
 ```
 
@@ -71,9 +71,9 @@ precision = {
 ## Methods
 Uses the Basic Example as reference
 ```lua
-num:Hide() -- Hides the UI
-num:Show() -- Shows the UI
-num:GetValue() -> UDim -- Gets the current value
-num:SetValue(value : UDim) -- Sets the current value
-num:GetValueChangedSignal(_function : (UDim, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+udim:Hide() -- Hides the UI
+udim:Show() -- Shows the UI
+udim:GetValue() -> UDim -- Gets the current value
+udim:SetValue(value : UDim) -- Sets the current value
+udim:GetValueChangedSignal(_function : (UDim, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
 ```
