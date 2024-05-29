@@ -8,7 +8,7 @@ Page:UDim(Data : TypeData) -- Constructor method of Page
 ```lua
 TypeData = {
 	label : string,
-	default : UDim, -- If no default value is provided, this will default to 0.
+	default : UDim, -- Anything not provided is replaced with a 0.
 	limits : {min : UDim, max : UDim}, -- optional
 	precision : {scale : number, offset : number}, -- optional
 	header : any, -- optional; if set to an existing header, it will become a child of that type and be able to hidden by it
