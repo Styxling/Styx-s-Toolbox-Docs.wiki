@@ -1,5 +1,5 @@
 You're a rather nosy one, aren't you?
-![](https://drive.google.com/file/d/1VJTqMXsSBjHNdI9wEtTfSD76bpHXY_eu/view?usp=sharing)
+<iframe src="https://drive.google.com/file/d/1VJTqMXsSBjHNdI9wEtTfSD76bpHXY_eu/preview" width="640" height="480" allow="autoplay"></iframe>
 
 As a reward for your efforts, here's the documentation for a hidden argument type. This type doesn't return anything and is purely cosmetic.
 
