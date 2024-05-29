@@ -22,6 +22,7 @@ TypeData = {
 	values : {string},
 	default : string | number, -- If no default value is provided, the value defaults to the first item in the values table.
 	header : any, -- optional; if set to an existing header, it will become a child of that type and be able to hidden by it
+	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
 	key : string -- optional
 }
 ```
