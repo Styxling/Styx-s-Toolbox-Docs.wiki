@@ -7,7 +7,7 @@ Page:Vector3(Data : TypeData) -- Constructor method of Page
 ```lua
 TypeData = {
 	label : string,
-	default : {min : Vector3, max : Vector3}, -- Values not provided default to 0
+	default : Vector3, -- Values not provided default to 0
 	limits : {min : Vector3, max : Vector3}, -- optional
 	precision : number, -- optional
 	header : any, -- optional; if set to an existing header, it will become a child of that type and be able to hidden by it
