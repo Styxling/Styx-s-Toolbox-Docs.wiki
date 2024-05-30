@@ -11,7 +11,7 @@ TypeData = {
 	maxItems : number, -- optional; if not included, there is no limit to the number of items in the array.
 	whitelist : {string}, -- optional
 	blacklist : {string} -- optional
-	header : any, -- optional; if set to an existing header, the text label created for this type will become a child of it and be able to hidden by it
+	header : any, -- optional; if set to an existing header, this element's text label will become a child of that header and be able to hidden by it
 	key : string -- optional
 }
 ```
