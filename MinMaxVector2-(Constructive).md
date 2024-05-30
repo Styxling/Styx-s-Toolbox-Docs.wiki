@@ -44,7 +44,7 @@ The delivered response for the above example, presuming the user did not enter a
 ```
 
 ## Default Value
-The default value should be a dictionary with the keys "min" and "max" which can equal numbers or dictionaries. Here are some examples:
+The default value should be a dictionary with the keys "min" and "max" which can equal Vector2s, numbers, or dictionaries. Here are some examples:
 ```lua
 default = {
 	min = 0,
