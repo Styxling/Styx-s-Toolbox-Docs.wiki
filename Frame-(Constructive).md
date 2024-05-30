@@ -9,7 +9,6 @@ Page:Frame(Data : TypeData) -- Constructor method of Page
 TypeData = {
 	height : number, -- optional; defaults to 40. The frame will always be as wide as the widget (minus the scroll bar)
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any} -- optional; used as one of the responses from the GetValueChangedSignal method
 }
 ```
 
