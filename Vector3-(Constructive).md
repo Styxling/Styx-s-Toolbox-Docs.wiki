@@ -1,6 +1,4 @@
 Delivers a Vector3.
-```
-
 ```lua
 Page:Vector3(Data : TypeData) -- Constructor method of Page
 ```
