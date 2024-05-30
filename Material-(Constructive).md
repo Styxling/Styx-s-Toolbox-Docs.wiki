@@ -11,7 +11,7 @@ Page:Material(Data : TypeData) -- Constructor method of Page
 TypeData = {
 	label : string,
 	default : EnumItem | string,  -- If no default value is provided, the value defaults to the first item in the table returned by Enum.Material:GetEnumItems()
-	header : any, -- optional; if set to an existing header, it will become a child of that type and be able to hidden by it
+	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
 	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
 	key : string -- optional
 }
