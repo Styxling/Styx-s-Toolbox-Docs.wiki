@@ -101,12 +101,12 @@ local EntityName = Page:MakeArg("String", {
 [String](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/String-(Constructive)) <br>
 [UDim](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/UDim-(Constructive)) <br>
 [UDim2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/UDim2-(Constructive)) <br>
-Vector2 <br>
-Vector3 <br>
+[Vector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Vector2-(Constructive)) <br>
+[Vector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Vector3-(Constructive)) <br>
 
 ## Cosmetic Types
-Header <br>
-Label <br>
+[Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header-(Constructive)) <br>
+[Label](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Label-(Constructive)) <br>
 Line <br>
 Frame <br>
 
