@@ -34,3 +34,14 @@ frame:Show() -- Shows the UI
 frame:GetHeight() -- Gets the height of the frame
 frame:SetHeight(height : number) -- Sets the height of the frame
 ```
+
+## Advanced Example
+```lua
+-- Assume that the variable "Page" exists.
+
+local frame = Page:Frame()
+local content = Instance.new("Frame")
+content.Frame = frame.Frame
+frame:SetHeight(content.AbsoluteSize.Y)
+
+```
