@@ -9,30 +9,32 @@ Interface.new(module : ModuleScript) -- The module argument must be the module t
 ```
 With a new interface created, you now can begin creating pages.
 
-# Creating pages
+
+
+# Adding Pages
 A page is where arguments are shown as editable properties. Pages are intended for use with a single function, however there are certainly cases where it makes sense for multiple functions to be run from a single page.
 
+To make a page, you'll use the addPage method of Interface:
 ```lua
 Interface:addPage(name : string, _function : string | (any) -> nil)
 ```
 Creates a new Page class of the given name. The _function can be a string (representing a function returned by your tool) or a function. If nothing is provided for the _function argument, no RUN button will be added. Though that may seem like a bad thing, the Button argument type exists to fill a similar purpose, allowing you to have multiple functions tied to a page.
 
+To get an existing page we only know the name of, Interface has a getPage method:
 ```lua
 Interface:getPage(name : string)
 ```
-Returns a Page class of the given name if one exists.
 
-```lua
-Builder:RunFunction(_function : string, ...)
-```
-Runs a function of the following name in your tool. The ... will be passed on to the function.
+# Using Pages
+Pages are where you'll be doing the bulk of your work, as it's where you add argument type UI elements. First we'll cover some of the methods of pages, however:
 
-# Page class methods
+### GetArgument
 ```lua
 Page:GetArgument(name : string)
 ```
 Returns an argument with the given name if one exists. To be clear: this is not for getting argument types but rather an argument you created with one of the argument creation methods seen below.
 
+### GetPacket
 ```lua
 Page:GetPacket(args : {[string] : any})
 ```
@@ -63,7 +65,27 @@ local packet = Page:GetPacket({
 }
 ```
 
-# Adding arguments to pages (Page class methods continued)
+### RunFunction
+```lua
+Page:RunFunction(_function : string | (any) -> nil, ...)
+```
+Runs the provided function. If _function is a string, it will run a function from the table returned by your tool of that name. When running a function via this method, all the return values of your argument UIs will be passed on to the function.
+
+The ... works differently depending on if your argument UIs use keys or not. If you DON'T use keys, any variables within ... will be tacked on to the end of the line of arguments passed from your argument UIs to _function. If you DO use keys, ... should instead only contain a single variable that is a dictionary containing key/value pairs you wish to override argument return values with. For example:
+```lua
+-- Let's say I have an argument that uses the key "Apples" that returns a number and an argument that uses the key "Bananas" that returns a string. The user has entered 7 for the apples argument and 10 for the bananas argument.
+Page:RunFunction(ThisIsAFunction, {Apples = 4})
+-- This would do the following:
+ThisIsAFunction({
+	Apples = 4,
+	Bananas = 10
+})
+-- Because we set Apples to equal 4 in our code, it overwrote the 7 returned by the apples argument.
+```
+
+
+
+# Adding Arguments To Pages
 Argument elements can be added in two ways: An element-specific constructor shown on the documentation pages linked below, or using a catch-all constructor that takes the name of the argument type as its first argument:
 ```lua
 Page:MakeArg(_type : string, Data : {any})
