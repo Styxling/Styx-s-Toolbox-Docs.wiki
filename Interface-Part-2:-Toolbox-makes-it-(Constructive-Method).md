@@ -5,14 +5,14 @@ If you want finer control over the UI the toolbox creates for you, such as the a
 # Creating the UI
 To create a GUI for your tool (including the buttons on the main menu) you'll first need to require the module named Interface found in the root folder of the plugin. From there, you'll need to use the "new" constructor to create the UI:
 ```lua
-Interface.new(module : ModuleScript) -- The module argument must be the module that is your tool.
+Interface.new(module : ModuleScript) -- The module argument must be the ModuleScript that is your tool, NOT what the ModuleScript returns when required.
 ```
 With a new interface created, you now can begin creating pages.
 
 
 
 # Adding Pages
-A page is where arguments are shown as editable properties. Pages are intended for use with a single function, however there are certainly cases where it makes sense for multiple functions to be run from a single page.
+A page is where arguments are shown as editable properties. Pages are intended for use with a single function, however there are certainly cases where it makes sense for multiple functions to be run from a single page. Tools can have as many pages as you want.
 
 To make a page, you'll use the addPage method of Interface:
 ```lua
