@@ -107,8 +107,8 @@ local EntityName = Page:MakeArg("String", {
 ## Cosmetic Types
 [Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header-(Constructive)) <br>
 [Label](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Label-(Constructive)) <br>
-Line <br>
-Frame <br>
+[Line](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Line-(Constructive)) <br>
+[Frame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Frame-(Constructive)) <br>
 
 ## Other Types
 Button <br>
