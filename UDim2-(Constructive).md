@@ -11,7 +11,7 @@ TypeData = {
 	default : UDim2, -- Anything not provided is replaced with a 0.
 	limits : {min : UDim2, max : UDim2}, -- optional
 	precision : {scale : number, offset : number}, -- optional
-	header : any, -- optional; if set to an existing header, it will become a child of that type and be able to hidden by it
+	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
 	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
 	key : string -- optional
 }
