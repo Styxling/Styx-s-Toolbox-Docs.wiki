@@ -10,6 +10,8 @@ Interface.new(module : ModuleScript) -- The module argument must be the ModuleSc
 With a new interface created, you now can begin creating pages.
 
 
+***
+
 
 # Adding Pages
 A page is where arguments are shown as editable properties. Pages are intended for use with a single function, however there are certainly cases where it makes sense for multiple functions to be run from a single page. Tools can have as many pages as you want.
@@ -24,6 +26,10 @@ To get an existing page we only know the name of, Interface has a getPage method
 ```lua
 Interface:getPage(name : string)
 ```
+
+
+***
+
 
 # Using Pages
 Pages are where you'll be doing the bulk of your work, as it's where you add argument type UI elements. First we'll cover some of the methods of pages, however:
@@ -83,6 +89,8 @@ ThisIsAFunction({
 -- Because we set Apples to equal 4 in our code, it overwrote the 7 returned by the apples argument.
 ```
 
+
+***
 
 
 # Adding Arguments To Pages
