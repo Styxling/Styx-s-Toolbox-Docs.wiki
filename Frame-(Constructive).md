@@ -24,7 +24,7 @@ local frame = Page:Frame({
 frame.Height -- This can be read OR set to change the frame's height (as an alternative to the GetHeight and SetHeight methods)
 frame.Frame -- The frame which you can place your own UIs inside.
 ```
-_It is not recommended that you change the frame's size by setting the size property, as this will not rescale the surrounding UIs. Set the Height property of the frame argument type or use the relevant methods below instead._
+It is not recommended that you change the frame object's size by directly setting the size property, as this will not rescale the surrounding UIs. Set the Height property of the frame argument type or use the relevant methods below instead.
 
 ## Methods
 Uses the Basic Example as reference
