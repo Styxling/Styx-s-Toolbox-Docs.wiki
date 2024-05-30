@@ -111,4 +111,4 @@ local EntityName = Page:MakeArg("String", {
 [Frame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Frame-(Constructive)) <br>
 
 ## Other Types
-Button <br>
+[Button](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Button-(Constructive)) <br>
