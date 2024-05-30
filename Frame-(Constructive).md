@@ -35,7 +35,7 @@ frame:GetHeight() -- Gets the height of the frame
 frame:SetHeight(height : number) -- Sets the height of the frame
 ```
 
-## Advanced Example
+## Example of creating a frame and placing a custom UI inside it
 ```lua
 -- Assume that the variable "Page" exists.
 
