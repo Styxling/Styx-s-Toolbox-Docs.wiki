@@ -32,68 +32,9 @@ Interface:getPage(name : string)
 
 
 # Using Pages
-Pages are where you'll be doing the bulk of your work, as it's where you add argument type UI elements. First we'll cover some of the methods of pages, however:
+Pages are where you'll be doing the bulk of your work, as it's where you add argument type UI elements.
 
-### GetArgument
-```lua
-Page:GetArgument(name : string)
-```
-Returns an argument with the given name if one exists. To be clear: this is not for getting argument types but rather an argument you created with one of the argument creation methods seen below.
-
-### GetPacket
-```lua
-Page:GetPacket(args : {[string] : any})
-```
-Generates a packet which is a dictionary where the values are taken from arguments you've created and provided to the method.
-```lua
-local packet = Page:GetPacket({
-	name = NameArgument, -- NameArgument is an element/argument type created with the method Page:String()
-	color = ColorArgument -- ColorArgument is an element/argument type created with the method Page:Color()
-})
-
--- The above would return something like
-{
-	name = "Some text",
-	color = Color3.new(1, 1, 1)
-}
-```
-If you'd rather have the values numerically indexed, you can do that as well:
-```lua
-local packet = Page:GetPacket({
-	NameArgument, -- NameArgument is a variable equal to the return value from running Page:String()
-	ColorArgument -- ColorArgument is a variable equal to the return value from running Page:Color()
-})
-
--- The above would return something like
-{
-	[1] = "Some text",
-	[2] = Color3.new(1, 1, 1)
-}
-```
-
-### RunFunction
-```lua
-Page:RunFunction(_function : string | (any) -> nil, ...)
-```
-Runs the provided function. If _function is a string, it will run a function from the table returned by your tool of that name. When running a function via this method, all the return values of your argument UIs will be passed on to the function.
-
-The ... works differently depending on if your argument UIs use keys or not. If you DON'T use keys, any variables within ... will be tacked on to the end of the line of arguments passed from your argument UIs to _function. If you DO use keys, ... should instead only contain a single variable that is a dictionary containing key/value pairs you wish to override argument return values with. For example:
-```lua
--- Let's say I have an argument that uses the key "Apples" that returns a number and an argument that uses the key "Bananas" that returns a string. The user has entered 7 for the apples argument and 10 for the bananas argument.
-Page:RunFunction(ThisIsAFunction, {Apples = 4})
--- This would do the following:
-ThisIsAFunction({
-	Apples = 4,
-	Bananas = 10
-})
--- Because we set Apples to equal 4 in our code, it overwrote the 7 returned by the apples argument.
-```
-
-
-***
-
-
-# Adding Arguments To Pages
+## Adding Arguments To Pages
 Argument elements can be added in two ways: An element-specific constructor shown on the documentation pages linked below, or using a catch-all constructor that takes the name of the argument type as its first argument:
 ```lua
 Page:MakeArg(_type : string, Data : {any})
@@ -110,7 +51,7 @@ local EntityName = Page:MakeArg("String", {
 })
 ```
 
-## Main Types
+### Main Types
 [Boolean](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Boolean-(Constructive)) <br>
 [BrickColor](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/BrickColor-(Constructive)) <br>
 [CFrame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CFrame-(Constructive)) <br>
@@ -134,11 +75,43 @@ local EntityName = Page:MakeArg("String", {
 [Vector2](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Vector2-(Constructive)) <br>
 [Vector3](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Vector3-(Constructive)) <br>
 
-## Cosmetic Types
+### Cosmetic Types
 [Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header-(Constructive)) <br>
 [Label](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Label-(Constructive)) <br>
 [Line](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Line-(Constructive)) <br>
 [Frame](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Frame-(Constructive)) <br>
 
-## Other Types
+### Other Types
 [Button](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Button-(Constructive)) <br>
+
+## RunFunction
+An extremely useful method of Page that's allows you to do what the default RUN button on a page does.
+
+```lua
+Page:RunFunction(_function : string | (any) -> nil, ...)
+```
+Runs the provided function. If _function is a string, it will run a function from the table returned by your tool of that name. When running a function via this method, all the return values of your argument UIs will be passed on to the function.
+
+The ... works differently depending on if your argument UIs use keys or not. If you DON'T use keys, any variables within ... will be tacked on to the end of the line of arguments passed from your argument UIs to _function. If you DO use keys, ... should instead only contain a single variable that is a dictionary containing key/value pairs you wish to override argument return values with. For example:
+```lua
+-- Let's say I have an argument that uses the key "Apples" that returns a number and an argument that uses the key "Bananas" that returns a string. The user has entered 7 for the apples argument and 10 for the bananas argument.
+Page:RunFunction(ThisIsAFunction, {Apples = 4})
+-- This would do the following:
+ThisIsAFunction({
+	Apples = 4,
+	Bananas = 10
+})
+-- Because we set Apples to equal 4 in our code, it overwrote the 7 returned by the apples argument.
+```
+
+## ShowRunButton
+```lua
+Page:ShowRunButton()
+```
+Shows the RUN button in the top-right corner of the page so long as the _function argument was set when creating the page. If you didn't set the _function argument or wish to change the value, simply set Page._function to the function of your choosing and then run the ShowRunButton method again.
+
+## HideRunButton
+```lua
+Page:HideRunButton()
+```
+Hides the RUN button in the top-right corner of the page. Note that if your page has a MouseClick argument type it will automatically hide the RUN button as the mouse will instead be what runs the _function associated with the page.
