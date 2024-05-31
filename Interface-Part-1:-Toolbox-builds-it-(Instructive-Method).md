@@ -2,6 +2,8 @@ One of the key features of the toolbox is its built-in interface and ability to 
 
 To start, create a table inside the value returned by your module named "GUI". In here is where we'll put the instructions. The contents of this table must follow a very specific format which we'll now be going over.
 
+_There's an example at the bottom of the page to help illustrate how everything fits together._
+
 # The basics
 For each function you want your tool to have, create a new table inside the GUI table. It needs to contain 3 pieces of data: The text to display in the interface, the function in the tool (This can also be a string. EX: function module.Main() -> "Main") and a table containing argument information. Each argument type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
 ```lua
@@ -138,4 +140,54 @@ The metaData property is an optional additional property that can contain any in
 Example:
 ```lua
 metaData = {id = 1} -- metaData can be set to anything you want, not just a table
+```
+
+# General Example
+```lua
+local Plugin = {}
+Plugin.GUI = {
+	{
+		label = "Add Two Numbers", 
+		_function = "Add", 
+		arguments = {
+			{
+				type = "Number",
+				label = "Number 1",
+				default = 3
+			},
+			{
+				type = "Number",
+				label = "Number 2",
+				default = 1
+			},
+		}
+	},
+
+	{
+		label = "Subtract Two Numbers", 
+		_function = Plugin.Sub, 
+		arguments = {
+			{
+				type = "Number",
+				label = "Number 1",
+				default = 3
+			},
+			{
+				type = "Number",
+				label = "Number 2",
+				default = 1
+			},
+		}
+	}
+}
+
+function Plugin.Add(num, num2)
+	print(num + num2)
+end
+
+function Plugin.Sub(num, num2)
+	print(num - num2)
+end
+
+return Plugin
 ```
