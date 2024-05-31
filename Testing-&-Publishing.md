@@ -5,7 +5,7 @@ The toolbox allows for temporary tools and util modules to be added from the set
 
 <b>Note that overwriting an existing temp tool will cause memory leaks. These can be resolved by restarting studio.</b>
 
-With your temporary tool added, go back to the toolbox's main menu. You'll find the temporary tool listed with [TEMP] at the start of its name.
+With your temporary tool added, go back to the toolbox's main menu. You'll find the temporary tool listed with the other tools.
 
 # Publishing Tools
 Time to publish! You can upload your plugin to Roblox as a plugin or save it as a local plugin.
