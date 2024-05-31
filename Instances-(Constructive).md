@@ -53,3 +53,4 @@ inst:GetValue() -> {Instance} -- Gets the current value
 inst:SetValue(value : {Instance}) -- Sets the current value
 inst:GetValueChangedSignal(_function : ({Instance}, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
 ```
+_Note about the GetValueChangedSignal method_: It will fire any time the value changes, even if the new value is the same as the old value, unless the number of items previously was zero and the number of items currently is zero. This was done to simplify code and prevent issues with lag for large selections.
