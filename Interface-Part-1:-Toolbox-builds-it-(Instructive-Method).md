@@ -3,11 +3,11 @@ One of the key features of the toolbox is its built-in interface and ability to 
 To start, create a table inside the value returned by your module named "GUI". In here is where we'll put the instructions. The contents of this table must follow a very specific format which we'll now be going over.
 
 # The basics
-For each function you want your tool to have, create a new table inside the GUI table. It needs to contain 3 pieces of data: The text to display in the interface, the name of the function in the tool (EX: function module.Main() -> "Main") and a table containing argument information. Each argument type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
+For each function you want your tool to have, create a new table inside the GUI table. It needs to contain 3 pieces of data: The text to display in the interface, the function in the tool (This can also be a string. EX: function module.Main() -> "Main") and a table containing argument information. Each argument type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
 ```lua
 { -- This table goes directly into the table named "GUI". The order you put these tables in changes the order they'll appear in the Toolbox's UI.
 	label = "A Function", 
-	functionName = "Main", 
+	_function = "Main", 
 	arguments = {
 		{ -- This table is an argument
 			type = "Number", -- The type of argument
@@ -30,7 +30,7 @@ If you don't want the default run button, you may remove it by adding the noRunB
 ```lua
 {
 	label = "A Function", 
-	functionName = "Main",
+	_function = tool.Main,
 	noRunButton = true,
 	arguments = {
 	-- Input arguments here
@@ -91,7 +91,7 @@ You may want to consider using keys. Keys are a property of an argument that cha
 ```lua
 {
 	label = "A Function", 
-	functionName = "Main", 
+	_function = "Main", 
 	arguments = {
 		{
 			type = "Number",
