@@ -1,10 +1,12 @@
-## Introduction
+# Introduction
 
 Styx's Toolbox, simply referred to as the toolbox for the rest of the documentation, is a plugin for Roblox studio born out of my very, very cluttered plugin menu. Having made a number of plugins for my own personal use, I became tired of having them taking up space and figured they would work well as a mega plugin that would simply serve as a hub for these custom tools. It quickly snowballed into something much grander, eventually requiring most of its code to be redone from scratch for the sake of clarity, polish, and usefulness.
 
 This wiki serves to guide you through the process of creating custom tools for Styx's Toolbox. I'm extremely proud of the toolbox and hope that you'll find creating your own additions to it to be an easy process once learned.
 
-## Creating a plugin to house addon content.
+# Creating a plugin to house addon content.
+There are several more components to creating tools to cover. First we'll be covering the baseline knowledge you'll need for making tools.
+
 The toolbox loads addon content from other plugins, allowing you to store your addon content as a local plugin or publish it for others to use.
 
 To create an addon plugin, do the following:
@@ -13,9 +15,6 @@ To create an addon plugin, do the following:
 3. Create your tools. (We'll be skipping this for the moment)
 4. Test your tools. (once again, we're skipping this for the moment)
 5. Publish the addon plugin or save it as a local plugin. Upon publishing/saving it, its contents automatically be added to the toolbox. _If you don't know how to publish a plugin, [here's a link to the official Roblox guide on it!](https://create.roblox.com/docs/studio/plugins)_
-
-# Creating Tools
-There are several components to creating tools to cover, so first we'll be covering some baseline knowledge you'll need for making tools no matter how you decided to go about creating them.
 
 ## Addon Plugin Structure
 ```lua
@@ -27,11 +26,11 @@ Top-Level Folder
 
 ## Addon Tool Structure
 Tools, too, have a structure they must follow. The top-level object must be a ModuleScript with a few attributes:
-```
-Creator : string		The name of the creator to be displayed in the toolbox
-Enabled : boolean		If the tool is enabled. If this is set to false, the toolbox won't load it
-Icon : string			An Image ID to appear on the toolbox's main menu
-IconColor : Color3		The ImageColor tint of the icon
+```lua
+Creator : string		-- The name of the creator to be displayed in the toolbox
+Enabled : boolean		-- If the tool is enabled. If this is set to false, the toolbox won't load it
+Icon : string			-- An Image ID to appear on the toolbox's main menu
+IconColor : Color3		-- The ImageColor tint of the icon
 ```
 
 ## The Toolbox Structure
@@ -42,7 +41,7 @@ The structure is as follows:
 Top-Level Plugin Object
 	Utils : Folder 			-- Contains modules utilized by tools
 		Main : ModuleScript 	-- The primary included util module. Documentation is linked below and to the right of this page
-	Tools : Folder			-- Stores all toolbox tools, including addons
+	Tools : Folder			-- Stores all toolbox tools, including addon tools
 	Bindable : BindableEvent	-- Expands some functionality for addons and other official systems
 	Interface : ModuleScript	-- Manages interfaces for tools
 ```
