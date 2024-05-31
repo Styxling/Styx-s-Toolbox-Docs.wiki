@@ -3,9 +3,10 @@ If you want finer control over the UI the toolbox creates for you, such as the a
 *Note that the Constructive Method documentation includes a page for the Frame argument type which allows for easy custom UI elements to be added to the generated interface.*
 
 # Creating the UI
-To create a GUI for your tool (including the buttons on the main menu) you'll first need to require the module named Interface found in the root folder of the plugin. From there, you'll need to use the "new" constructor to create the UI:
+To create a GUI for your tool (including the buttons on the main menu) you'll first need to require the module named [Interface found in the root folder of the plugin](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki#the-toolbox-structure). From there, you'll need to use the "new" constructor to create the UI:
 ```lua
 Interface.new(module : ModuleScript) -- The module argument must be the ModuleScript that is your tool, NOT what the ModuleScript returns when required.
+-- Note that a ModuleScript may only have ONE interface associated with it.
 ```
 With a new interface created, you now can begin creating pages.
 
