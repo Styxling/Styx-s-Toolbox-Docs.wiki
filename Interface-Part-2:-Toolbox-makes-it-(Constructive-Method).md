@@ -5,7 +5,7 @@ If you want finer control over the UI the toolbox creates for you, such as the a
 # Creating the UI
 To create a GUI for your tool (including the buttons on the main menu) you'll first need to require the module named [Interface found in the root folder of the plugin](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki#the-toolbox-structure). From there, you'll need to use the "new" constructor to create the UI:
 ```lua
-Interface.new(module : ModuleScript) -- The module argument must be the ModuleScript that is your tool, NOT what the ModuleScript returns when required.
+Interface.new(module : ModuleScript, code : {any}) -- The module argument must be the ModuleScript that is your tool, NOT what the ModuleScript returns when required. The code argument, however, is what your tool's module script returns
 -- Note that a ModuleScript may only have ONE interface associated with it.
 ```
 With a new interface created, you now can begin creating pages.
