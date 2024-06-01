@@ -16,9 +16,7 @@ TypeData = {
 
 ## Basic Example
 ```lua
-local label = Page:Label({
-	text = "I'm here to talk to you about your car's extended warranty."
-})
+local line = Page:Line()
 ```
 
 ## Methods
