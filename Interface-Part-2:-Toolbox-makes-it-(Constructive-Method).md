@@ -38,12 +38,12 @@ Pages are where you'll be doing the bulk of your work, as it's where you add arg
 ## Adding Arguments To Pages
 Argument elements can be added in two ways: An element-specific constructor shown on the documentation pages linked below, or using a catch-all constructor that takes the name of the argument type as its first argument:
 ```lua
-Page:AddArg(_type : string, Data : {any})
+Page:addArg(_type : string, Data : {any})
 -- _type is the name of the argument type (EX: "String", "Color", "Dropdown")
 -- Data is a dictionary of properties. See the pages linked below for details regarding what properties each type requires.
 
 -- Example:
-local EntityName = Page:AddArg("String", {
+local EntityName = Page:addArg("String", {
 	label = "Entity Name",
 	default = "Bobert",
 	limits = {
