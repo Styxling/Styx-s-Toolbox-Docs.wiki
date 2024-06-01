@@ -7,7 +7,7 @@ Page:Line(Data : TypeData) -- Constructor method of Page
 ## TypeData
 ```lua
 TypeData = {
-	height : number, -- optional; defaults to 5. Describes the size of the total container height the line is placed within.
+	height : number, -- optional; defaults to 9 pixels. Describes the size of the total container height the line is placed within.
 	label : string, -- optional; doesn't appear anywhere and therefor is only used as one of the responses from the GetValueChangedSignal method
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
 	metaData : {any} -- optional; used as one of the responses from the GetValueChangedSignal method
