@@ -1,9 +1,10 @@
-## The built-in Util
-The toolbox comes packaged with some useful utility functions, some of which are critical to your tools.
-To access it from your tool, the pathway from your top-level module to the main Util module is:
+# Main
+
+To access from your tool's top-level module:
 ```lua
 script.Parent.Parent.Utils.Main
 ```
+
 The main function you'll need to know about is the "Record" function.
 ```lua
 function Util.GetCFrameFromRaycastResult(raycastResult : RaycastResult) : CFrame
@@ -18,6 +19,7 @@ function Util.GetPercent(input : number, min : number, max : number) : number
 function Util.Highlight(Color : Color3, Adornee : Instance, AutoVanish : boolean) : Highlight
 	-- Creates a Highlight object with the given color. Adornee can be nil.
 	-- If AutoVanish is true, the highlight will fade away and be destroyed after 1.5 seconds; intended to be use as a visual effect.
+	-- If you don't want to make the Highlight vanish right away, you can use Util.VanishEffect(Highlight) at your leisure.
 
 function Util.Lerp(A : number, B : number, T : number) : number
 	-- Lerps between A and B based on T which is a number between 0 and 1.
@@ -46,13 +48,16 @@ function Util.NewStyxPart(Part : BasePart, CanCollide : boolean) : BasePart
 	-- Clears attributes on the cloned part.
 
 function Util.Random(Min : number, Max : number) : number
-	-- Unlike math.random() which returns an integer, this returns a number that can have up to three decimal places.
+	-- Unlike math.random() which returns an integer, this returns a number that can have up to three decimal places..
 
 function Util.Record(name : string, func : Function, ... : any) : any
-	-- Does a ChangeHistoryService recording and wraps the provided function in a pcall before running it. If the toolbox's Unsafe Mode is enabled, the function will NOT be wrapped in a pcall and no recordings will be made to ChangeHistoryService.
-	-- The name is used in the text argument for ChangeHistoryService:TryBeginRecording(string)
-	-- Additional arguments passed will be sent to the provided function as arguments.
-
+	--[[ 
+		Does a ChangeHistoryService recording and wraps the provided function in a pcall before running it. 
+		If the toolbox's Unsafe Mode setting is enabled, the function will NOT be wrapped in a pcall and no 
+		recordings will be made to ChangeHistoryService.
+		The name is used in the text argument for ChangeHistoryService:TryBeginRecording(string)
+		Additional arguments passed will be sent to the provided function as arguments.
+	]]
 function Util.Round(x : number, p : number) : number
 	-- Returns x but rounded based on p. P represents the nearest number divisible by to round to (EX: 10, 1, 0.1, 0.001, 0.0001)
 	-- This means that if p is 0.2 and x is 10.578 it will return 10.6.
@@ -64,6 +69,7 @@ function Util.ScaleModel(model : Instance, scale : number, scaleNonBaseParts : b
 function Util.SelectionBox(Color : Color3, Adornee : Instance, AutoVanish : boolean) : SelectionBox
 	-- Creates a SelectionBox with the given color. Adornee can be nil.
 	-- If AutoVanish is true, the SelectionBox will fade away and be destroyed after 1.5 seconds; intended to be use as a visual effect.
+	-- If you don't want to make the SelectionBox vanish right away, you can use Util.VanishEffect(SelectionBox) at your leisure.
 
 function Util.VanishEffect(Object : (Highlight | SelectionBox))
 	-- Makes a Highlight or SelectionBox vanish before it is destroyed.
