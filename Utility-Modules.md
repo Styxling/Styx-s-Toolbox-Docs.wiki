@@ -2,7 +2,7 @@ The toolbox comes packaged with a few useful utility modules that were created p
 
 The "Main" utility module is the most important to know and use, as it includes a "Record" function that ties into [ChangeHistoryService](https://create.roblox.com/docs/reference/engine/classes/ChangeHistoryService), handling recording your tool's changes to the Roblox place/file. For more details on why you might want to use this function rather than using ChangeHistoryService's [TryBeginRecording](https://create.roblox.com/docs/reference/engine/classes/ChangeHistoryService#TryBeginRecording) and [FinishRecording](https://create.roblox.com/docs/reference/engine/classes/ChangeHistoryService#FinishRecording) methods, visit the page linked in the list below.
 
-As of the time of writing, there are three main utility modules:
+As of the time of writing, there are three included utility modules:
 1. [Main](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-Main)
 2. [RbxColorPicker](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-RbxColorPicker)
 3. [numberUtil](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-numberUtil)
