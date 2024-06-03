@@ -48,5 +48,5 @@ Uses the Basic Example as reference
 ```lua
 styx:Hide() -- Hides the Styx
 styx:Show() -- Shows the Styx
-styx:SetValue()
+styx:SetValue() -- :)
 ```
