@@ -11,8 +11,15 @@ Because of that, this may be a bit less useful to you.
 ## Functions:
 ```lua
 function numberUtil.getNumbersFromString(_string : string) : {number}
-	-- Gets a table of numbers from a string. Non-digits, dashes, and commas are ignored.
-
+	-- Gets a table of numbers from a string. Note that it ignores letters and punctuation sans periods, commas, and dashes. 
+	-- The function first removes all unneeded characters, then it uses string.split(result, ",") to separate the numbers by commas.
+	--[[ Examples:
+		Input: "0.5, 2"				Output: {0.5, 2}
+		Input: "1,-10"				Output: {1, -10}
+		Input: "abcd4efg, -hijk7lmnop"		Output: {4, -7} -- Letters are entirely ignored, so the dash before the 7 turns it into -7
+		Input: "7,-9, --2"			Output: {7, -9} -- The double dashes confuse the function, so it'll end up ignoring them and the numbers tied to them
+		Input: "1, 6.5.4"			Output: {1} -- This also trips up the system a bit because tonumber("6.5.4") returns nil
+	]]
 function Number.getMinMax(v1 : number, v2 : number) : {min : number, max : number}
 	-- Figures out which number is the max and which is the min then returns the result as a dictionary.
 
