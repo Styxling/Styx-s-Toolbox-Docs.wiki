@@ -27,7 +27,7 @@ function Number.getMinMax(v1 : number, v2 : number) : {min : number, max : numbe
 function Number.new(min : number, max : number, precision : number)
 	-- Creates a new number class for clamping values.
 	-- All arguments are optional and will only be applied when using the clamp method below if they exist.
-	-- To change the min, max, and precision values of the class, the property names are exactly as they appear in the function arguments.
+	-- To change the min, max, and precision values of the class post-creation, the property names are exactly as they appear in the function arguments.
 
 	-- The class's method(s) are listed in the following section.
 ```
