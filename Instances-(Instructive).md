@@ -7,7 +7,7 @@ Right clicking on the UI sets your current selection as the value. Left clicking
 {
 	type : string,
 	label : string,
-	limits : {min : number, max : number}, -- optional; if not included, there are no limits to the number of items in the delivered array.
+	limits : {min : number, max : number}, -- optional; if not included, there are no constraints on the number of items in the delivered array.
 	whitelist : {string}, -- optional
 	blacklist : {string} -- optional
 }
@@ -62,3 +62,6 @@ blacklist = {
 }
 ```
 Meanwhile in this example you'd be blacklisting the classes of Script, LocalScript, ModuleScript, and Frame.
+
+## onChange
+If using the onChange property, note that it will be run any time the value changes, even if the new value is the same as the old value, unless the number of items previously was zero and the number of items currently is zero. This was done to simplify code and prevent issues with lag for large selections.
