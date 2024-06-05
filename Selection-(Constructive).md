@@ -35,6 +35,9 @@ local sel = Page:Selection({
 ## label
 Unlike with most other types, the label property is optional. Because there's no need for an interactive interface for this argument type, a TextLabel is created instead. If no label property is provided, the text displayed will be "Gets current selection when run." By setting the label property, you can control what text appears in the TextLabel.
 
+## maxItems
+Allows you to set the maximum number of items in the delivered table. As there is no option for setting a minimum number of items, it is on your tool to handle such cases.
+
 ## Whitelists and blacklists
 These lists are to be filled with strings for the various ClassNames or Super Classes you want to be whitelisted/blacklisted.
 ```lua
