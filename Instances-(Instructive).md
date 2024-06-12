@@ -70,9 +70,9 @@ If using the onChange property, note that it will be run any time the value chan
 ## Properties
 type - The element type<br>
 label - The display name of the element<br>
-limits - See above<br>
-whitelist - See above<br>
-blacklist - See above<br>
+[limits](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)#limits)<br>
+[whitelist](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)#whitelists-and-blacklists)<br>
+[blacklist](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)#whitelists-and-blacklists)<br>
 [key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
 [onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
 [metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
