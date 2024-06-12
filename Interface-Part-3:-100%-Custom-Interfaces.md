@@ -4,3 +4,6 @@ If your addon tools need access to the plugin object, you can access it like so:
 ```lua
 local plugin = script:FindFirstAncestorWhichIsA("Plugin")
 ```
+
+# Next Steps
+You may want to pass on by the [Utility Modules](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Modules) page, but otherwise you should be ready to [test your tool](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Testing-&-Publishing).
