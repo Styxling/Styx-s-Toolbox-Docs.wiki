@@ -10,9 +10,9 @@ Delivers a dictionary:
 Value is equal to a string from the provided values property while Id is that string's placement in said table.
 
 ```lua
-Page:Dropdown(Data : InputProperties) -- Constructor method of Page
+Page:Dropdown(Data : InputProperties) -- Returns an element class
 -- or
-Page:CustomEnum(Data : InputProperties) -- Constructor method of Page
+Page:CustomEnum(Data : InputProperties) -- Returns an element class
 ```
 
 ## Input Properties
