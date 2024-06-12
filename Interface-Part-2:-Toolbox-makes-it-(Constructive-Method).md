@@ -168,3 +168,6 @@ Shows the RUN button in the top-right corner of the page so long as the _functio
 Page:HideRunButton()
 ```
 Hides the RUN button in the top-right corner of the page. Note that if your page has a MouseClick element type it will automatically hide the RUN button as the mouse will instead be what runs the _function associated with the page.
+
+# Next Steps
+You may want to pass on by the [Utility Modules](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Modules) page, but otherwise you should be ready to [test your tool](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Testing-&-Publishing).
