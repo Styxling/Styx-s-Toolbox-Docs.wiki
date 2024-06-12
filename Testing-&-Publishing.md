@@ -3,8 +3,6 @@ Before you save your tool as a local plugin or publish it for all to see, you'll
 
 The toolbox allows for temporary tools and util modules to be added from the settings menu. First select your util modules and hit the "Add Temporary Util" button. Select your tool and hit the "Add Temporary Tool" button. If a temporary util/tool of the same name has already been created, you must delete the old util/tool from the settings menu.
 
-<b>Note that overwriting an existing temp tool will cause memory leaks. These can be resolved by restarting studio.</b>
-
 With your temporary tool added, go back to the toolbox's main menu. You'll find the temporary tool listed with the other tools.
 
 # Publishing Tools
