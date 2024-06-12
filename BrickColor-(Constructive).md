@@ -1,7 +1,7 @@
 Delivers a BrickColor value.
 
 ```lua
-Page:BrickColor(Data : InputProperties) -- Constructor method of Page
+Page:BrickColor(Data : InputProperties) -- Returns an element class
 ```
 
 ## Input Properties
