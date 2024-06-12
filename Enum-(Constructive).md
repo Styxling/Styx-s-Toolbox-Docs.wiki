@@ -3,12 +3,12 @@ Returns an EnumItem.
 Creates a dropdown UI containing all EnumItems in a given Enum type. If you wish to constrict the options, consider using a Dropdown element and then converting the return value into an EnumItem.
 
 ```lua
-Page:Enum(Data : TypeData) -- Constructor method of Page
+Page:Enum(Data : InputProperties) -- Method of Page
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	enum : Enum,
 	default : EnumItem | string,  -- If no default value is provided, the value defaults to the first item in the table returned by the GetEnumItems() method of Enum types.
