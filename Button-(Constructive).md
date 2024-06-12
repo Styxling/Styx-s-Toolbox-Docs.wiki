@@ -1,20 +1,21 @@
 Does not deliver anything and instead serves to expand the functionality of your tools.
 
 ```lua
-Page:Label(Data : TypeData) -- Constructor method of Page
+Page:Label(Data : InputProperties) -- Returns an element class
 ```
 
-## TypeData
+## InputProperties
 ```lua
-TypeData = {
+Input Properties = {
 	label : string,
 	_function : string | (any) -> nil,
 	color : Color3, -- optional; defaults to Color3.fromRGB(0, 162, 255) and describes the button's background color
 	textColor : Color3, -- optional; defaults to Color3.fromRGB(255, 255, 255)
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any} -- optional; used as one of the responses from the GetValueChangedSignal method
+	metaData : {any} -- optional
 }
 ```
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -28,7 +29,7 @@ local button = Page:Button({
 Pressing the above button in the UI would cause "Something Funny!" to be printed in Roblox Studio's output.
 
 ## _function
-The function executed when the button is pressed. The values returned by your other argument input fields will be passed along to the function.
+The function executed when the button is pressed. The values returned by your other elements will be passed along to the function.
 
 You can also set _function to a string to execute a function returned by the tool; this is useful if you store the instructions for your buttons in a different module from the rest of your tool's code.
 ```lua
@@ -43,12 +44,12 @@ Page:Button({
 	label = "Run a thing",
 	_function = "Run"
 })
-Page:String({ -- This argument's value will get passed on to any functions run from the UI
+Page:String({ -- This element's value will get passed on to any functions run from the UI
 	label = "Input",
 	default = "Hello World!"
 })
 ```
-By using multiple buttons, you can run several different functions from one set of arguments/one interface page.
+By using multiple buttons, you can run several different functions from one page/set of elements.
 
 ## color & textColor
 color sets the background color of the button. textColor sets the text's color.
@@ -90,8 +91,7 @@ newButton.Button.Activated:Connect(function()
 	-- Page.module is equal to the return value of your tool's module.
 	-- Page.module.Run is therefor equal to a function named "Run"
 
-	-- By using the RunFunction method, we have the toolbox gather the return values
-	-- from all argument types for the page and pass them on to Page.module.Run
+	-- By using the RunFunction method, we have the toolbox gather the return values from all elements on the page and pass them on to Page.module.Run
 end)
 
 -- This example works the exact same way as setting the button up like:
@@ -108,4 +108,9 @@ button:Hide() -- Hides the UI
 button:Show() -- Shows the UI
 button:SetFunction(_function : () -> nil | nil) -- Sets the function run by clicking the button to whatever you want. You can set it to nil to make the button do nothing.
 button:GetFunction() : () -> nil -- Gets the function that'll be run by clicking the button if one has been set.
+button:SetBackgroundColor(color : Color3) -- Sets the button's background color
+button:SetTextColor(textColor : Color3) -- Sets the button's text color
+button:GetText() : string -- Gets the button's text
+button:SetText(text : string) -- Sets the button's text
+button:GetValueChangedSignal(_function : (boolean, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the button's text is changed. Sends the new value, the element's label text, and the metaData table if one exists for the element.
 ```
