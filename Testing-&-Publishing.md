@@ -6,6 +6,6 @@ The toolbox allows for temporary tools and util modules to be added from the set
 With your temporary tool added, go back to the toolbox's main menu. You'll find the temporary tool listed with the other tools.
 
 # Publishing Tools
-Time to publish! You can upload your plugin to Roblox as a plugin or save it as a local plugin.
+Time to publish! You can upload your addon to Roblox as a plugin or save it as a local plugin. Upon publishing/saving your addon, its contents automatically be added to the toolbox. _If you don't know how to publish a plugin, [here's a link to the official Roblox guide on it!](https://create.roblox.com/docs/studio/plugins)_
 
 If you decide to publish your tool(s) as a plugin for others to use, you should make sure to provide a link to the toolbox somewhere and, perhaps, note in the asset name that it's made for use in Styx's Toolbox; It's entirely up to you.
