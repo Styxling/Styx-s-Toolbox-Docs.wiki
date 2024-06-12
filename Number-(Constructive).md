@@ -41,9 +41,6 @@ You are allowed to omit "min" or "max" if you wish there to be no constraint in 
 limits = {
 	min = 0
 }
--- If using a numerically indexed table instead, you can do:
-limits = {0} -- Sets only the minimum limit
-limits = {nil, 100} -- Sets only the maximum limit
 ```
 
 ## Precision
