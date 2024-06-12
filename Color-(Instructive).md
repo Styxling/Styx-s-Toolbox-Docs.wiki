@@ -19,6 +19,7 @@ Delivers a Color3.
 	label = "Paint Color",
 	default = Color3.new(1, 0, 0)
 }
+```
 
 ## Properties
 type - The element type<br>
