@@ -1,21 +1,23 @@
 Delivers a string.
 
 ```lua
-Page:String(Data : TypeData) -- Constructor method of Page
+Page:String(Data : InputProperties) -- Returns an element class
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+Input Properties = {
 	label : string,
 	default :  string, -- Defaults to a blank string if no default value is provided.
 	limits : {min : number, max : number},
 	precision : number, -- optional
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
-	key : string -- optional
+	key : string, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#keys)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -52,5 +54,5 @@ str:Hide() -- Hides the UI
 str:Show() -- Shows the UI
 str:GetValue() -> string -- Gets the current value
 str:SetValue(value : string) -- Sets the current value
-str:GetValueChangedSignal(_function : (string, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+str:GetValueChangedSignal(_function : (string, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
