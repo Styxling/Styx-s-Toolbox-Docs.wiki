@@ -2,7 +2,7 @@ Delivers an array of instances. Unlike the [Selection element](https://github.co
 
 Right clicking on the UI sets your current selection as the value. Left clicking causes the current value, if one is present, to be selected.
 
-## Properties
+## Input Properties
 ```lua
 {
 	type : string,
@@ -15,6 +15,9 @@ Right clicking on the UI sets your current selection as the value. Left clicking
 	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
+[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
 _Note that you cannot use a whitelist and a blacklist at the same time. If both are given, only the whitelist will be used._
 
 ## Basic Example
@@ -66,13 +69,3 @@ Meanwhile in this example you'd be blacklisting the classes of Script, LocalScri
 
 ## onChange
 If using the onChange property, note that it will be run any time the value changes, even if the new value is the same as the old value, unless the number of items previously was zero and the number of items currently is zero. This was done to simplify code and prevent issues with lag for large selections.
-
-## Properties
-type - The element type<br>
-label - The display name of the element<br>
-[limits](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)#limits)<br>
-[whitelist](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)#whitelists-and-blacklists)<br>
-[blacklist](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)#whitelists-and-blacklists)<br>
-[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
-[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
-[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
