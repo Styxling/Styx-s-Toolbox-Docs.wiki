@@ -1,12 +1,11 @@
-If you want finer control over the UI the toolbox creates for you, such as the ability to set up multiple listeners for argument value changes or the ability to set the argument value from your tool, you'll want to go with the Constructive Method. Unlike the Instructive Method, this one is more involved.
+If you want finer control over the UI the toolbox creates for you, such as the ability to set up multiple listeners for element value changes or the ability to set the element value with your own code, you'll want to use the Constructive Method for UI building. Unlike the Instructive Method, this one is more involved with more text to write in exchange for much finer control.
 
-*Note that the Constructive Method documentation includes a page for the Frame argument type which allows for easy custom UI elements to be added to the generated interface.*
+*Note that the Constructive Method documentation includes a page for the Frame element type which allows for easy custom UI elements to be added to the generated interface. This note was added so you wouldn't miss it.*
 
 # Creating the UI
 To create a GUI for your tool (including the buttons on the main menu) you'll first need to require the module named [Interface found in the root folder of the plugin](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki#the-toolbox-structure). From there, you'll need to use the "new" constructor to create the UI:
 ```lua
-Interface.new(module : ModuleScript, code : {any}) -- The module argument must be the ModuleScript that is your tool, NOT what the ModuleScript returns when required. The code argument, however, is what your tool's module script returns
--- Note that a ModuleScript may only have ONE interface associated with it.
+Interface.new(module : ModuleScript, code : {any}) -- The module argument must be the ModuleScript that is your tool. The code argument is the table of functions returned by your tool's module.
 ```
 With a new interface created, you now can begin creating pages.
 
@@ -15,13 +14,13 @@ With a new interface created, you now can begin creating pages.
 
 
 # Adding Pages
-A page is where arguments are shown as editable properties. Pages are intended for use with a single function, however there are certainly cases where it makes sense for multiple functions to be run from a single page. Tools can have as many pages as you want.
+A page is where elements are shown as editable properties. Pages are intended for use with a single function, however there are certainly cases where it makes sense for multiple functions to be run from a single page. Tools can have as many pages as you want.
 
 To make a page, you'll use the addPage method of Interface:
 ```lua
 Interface:addPage(name : string, _function : string | (any) -> nil)
 ```
-Creates a new Page class of the given name. The _function can be a string (representing a function returned by your tool) or a function. If nothing is provided for the _function argument, no RUN button will be added. Though that may seem like a bad thing, the Button argument type exists to fill a similar purpose, allowing you to have multiple functions tied to a page.
+Creates a new Page class of the given name. The _function can be a string (representing a function returned by your tool) or a function. If nothing is provided for the _function argument, no RUN button will be added. Though that may seem like a bad thing, the Button element type exists to fill a similar purpose, allowing you to have multiple functions tied to a page.
 
 To get an existing page we only know the name of, Interface has a getPage method:
 ```lua
@@ -33,17 +32,17 @@ Interface:getPage(name : string)
 
 
 # Using Pages
-Pages are where you'll be doing the bulk of your work, as it's where you add argument type UI elements.
+Pages are where you'll be doing the bulk of your work, as it's where you add elements, aka input fields to your interface.
 
-## Adding Arguments To Pages
-Argument elements can be added in two ways: An element-specific constructor shown on the documentation pages linked below, or using a catch-all constructor that takes the name of the argument type as its first argument:
+## Adding Elements To Pages
+Elements can be added in two ways: A type-specific constructor shown on the documentation pages linked below, or using a catch-all constructor that takes the name of the element type as its first argument:
 ```lua
-Page:addArg(_type : string, Data : {any})
--- _type is the name of the argument type (EX: "String", "Color", "Dropdown")
+Page:NewElement(_type : string, Data : {any})
+-- _type is the name of the element type (EX: "String", "Color", "Dropdown")
 -- Data is a dictionary of properties. See the pages linked below for details regarding what properties each type requires.
 
 -- Example:
-local EntityName = Page:addArg("String", {
+local EntityName = Page:NewElement("String", {
 	label = "Entity Name",
 	default = "Bobert",
 	limits = {
@@ -91,18 +90,17 @@ An extremely useful method of Page that's allows you to do what the default RUN 
 ```lua
 Page:RunFunction(_function : string | (any) -> nil, ...)
 ```
-Runs the provided function. If _function is a string, it will run a function from the table returned by your tool of that name. When running a function via this method, all the return values of your argument UIs will be passed on to the function.
+Runs the provided function. If _function is a string, it will run a function from the table returned by your tool of that name. When running a function via this method, all the return values of your elements will be passed on to the function.
 
-The ... works differently depending on if your argument UIs use keys or not. If you DON'T use keys, any variables within ... will be tacked on to the end of the line of arguments passed from your argument UIs to _function. If you DO use keys, ... should instead only contain a single variable that is a dictionary containing key/value pairs you wish to override argument return values with. For example:
+The ... works differently depending on if your elements use keys or not. If you DON'T use keys, any variables within ... will be tacked on to the end of the line of values passed from your element to _function as arguments. If you DO use keys, ... should instead only contain a single variable that is a dictionary containing key/value pairs you wish to override element return values with. For example:
 ```lua
--- Let's say I have an argument that uses the key "Apples" that returns a number and an argument that uses the key "Bananas" that returns a string. The user has entered 7 for the apples argument and 10 for the bananas argument.
+-- Let's say I have an element that uses the key "Apples" that returns a number and an element that uses the key "Bananas" that returns a string. The user has entered 7 in the apples element and 10 in the bananas element.
 Page:RunFunction(ThisIsAFunction, {Apples = 4})
 -- This would do the following:
 ThisIsAFunction({
-	Apples = 4,
+	Apples = 4, -- Because we set Apples to equal 4 in our code, it overwrote the 7 returned by the apples element.
 	Bananas = 10
 })
--- Because we set Apples to equal 4 in our code, it overwrote the 7 returned by the apples argument.
 ```
 
 ## ShowRunButton
@@ -115,4 +113,4 @@ Shows the RUN button in the top-right corner of the page so long as the _functio
 ```lua
 Page:HideRunButton()
 ```
-Hides the RUN button in the top-right corner of the page. Note that if your page has a MouseClick argument type it will automatically hide the RUN button as the mouse will instead be what runs the _function associated with the page.
+Hides the RUN button in the top-right corner of the page. Note that if your page has a MouseClick element type it will automatically hide the RUN button as the mouse will instead be what runs the _function associated with the page.
