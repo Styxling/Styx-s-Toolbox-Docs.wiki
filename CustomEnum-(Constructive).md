@@ -45,5 +45,5 @@ dropdown:Hide() -- Hides the UI
 dropdown:Show() -- Shows the UI
 dropdown:GetValue() -> {Value : string, Id : number} -- Gets the current value
 dropdown:SetValue(value : string | number) -- Sets the current value
-dropdown:GetValueChangedSignal(_function : ({Value : string, Id : number}, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
+dropdown:GetValueChangedSignal(_function : ({Value : string, Id : number}, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
