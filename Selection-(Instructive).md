@@ -1,6 +1,6 @@
-Delivers an array of instances that are grabbed from the player's current selection when the function is executed. If you want users to set instances BEFORE running the function, use the [Instances argument type](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)).
+Delivers an array of instances that are grabbed from the player's current selection when the parent page's associated function is executed. If you want users to set instances BEFORE running the parent page's associated function, use the [Instances element](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Instances-(Instructive)).
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
@@ -22,7 +22,7 @@ Note that you cannot use a whitelist and a blacklist at the same time. If both a
 ```
 
 ## label
-Unlike with most other types, the label property is optional. Because there's no need for an interactive interface for this argument type, a TextLabel is created instead. If no label property is provided, the text displayed will be "_Gets current selection when run._" By setting the label property, you can control what text appears in the TextLabel.
+Unlike with most other types, the label property is optional. Because there's no need for an interactive interface for this element, a TextLabel is created instead. If no label property is provided, the text displayed will be "_Gets current selection when run._" By setting the label property, you can control what text appears in the TextLabel.
 
 ## maxItems
 Allows you to set the maximum number of items in the delivered table. As there is no option for setting a minimum number of items, it is on your tool to handle such cases.
