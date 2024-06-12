@@ -7,7 +7,7 @@ Delivers a dictionary with the minimum value, the maximum value, and a randomly 
 }
 ```
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
