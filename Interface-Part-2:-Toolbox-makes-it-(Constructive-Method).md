@@ -90,7 +90,7 @@ local EntityName = Page:NewElement("String", {
 Keys work identically to how they do in the [Instructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)
 
 ### metaData
-metaData works similarly to how it does in the [Instructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys), however it is used as a return argument for the GetValueChangedSignal method of various elements.
+metaData works similarly to how it does in the [Instructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys), however it is used as a return argument for the GetValueChangedSignal method of most elements. See each element's page above for details as to if this method exists and what exactly it returns.
 
 ## RunFunction
 An extremely useful method of Page that's allows you to do what the default RUN button on a page does.
