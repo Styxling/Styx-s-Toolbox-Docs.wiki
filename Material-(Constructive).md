@@ -3,7 +3,7 @@ Creates an [Enum element](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/E
 Delivers a Material (EnumItem).
 
 ```lua
-Page:Material(Data : InputProperties) -- Constructor method of Page
+Page:Material(Data : InputProperties) -- Returns an element class
 ```
 
 ## Input Properties
