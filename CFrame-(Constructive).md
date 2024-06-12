@@ -3,6 +3,7 @@ Delivers a CFrame value.
 ```lua
 Page:CFrame(Data : TypeData) -- Constructor method of Page
 ```
+_This element has the alias "Cframe" as an anti-frustration measure._
 
 ## TypeData
 ```lua
