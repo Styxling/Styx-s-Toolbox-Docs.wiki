@@ -12,7 +12,7 @@ If this element is used, the button to access the element's parent page will hav
 
 Using more than one of this element per function (page) is not recommended and will cause the toolbox to squawk at you.\*
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
@@ -35,4 +35,4 @@ Using more than one of this element per function (page) is not recommended and w
 ## onChange
 When the enabled status of the mouse is updated via the checkbox, the onChange function will be executed.
 
-\**It will put out a warning in the output box.*
+\**It will put out a warning in the Roblox Studio output box.*
