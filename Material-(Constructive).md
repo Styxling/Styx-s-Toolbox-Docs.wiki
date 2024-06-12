@@ -34,5 +34,5 @@ enum:Hide() -- Hides the UI
 enum:Show() -- Shows the UI
 enum:GetValue() -> EnumItem -- Gets the current value
 enum:SetValue(value : EnumItem | string) -- Sets the current value
-enum:GetValueChangedSignal(_function : (EnumItem, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
+enum:GetValueChangedSignal(_function : (EnumItem, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
