@@ -1,21 +1,23 @@
 Delivers a UDim2.
 
 ```lua
-Page:UDim2(Data : TypeData) -- Constructor method of Page
+Page:UDim2(Data : InputProperties) -- Returns an element class
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	default : UDim2, -- Anything not provided is replaced with a 0.
 	limits : {min : UDim2, max : UDim2}, -- optional
 	precision : {scale : number, offset : number}, -- optional
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
-	key : string -- optional
+	key : string, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#keys)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -89,5 +91,5 @@ udim2:Hide() -- Hides the UI
 udim2:Show() -- Shows the UI
 udim2:GetValue() -> UDim -- Gets the current value
 udim2:SetValue(value : UDim) -- Sets the current value
-udim2:GetValueChangedSignal(_function : (UDim, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+udim2:GetValueChangedSignal(_function : (UDim, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
