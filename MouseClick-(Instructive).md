@@ -6,7 +6,7 @@ Delivers a dictionary with the position, CFrame (matching normals), and RaycastR
 	raycastResult : RaycastResult
 }
 ```
-This element will create a checkbox in your interface labeled "Mouse Enabled" which will control if clicking the mouse on the viewport causes the associated tool function to be run or not. Because this causes your function to be run via mouse input, the RUN button on the function's interface will be hidden. It is recommended that you make the MouseClick argument the first in your list of arguments so that the "Enabled" checkbox appears at the top of the list of list of arguments. For extra clarity, consider using a [Line](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Line-(Instructive)) after.
+This element will create a checkbox in your interface labeled "Mouse Enabled" which will control if clicking the mouse on the viewport causes the associated tool function to be run or not. Because this causes your function to be run via mouse input, the RUN button on the function's interface will be hidden. It is recommended that you make the MouseClick element the first in your list of elements so that the "Enabled" checkbox appears at the top of the page. For extra clarity, consider using a [Line](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Line-(Instructive)) after.
 
 If this element is used, the button to access the element's parent page will have a blue asterisk before the name to indicate that the page's associated function is run via mouse input.
 
