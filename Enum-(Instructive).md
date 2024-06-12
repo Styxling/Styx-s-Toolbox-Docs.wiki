@@ -2,7 +2,7 @@ Returns an EnumItem.
 
 Creates a dropdown UI containing all EnumItems in a given Enum type. If you wish to constrict the options, consider using a Dropdown element and then converting the return value into an EnumItem.
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
@@ -14,6 +14,9 @@ Creates a dropdown UI containing all EnumItems in a given Enum type. If you wish
 	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
+[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -23,11 +26,3 @@ Creates a dropdown UI containing all EnumItems in a given Enum type. If you wish
 	default = "Default" -- This can also be an enum value such as Enum.RejectCharacterDeletions.Enabled.
 }
 ```
-
-## Properties
-type - The element type<br>
-label - The display name of the element<br>
-default - The default value of the element<br>
-[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
-[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
-[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
