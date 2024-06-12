@@ -15,9 +15,14 @@ Delivers a dictionary with the minimum value, the maximum value, and a randomly 
 	default : {min : Vector3, max : Vector3}, -- If a default value is missing, the value will default to 0. 
 	limits : {min : Vector3, max : Vector3}, -- optional
 	precision : number, -- optional
-	key : string -- optional
+	key : string, -- optional
+	onChange : (value : boolean, label : string, metaData : {any}) -> nil, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
+[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
