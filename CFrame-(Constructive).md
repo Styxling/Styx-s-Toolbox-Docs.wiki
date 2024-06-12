@@ -1,7 +1,7 @@
 Delivers a CFrame value.
 
 ```lua
-Page:CFrame(Data : InputProperties) -- Constructor method of Page
+Page:CFrame(Data : InputProperties) -- Returns an element class
 ```
 _This element has the alias "Cframe" as an anti-frustration measure._
 
