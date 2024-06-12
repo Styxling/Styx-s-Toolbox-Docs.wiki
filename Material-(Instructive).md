@@ -1,8 +1,8 @@
-Creates an [Enum element](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Enum-(Instructive)), setting the Enum argument type's "enum" property to Enum.Material.
+Creates an [Enum element](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Enum-(Instructive)), setting the Enum elements's "enum" input property to Enum.Material.
 
 Delivers a Material (EnumItem).
 
-## Properties
+## Input Properties
 ```lua
 {
 	type : string,
@@ -13,6 +13,9 @@ Delivers a Material (EnumItem).
 	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
+[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -22,11 +25,3 @@ Delivers a Material (EnumItem).
 	default = "SmoothPlastic" -- This can also be an enum value such as Enum.Material.Metal.
 }
 ```
-
-## Properties
-type - The element type<br>
-label - The display name of the element<br>
-default - The default value of the element<br>
-[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
-[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
-[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
