@@ -8,7 +8,7 @@ Delivers a dictionary with the minimum value, the maximum value, and a randomly 
 ```
 
 ```lua
-Page:MinMaxSlider(Data : InputProperties) -- Constructor method of Page
+Page:MinMaxSlider(Data : InputProperties) -- Returns an element class
 ```
 Unlike the MinMax element type, the MinMaxSlider element includes two sliders that allow the user to change the min and max values rather than text boxes.
 
