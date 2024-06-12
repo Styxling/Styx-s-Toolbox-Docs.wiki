@@ -1,12 +1,12 @@
 Delivers a BrickColor value.
 
 ```lua
-Page:BrickColor(Data : TypeData) -- Constructor method of Page
+Page:BrickColor(Data : InputProperties) -- Constructor method of Page
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	default : BrickColor | Color3, -- Defaults to BrickColor.White(),
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
