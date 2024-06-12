@@ -32,5 +32,5 @@ brickColor:Hide() -- Hides the UI
 brickColor:Show() -- Shows the UI
 brickColor:GetValue() -> BrickColor -- Gets the current value
 brickColor:SetValue(value : BrickColor | Color3) -- Sets the current value
-brickColor:GetValueChangedSignal(_function : (BrickColor, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
+brickColor:GetValueChangedSignal(_function : (BrickColor, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
