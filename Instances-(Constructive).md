@@ -75,6 +75,6 @@ inst:Hide() -- Hides the UI
 inst:Show() -- Shows the UI
 inst:GetValue() -> {Instance} -- Gets the current value
 inst:SetValue(value : {Instance}) -- Sets the current value
-inst:GetValueChangedSignal(_function : ({Instance}, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
+inst:GetValueChangedSignal(_function : ({Instance}, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
 _Note about the GetValueChangedSignal method_: It will fire any time the value changes, even if the new value is the same as the old value, unless the number of items previously was zero and the number of items currently is zero. This was done to simplify code and prevent issues with lag for large selections.
