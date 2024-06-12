@@ -1,7 +1,7 @@
 Delivers a boolean (true/false value).
 
 ```lua
-Page:Boolean(Data : InputProperties) -- Constructor method of Page
+Page:Boolean(Data : InputProperties) -- Returns an element class
 ```
 
 ## Input Properties
