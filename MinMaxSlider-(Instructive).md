@@ -6,9 +6,9 @@ Delivers a dictionary with the minimum value, the maximum value, and a randomly 
 	value : number
 }
 ```
-Unlike the MinMax argument type, the MinMaxSlider includes two sliders that allow the user to change the min and max values rather than text boxes.
+Unlike the MinMax element, the MinMaxSlider includes two sliders that allow the user to change the min and max values rather than text boxes.
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
@@ -16,9 +16,14 @@ Unlike the MinMax argument type, the MinMaxSlider includes two sliders that allo
 	default : {min : number, max : number} | number, -- If a value isn't provided, it will default to the min/max limit.
 	limits : {min : number, max : number},
 	precision : number, -- optional
-	key : string -- optional
+	key : string, -- optional
+	onChange : (value : boolean, label : string, metaData : {any}) -> nil, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
+[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -43,7 +48,7 @@ The delivered response for the above example, presuming the user did not enter a
 	value = ? -- Is randomly generated based on the min and max values
 }
 ```
-The limits are required for this type; if both min and max are not present, the system will throw an error and fail to load your tool!
+The limits are required for this element; if both min and max are not present, the system will throw an error and fail to load your tool!
 
 ## Default Value
 The default value should be a dictionary with the keys "min" and "max", however you can also enter a single number if you want the two to be equal:
