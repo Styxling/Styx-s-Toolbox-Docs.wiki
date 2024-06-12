@@ -7,9 +7,11 @@ Delivers an array of instances that are grabbed from the player's current select
 	label : string, -- optional
 	maxItems : number, -- optional; if not included, there is no limit to the number of items in the delivered array.
 	whitelist : {string}, -- optional
-	blacklist : {string} -- optional
+	blacklist : {string}, -- optional
+	key : string -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
 Note that you cannot use a whitelist and a blacklist at the same time. If both are given, only the whitelist will be used.
 
 ## Basic Example
