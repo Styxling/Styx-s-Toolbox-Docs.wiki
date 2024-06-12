@@ -1,23 +1,25 @@
-Delivers an array of instances. Unlike the [Selection argument type](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection-(Constructive)) which retrieves whatever the user has selected when they execute a function, this argument type allows for instances to be selected and saved in advance.
+Delivers an array of instances. Unlike the [Selection element](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Selection-(Constructive)) which retrieves whatever the user has selected when they execute a function, this element type allows for instances to be selected and saved in advance.
 
 Right clicking on the UI sets your current selection as the value. Left clicking causes the current value, if one is present, to be selected.
 
 ```lua
-Page:Instances(Data : TypeData) -- Constructor method of Page
+Page:Instances(Data : InputProperties) -- Returns an element class
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	limits : {min : number, max : number}, -- optional; if not included, there are no constraints on the number of items in the delivered array.
 	whitelist : {string}, -- optional
 	blacklist : {string} -- optional
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
-	key : string -- optional
+	key : string, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#keys)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 _Note that you cannot use a whitelist and a blacklist at the same time. If both are given, only the whitelist will be used._
 
 ## Basic Example
@@ -73,6 +75,6 @@ inst:Hide() -- Hides the UI
 inst:Show() -- Shows the UI
 inst:GetValue() -> {Instance} -- Gets the current value
 inst:SetValue(value : {Instance}) -- Sets the current value
-inst:GetValueChangedSignal(_function : ({Instance}, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+inst:GetValueChangedSignal(_function : ({Instance}, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
 ```
 _Note about the GetValueChangedSignal method_: It will fire any time the value changes, even if the new value is the same as the old value, unless the number of items previously was zero and the number of items currently is zero. This was done to simplify code and prevent issues with lag for large selections.
