@@ -1,6 +1,6 @@
-Creates a line in the interface. This argument type returns nothing and is purely cosmetic.
+Creates a line in the interface. This element is purely cosmetic and passes nothing to the parent page's associated function.
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string
