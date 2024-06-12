@@ -1,6 +1,6 @@
 Delivers a number.
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
@@ -8,9 +8,14 @@ Delivers a number.
 	default : number, -- If no default value is provided, this will default to 0.
 	limits : {min : number, max : number}, -- optional
 	precision : number, -- optional
-	key : string -- optional
+	key : string, -- optional
+	onChange : (value : boolean, label : string, metaData : {any}) -> nil, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
+[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
