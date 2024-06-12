@@ -75,3 +75,5 @@ The simpler of the two methods that trades functionality for simplicity. For esp
 
 ### [The Constructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Constructive-Method))
 This method allows for far more complex UIs. The toolbox will still do some of the heavy lifting, creating the interface elements and handling some of their behavior, but you get far more control over said behavior. This comes at the cost of some additional complexity and being more involved.
+
+***Examples have been places near the tops of the above two pages. These examples will create the exact same interface, however they use the respective page's method of creating UIs.***
