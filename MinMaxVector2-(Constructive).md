@@ -8,21 +8,23 @@ Delivers a dictionary with the minimum value, the maximum value, and a randomly 
 ```
 
 ```lua
-Page:MinMaxVector2(Data : TypeData) -- Constructor method of Page
+Page:MinMaxVector2(Data : InputProperties) -- Returns an element class
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	default : {min : Vector2, max : Vector2}, -- Values not provided default to 0
 	limits : {min : Vector2, max : Vector2}, -- optional
 	precision : number, -- optional
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
-	key : string -- optional
+	key : string, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#keys)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -107,5 +109,5 @@ minmaxV2:Hide() -- Hides the UI
 minmaxV2:Show() -- Shows the UI
 minmaxV2:GetValue() -> {min : Vector2, max : Vector2, value : Vector2} -- Gets the current value
 minmaxV2:SetValue(value : {min : Vector2, max : Vector2}) -- Sets the current value. You can omit "min" or "max" to only change the other's value
-minmaxV2:GetValueChangedSignal(_function : ({min : Vector2, max : Vector2, value : Vector2}, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+minmaxV2:GetValueChangedSignal(_function : ({min : Vector2, max : Vector2, value : Vector2}, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metaData table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
 ```
