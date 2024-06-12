@@ -40,7 +40,7 @@ If you don't want the default run button, you may remove it by adding the noRunB
 }
 ```
 ___
-# Elementss
+# Elements
 In order for the toolbox to build your UI, it needs to know what data to send to a function. This is where the "elements" table comes in.
 
 Check each element type's page to know what input properties must be provided and what properties are optional. There's a lot you can do with these elements, such as setting limits to many number-based types or minimum/maximum length for a string element. 
