@@ -109,5 +109,5 @@ minmaxV2:Hide() -- Hides the UI
 minmaxV2:Show() -- Shows the UI
 minmaxV2:GetValue() -> {min : Vector2, max : Vector2, value : Vector2} -- Gets the current value
 minmaxV2:SetValue(value : {min : Vector2, max : Vector2}) -- Sets the current value. You can omit "min" or "max" to only change the other's value
-minmaxV2:GetValueChangedSignal(_function : ({min : Vector2, max : Vector2, value : Vector2}, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metaData table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
+minmaxV2:GetValueChangedSignal(_function : ({min : Vector2, max : Vector2, value : Vector2}, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metaData table if one exists for the element.
 ```
