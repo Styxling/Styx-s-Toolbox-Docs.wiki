@@ -1,13 +1,13 @@
 Delivers a CFrame value.
 
 ```lua
-Page:CFrame(Data : TypeData) -- Constructor method of Page
+Page:CFrame(Data : InputProperties) -- Constructor method of Page
 ```
 _This element has the alias "Cframe" as an anti-frustration measure._
 
-## TypeData
+## InputProperties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	default : CFrame | Vector3, -- If no default value is provided, this will default to CFrame.new(0, 0, 0)
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
