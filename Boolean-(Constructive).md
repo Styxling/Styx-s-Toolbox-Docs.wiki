@@ -10,7 +10,6 @@ InputProperties = {
 	label : string,
 	default : boolean, -- Defaults to false
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
 	key : string, -- optional
 	metaData : {any} -- optional
 }
@@ -33,5 +32,5 @@ bool:Hide() -- Hides the UI
 bool:Show() -- Shows the UI
 bool:GetValue() -> boolean -- Gets the current value
 bool:SetValue(value : boolean) -- Sets the current value
-bool:GetValueChangedSignal(_function : (boolean, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metaData table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
+bool:GetValueChangedSignal(_function : (boolean, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metaData table if one exists for the element.
 ```
