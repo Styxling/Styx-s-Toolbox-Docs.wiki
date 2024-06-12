@@ -1,10 +1,10 @@
 Returns a TextLabel.
 
-Outputs are semi-cosmetic elements that allow for instructions, notes, or any other text of your choice to appear in your tool's interface. Unlike the Label element, this element passes its own TextLabel object as an argument to the parent page's associated function, allowing you to change the text to provide feedback to the user without using print statements. If you rather no argument be passed while accepting the loss of the ability to edit the text, give the [Label argument type](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Label-(Instructive)) a go.
+Outputs are semi-cosmetic elements that allow for instructions, notes, or any other text of your choice to appear in your tool's interface. Unlike the Label element, this element passes its own TextLabel object as an argument to the parent page's associated function, allowing you to change the text to provide feedback to the user without using print statements. If you rather no argument be passed while accepting the loss of the ability to edit the text, give the [Label element](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Label-(Instructive)) a go.
 
 When changing the TextLabel's text, the toolbox will automatically resize the frame to fit the text.
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
