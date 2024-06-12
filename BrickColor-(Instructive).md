@@ -1,6 +1,6 @@
 Delivers a BrickColor value.
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
@@ -11,6 +11,9 @@ Delivers a BrickColor value.
 	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
+[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -20,11 +23,3 @@ Delivers a BrickColor value.
 	default = BrickColor.new("Tr. Medi. reddish violet") -- If this is instead a Color3 value, it will get converted into the closest BrickColor value
 }
 ```
-
-## Properties
-type - The element type<br>
-label - The display name of the element<br>
-default - The default value of the element<br>
-[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
-[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
-[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
