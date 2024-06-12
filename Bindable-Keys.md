@@ -1,5 +1,10 @@
 Note: Much of this page only came to be because I, in my infinite wisdom, didn't realize until much later that you could get the plugin class from any script other than the top level script of the plugin. Because of this, this page has been removed from the original flow of the guide and instead serves as documentation for myself as some parts of the toolbox still require it.
 
+If you stumbled your way here and are wondering how to get the plugin object from any script within a plugin, here's how you do it:
+```lua
+local plugin = script:FindFirstAncestorWhichIsA("Plugin")
+```
+
 ***
 
 When invoking the toolbox's BindableFunction, the first argument passed will ALWAYS be a string which tells the PluginCore script what to do.
