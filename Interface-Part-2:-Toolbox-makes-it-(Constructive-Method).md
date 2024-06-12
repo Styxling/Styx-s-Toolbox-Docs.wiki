@@ -2,6 +2,52 @@ If you want finer control over the UI the toolbox creates for you, such as the a
 
 *Note that the Constructive Method documentation includes a page for the Frame element type which allows for easy custom UI elements to be added to the generated interface. This note was added so you wouldn't miss it.*
 
+# Basic Example
+<details>
+<summary>Click to expand</summary>
+
+```lua
+
+local tool = {}
+
+function tool.SaySomething(something : string)
+	print(something)
+end
+
+function tool.SaySomethingALot(something : string, times : number)
+	for i=1, times do
+		print(something)
+	end
+end
+
+local InterfaceModule = require(script.Parent.Parent:WaitForChild("Interface"))
+local Interface = InterfaceModule.new(script, tool)
+
+local Page_SaySomething = Interface:addPage("Say Something", tool.SaySomething)
+Page_SaySomething:String({
+	label = "Input",
+	default = "Something" -- I'm hilarious
+})
+
+local Page_SaySomethingALot = Interface:addPage("Say Something A Lot", tool.SaySomethingALot)
+Page_SaySomethingALot:String({
+	label = "Input",
+	default = "Something A Lot" -- I'm hilarious
+})
+Page_SaySomethingALot:Number({
+	label = "Number",
+	default = 5,
+	limits = {
+		min = 1,
+		-- no maximum
+	}
+})
+
+return tool
+```
+
+</details>
+
 # Creating the UI
 To create a GUI for your tool (including the buttons on the main menu) you'll first need to require the module named [Interface found in the root folder of the plugin](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki#the-toolbox-structure). From there, you'll need to use the "new" constructor to create the UI:
 ```lua
