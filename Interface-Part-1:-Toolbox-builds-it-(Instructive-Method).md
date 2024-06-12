@@ -4,6 +4,63 @@ To start, create a table inside the value returned by your module named "GUI". I
 
 _There's an example at the bottom of the page to help illustrate how everything fits together._
 
+# Basic Example
+<details>
+<summary>Click to expand</summary>
+
+```lua
+local tool = {}
+
+function tool.SaySomething(something : string)
+	print(something)
+end
+
+function tool.SaySomethingALot(something : string, times : number)
+	for i=1, times do
+		print(something)
+	end
+end
+
+tool.GUI = {
+	{ -- Page
+		label = "Say Something",
+		_function = "SaySomething", -- This can be the name of a function within "tool" since "tool" is returned by the module
+		elements = {
+			{
+				type = "String",
+				label = "Input",
+				default = "Something" -- I'm hilarious
+			}
+		}
+	},
+	
+	{ -- Page
+		label = "Say Something A Lot",
+		_function = tool.SaySomethingALot,
+		elements = {
+			{
+				type = "String",
+				label = "Input",
+				default = "Something A Lot" -- I'm hilarious
+			},
+			{
+				type = "Number",
+				label = "Number",
+				default = 5,
+				limits = {
+					min = 1,
+					-- no maximum
+				}
+			}
+		}
+	},
+}
+
+return tool
+```
+
+</details>
+
 # The basics
 For each function you want your tool to have, create a new table inside the GUI table. It needs to contain 3 pieces of data: The text to display in the interface, the function in the tool (This can also be a string. EX: function module.Main() -> "Main") and a table containing element information. Each element type has its own required pieces of data and has its own page in this wiki, but we'll be using the "Number" type for this example.
 ```lua
@@ -142,7 +199,7 @@ Example:
 metaData = {id = 1} -- metaData can be set to anything you want, not just a table
 ```
 
-# General Example
+# Another Example
 ```lua
 local Plugin = {}
 Plugin.GUI = {
