@@ -81,5 +81,5 @@ minmax:Hide() -- Hides the UI
 minmax:Show() -- Shows the UI
 minmax:GetValue() -> {min : number, max : number, value : number} -- Gets the current value
 minmax:SetValue(value : {min : number, max : number}) -- Sets the current value. You can omit "min" or "max" to only change the other's value
-minmax:GetValueChangedSignal(_function : ({min : number, max : number, value : number}, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
+minmax:GetValueChangedSignal(_function : ({min : number, max : number, value : number}, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
