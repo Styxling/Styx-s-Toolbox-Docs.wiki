@@ -1,18 +1,20 @@
-Delivers the name of a MaterialVariant found in the current Roblox file/place or a blank string. The system will automatically add and remove buttons from the dropown selector for MaterialVariants as they're inserted/removed from MaterialService. If the currently selected variant is deleted, the system will return to the default value of "\<None\>" which returns a blank string.
+Delivers the name of a MaterialVariant found in the current Roblox file/place, or a blank string. The system will automatically add and remove buttons in the dropdown selector for MaterialVariants as they're inserted/removed from MaterialService. If the currently selected variant is deleted, the system will return to the default value of "\<None\>" which returns a blank string.
 
 ```lua
-Page:MaterialVariant(Data : TypeData) -- Constructor method of Page
+Page:MaterialVariant(Data : InputProperties) -- Returns an element class
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
-	key : string -- optional
+	key : string, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#keys)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -28,5 +30,5 @@ variant:Hide() -- Hides the UI
 variant:Show() -- Shows the UI
 variant:GetValue() -> string -- Gets the current value
 variant:SetValue(value : string | MaterialVariant) -- Sets the current value
-variant:GetValueChangedSignal(_function : (string, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+variant:GetValueChangedSignal(_function : (string, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
 ```
