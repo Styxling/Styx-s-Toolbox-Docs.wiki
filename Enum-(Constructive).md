@@ -3,7 +3,7 @@ Returns an EnumItem.
 Creates a dropdown UI containing all EnumItems in a given Enum type. If you wish to constrict the options, consider using a Dropdown element and then converting the return value into an EnumItem.
 
 ```lua
-Page:Enum(Data : InputProperties) -- Method of Page
+Page:Enum(Data : InputProperties) -- Returns an enum element class
 ```
 
 ## Input Properties
