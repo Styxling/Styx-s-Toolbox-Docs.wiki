@@ -10,22 +10,24 @@ Delivers a dictionary:
 Value is equal to a string from the provided values property while Id is that string's placement in said table.
 
 ```lua
-Page:Dropdown(Data : TypeData) -- Constructor method of Page
+Page:Dropdown(Data : InputProperties) -- Constructor method of Page
 -- or
-Page:CustomEnum(Data : TypeData) -- Constructor method of Page
+Page:CustomEnum(Data : InputProperties) -- Constructor method of Page
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	values : {string},
 	default : string | number, -- If no default value is provided, the value defaults to the first item in the values table.
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
-	key : string -- optional
+	key : string, -- optional
+	metaData : {any} -- optional; used as one of the responses from the GetValueChangedSignal method
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#keys)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -43,5 +45,5 @@ dropdown:Hide() -- Hides the UI
 dropdown:Show() -- Shows the UI
 dropdown:GetValue() -> {Value : string, Id : number} -- Gets the current value
 dropdown:SetValue(value : string | number) -- Sets the current value
-dropdown:GetValueChangedSignal(_function : ({Value : string, Id : number}, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+dropdown:GetValueChangedSignal(_function : ({Value : string, Id : number}, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
 ```
