@@ -1,15 +1,20 @@
 Delivers a string.
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
 	label : string,
 	default : string, -- Defaults to a blank string if no default value is provided.
 	limits : {min : number, max : number}, -- optional
-	key : string -- optional
+	key : string, -- optional
+	onChange : (value : boolean, label : string, metaData : {any}) -> nil, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)<br>
+[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -38,4 +43,6 @@ You can also set limits to a number to set the max (min will default to 0):
 ```lua
 limits = 128
 ```
-<b>Note that there is always an absolute minimum character count of 0; the minimum value you set cannot be lower than 0.</b>
+<b>Notes:</b><br>
+- There is always an absolute minimum character count of 0; the minimum value you set cannot be lower than 0.<br>
+- If the default value is shorter that the minimum length or longer than the maximum length, the toolbox will put a warning into the Roblox Studio output box. This is because left clicking on the element's label resets the user's input to the default value provided in the input properties.
