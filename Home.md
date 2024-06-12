@@ -9,17 +9,14 @@ There are several more components to creating tools to cover. First we'll be cov
 
 The toolbox loads addon content from other plugins, allowing you to store your addon content as a local plugin or publish it for others to use.
 
-To create an addon plugin, do the following:
+To create a new addon plugin, do the following:
 1. In the toolbox plugin widget, navigate to the settings (gear icon in the upper left corner of the main menu) and scroll to the bottom. 
-2. You'll find a button labeled "Spawn Template" which will create a template plugin and template tool for you. _It is important that you use the template as it contains vital code and attributes that the toolbox needs to find your addons._
-3. Create your tools. (We'll be skipping this for the moment)
-4. Test your tools. (once again, we're skipping this for the moment)
-5. Publish the addon plugin or save it as a local plugin. Upon publishing/saving it, its contents automatically be added to the toolbox. _If you don't know how to publish a plugin, [here's a link to the official Roblox guide on it!](https://create.roblox.com/docs/studio/plugins)_
+2. You'll find a button labeled "Create Template" which will create a template plugin and template tool for you. _It is important that you use the template as it contains vital code and attributes that the toolbox needs to find your addons._
 
 ## Addon Plugin Structure
 ```lua
 Top-Level Folder
-	PluginCore : Script		-- A script that is best left alone, other than being renamed. Don't edit the code within! It also has the attribute ToolboxEnabled which is what the toolbox checks for to find valid addons.
+	PluginCore : Script		-- You may rename this script, but don't edit the code within it. Do not remove or edit any attributes found on the script.
 		Utils : Folder 		-- Contains modules utilized by tools
 		Tools : Folder		-- Stores your addon's tools
 ```
@@ -48,7 +45,7 @@ Top-Level Plugin Object
 Your addon's tools will be moved into the toolbox's tools folder, as will the addon's utils be moved into the toolbox's utils folder. This will all happen before your tool modules have require() used to get their contents, so rest assured that the utils will be in the proper place before that happens.
 
 ## The Content of a Tool Module
-Your module will need to return a set of functions. **To be crystal clear: these must be FUNCTIONS, not methods.** The toolbox cannot work _directly_ with custom classes.
+Your module will need to return a set of functions. **To be crystal clear: these must be FUNCTIONS, not methods.** The toolbox cannot work _directly_ with custom classes. If you're unfamiliar with the differences between functions and methods, click [here](https://create.roblox.com/docs/luau/functions).
 
 If your tool doesn't need to be active at all times (EX: your tool does things via you clicking in the workspace, but you'd rather it not do that if you have another tool open) you'll want your tool to have the following functions:
 ```lua
