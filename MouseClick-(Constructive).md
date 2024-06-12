@@ -8,24 +8,26 @@ Delivers a dictionary with the position, CFrame (matching normals), and RaycastR
 ```
 
 ```lua
-Page:MouseClick(Data : TypeData) -- Constructor method of Page
+Page:MouseClick(Data : InputProperties) -- Returns an element class
 ```
 
-This argument type will create a checkbox in your interface simply labeled "Enabled" which will control if clicking the mouse on the viewport causes the associated tool function to be run or not. Because this causes your function to be run via mouse input, the RUN button on the function's interface will not be available. It is recommended that you make the MouseClick argument the first in your list of arguments so that the "Enabled" checkbox appears at the top of the list of list of arguments. For extra clarity, consider using a [Line](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Line-(Constructive)) after.
+This element creates a boolean element on your page labeled "Mouse Enabled" which will control if clicking the mouse on the viewport causes the associated tool function to be run or not. Because this causes your function to be run via mouse input, the RUN button on the function's interface will be hidden. It is recommended that you make the MouseClick element the first in your list of elements so that the "Enabled" checkbox appears at the top of the page. For extra clarity, consider using a [Line](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Line-(Instructive)) after.
 
-If this argument type is used, the button to access the argument value input screen will have a blue asterisk before the name to indicate that the function is run via mouse input.
+If this element is used, the button to access the element's parent page will have a blue asterisk before the name to indicate that the page's associated function is run via mouse input.
 
-Using more than one of this argument type per function (page) is not recommended.
+Using more than one of this element per page is not recommended and will cause the toolbox to squawk at you.\*
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
-	key : string -- optional
+	key : string, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#keys)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -40,5 +42,7 @@ mouse:Show() -- Shows the UI
 mouse:GetValue() -> {position : Vector3, cframe : CFrame, raycastResult : RaycastResult} -- Gets the position and CFrame of where the mouse is hitting in the viewport, along with a raycastResult instance from the calculations. This method will return nil if the user has disabled the mouse click detector via the UI.
 mouse:GetValueIgnoreEnabled() -> {position : Vector3, cframe : CFrame, raycastResult : RaycastResult} -- The same as the GetValue method but this ignores if the user has disabled the mouse click detector or not; it will always return a result.
 mouse:SetEnabled(value : boolean) -- Sets if the mouse click detector is enabled or disabled.
-mouse:GetValueChangedSignal(_function : (boolean, string, {any}) -> nil) -- Sets up a custom listener that fires when the enabled status of the mouse click detector is changed. Sends the new enabled value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+mouse:GetValueChangedSignal(_function : (boolean, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the enabled status of the mouse click detector is changed. Sends the new enabled value, the element's label text, and the metadata table if one exists for the element.
 ```
+
+*_It will put out a warning in the Roblox Studio output box._
