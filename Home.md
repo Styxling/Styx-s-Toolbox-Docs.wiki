@@ -44,8 +44,8 @@ Top-Level Plugin Object
 ```
 Your addon's tools will be moved into the toolbox's tools folder, as will the addon's utils be moved into the toolbox's utils folder. This will all happen before your tool modules have require() used to get their contents, so rest assured that the utils will be in the proper place before that happens.
 
-## The Content of a Tool Module
-Your module will need to return a set of functions. **To be crystal clear: these must be FUNCTIONS, not methods.** The toolbox cannot work _directly_ with custom classes. If you're unfamiliar with the differences between functions and methods, click [here](https://create.roblox.com/docs/luau/functions).
+# Tools
+Tools are ModuleScripts that return a table of functions. **To be crystal clear: these must be FUNCTIONS, not methods.** The toolbox cannot work _directly_ with custom classes. If you're unfamiliar with the differences between functions and methods, click [here](https://create.roblox.com/docs/luau/functions).
 
 If your tool doesn't need to be active at all times (EX: your tool does things via you clicking in the workspace, but you'd rather it not do that if you have another tool open) you'll want your tool to have the following functions:
 ```lua
@@ -62,7 +62,7 @@ return tool
 ```
 If the above functions don't exist, the toolbox simply won't run them, so if you don't have a need for them don't feel inclined to include them.
 
-If you want access to some useful helper functions and/or want your tool's actions to easily be recorded to ChangeHistoryService, pay the [The Built-In Util](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/The-built%E2%80%90in-Util) page a visit.
+If you want access to some useful helper functions and/or want your tool's actions to easily be recorded to ChangeHistoryService, pay the [Utility Modules](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Modules) page a visit.
 
 ## Your tool's interface.
 
