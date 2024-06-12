@@ -1,7 +1,7 @@
 Delivers a number.
 
 ```lua
-Page:Number(Data : InputProperties) -- Constructor method of Page
+Page:Number(Data : InputProperties) -- Returns an element class
 ```
 
 ## Input Properties
