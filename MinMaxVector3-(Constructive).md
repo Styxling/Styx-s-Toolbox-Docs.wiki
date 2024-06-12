@@ -8,12 +8,12 @@ Delivers a dictionary with the minimum value, the maximum value, and a randomly 
 ```
 
 ```lua
-Page:MinMaxVector3(Data : TypeData) -- Constructor method of Page
+Page:MinMaxVector3(Data : InputProperties) -- Returns an element class
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	default : {min : Vector3, max : Vector3}, -- Values not provided default to 0
 	limits : {min : Vector3, max : Vector3}, -- optional
@@ -110,5 +110,5 @@ minmaxV3:Hide() -- Hides the UI
 minmaxV3:Show() -- Shows the UI
 minmaxV3:GetValue() -> {min : Vector3, max : Vector3, value : Vector3} -- Gets the current value
 minmaxV3:SetValue(value : {min : Vector3, max : Vector3}) -- Sets the current value. You can omit "min" or "max" to only change the other's value
-minmaxV3:GetValueChangedSignal(_function : ({min : Vector3, max : Vector3, value : Vector3}, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+minmaxV3:GetValueChangedSignal(_function : ({min : Vector3, max : Vector3, value : Vector3}, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metaData table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
 ```
