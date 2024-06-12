@@ -9,9 +9,10 @@ Page:Header(Data : InputProperties) -- Returns an element class
 InputProperties = {
 	label : string,
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it. Unlike in the Instructive Method of UI building, headers in the Constructive Method can be nested
-	metaData : {any} -- optional; used as one of the responses from the GetValueChangedSignal method
+	metaData : {any} -- optional
 }
 ```
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
