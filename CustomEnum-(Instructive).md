@@ -9,7 +9,7 @@ Delivers a dictionary:
 ```
 Value is equal to a string from the provided values property while Id is that string's placement in said table.
 
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
