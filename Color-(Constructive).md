@@ -1,7 +1,7 @@
 Delivers a Color3 value.
 
 ```lua
-Page:Color(Data : InputProperties) -- Constructor method of Page
+Page:Color(Data : InputProperties) -- Returns an element class
 ```
 _This element has the alias "Color3" as an anti-frustration measure._
 
