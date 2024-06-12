@@ -6,7 +6,9 @@ Delivers a BrickColor value.
 	type : string,
 	label : string,
 	default : BrickColor | Color3, -- Defaults to BrickColor.White()
-	key : string -- optional
+	key : string, -- optional
+	onChange : (value : boolean, label : string, metaData : {any}) -> nil, -- optional
+	metaData : {any} -- optional
 }
 ```
 
@@ -17,3 +19,8 @@ Delivers a BrickColor value.
 	label = "Truss Color",
 	default = BrickColor.new("Tr. Medi. reddish violet") -- If this is instead a Color3 value, it will get converted into the closest BrickColor value
 }
+
+## Properties
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)
+[onChange](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#onchange)
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#metadata)
