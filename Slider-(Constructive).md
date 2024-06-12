@@ -1,21 +1,23 @@
-Delivers a number. Unlike a Number argument type, this one has a slider as part of its UI and MUST have limits set in its properties.
+Delivers a number. Unlike a Number element, this one has a slider as part of its UI and MUST have limits set in its input properties.
 
 ```lua
-Page:Slider(Data : TypeData) -- Constructor method of Page
+Page:Slider(Data : InputProperties) -- Returns an element class
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	default :  number, -- If no default value is provided, this will default to 0.
 	limits : {min : number, max : number},
 	precision : number, -- optional
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
-	key : string -- optional
+	key : string, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#keys)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -52,5 +54,5 @@ num:Hide() -- Hides the UI
 num:Show() -- Shows the UI
 num:GetValue() -> number -- Gets the current value
 num:SetValue(value : number) -- Sets the current value
-num:GetValueChangedSignal(_function : (number, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+num:GetValueChangedSignal(_function : (number, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
