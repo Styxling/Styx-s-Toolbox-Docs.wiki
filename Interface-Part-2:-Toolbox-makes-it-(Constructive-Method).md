@@ -84,6 +84,14 @@ local EntityName = Page:NewElement("String", {
 ### Other Types
 [Button](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Button-(Constructive)) <br>
 
+## Universal(ish) Element Input Properties
+
+### Keys
+Keys work identically to how they do in the [Instructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys)
+
+### metaData
+metaData works similarly to how it does in the [Instructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys), however it is used as a return argument for the GetValueChangedSignal method of various elements.
+
 ## RunFunction
 An extremely useful method of Page that's allows you to do what the default RUN button on a page does.
 
