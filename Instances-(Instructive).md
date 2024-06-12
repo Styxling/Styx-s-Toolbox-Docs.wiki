@@ -39,11 +39,9 @@ limits = {1, 10}
 
 -- Sets the minimum, but the maximum number of items is unbounded
 limits = {min = 3}
-limits = {3, nil}
 
 -- Sets the maximum, and the minimum number of items is zero as you cannot have negative numbers of instances
 limits = {max = 1}
-limits = {nil, 1}
 ```
 
 ## Whitelists and blacklists
