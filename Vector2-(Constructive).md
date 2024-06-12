@@ -1,20 +1,22 @@
 Delivers a Vector2.
 ```lua
-Page:Vector2(Data : TypeData) -- Constructor method of Page
+Page:Vector2(Data : InputProperties) -- Returns an element class
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	default : Vector2, -- Values not provided default to 0
 	limits : {min : Vector2, max : Vector2}, -- optional
 	precision : number, -- optional
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
-	metaData : {any}, -- optional; used as one of the responses from the GetValueChangedSignal method
-	key : string -- optional
+	key : string, -- optional
+	metaData : {any} -- optional
 }
 ```
+[key](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#keys)<br>
+[metaData](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method)#metadata)<br>
 
 ## Basic Example
 ```lua
@@ -84,5 +86,5 @@ V2:Hide() -- Hides the UI
 V2:Show() -- Shows the UI
 V2:GetValue() -> Vector2 -- Gets the current value
 V2:SetValue(value : Vector2) -- Sets the current value
-V2:GetValueChangedSignal(_function : (Vector2, string, {any}) -> nil) -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. As this is not a true listener, this cannot be disconnected.
+V2:GetValueChangedSignal(_function : (Vector2, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
