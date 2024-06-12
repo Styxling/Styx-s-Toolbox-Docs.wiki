@@ -33,5 +33,5 @@ cframe:Hide() -- Hides the UI
 cframe:Show() -- Shows the UI
 cframe:GetValue() -> CFrame -- Gets the current value
 cframe:SetValue(value : CFrame) -- Sets the current value
-cframe:GetValueChangedSignal(_function : (CFrame, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
+cframe:GetValueChangedSignal(_function : (CFrame, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
