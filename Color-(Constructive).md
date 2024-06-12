@@ -33,5 +33,5 @@ color:Hide() -- Hides the UI
 color:Show() -- Shows the UI
 color:GetValue() -> Color3 -- Gets the current value
 color:SetValue(value : Color3) -- Sets the current value
-color:GetValueChangedSignal(_function : (Color3, string, {any}) -> nil) : {_function : ()} -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element. This can be disconnected by using the Disconnect method on the returned table.
+color:GetValueChangedSignal(_function : (Color3, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
