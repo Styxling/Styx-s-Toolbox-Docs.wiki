@@ -71,6 +71,9 @@ function Util.SelectionBox(Color : Color3, Adornee : Instance, AutoVanish : bool
 	-- If AutoVanish is true, the SelectionBox will fade away and be destroyed after 1.5 seconds; intended to be use as a visual effect.
 	-- If you don't want to make the SelectionBox vanish right away, you can use Util.VanishEffect(SelectionBox) at your leisure.
 
+function Util.ShuffleTable(_table : {}, newRandom : Random | nil)
+	-- Randomizes a table given to it. If newRandom is nil, the util module will use its own Random instance.
+
 function Util.VanishEffect(Object : (Highlight | SelectionBox))
 	-- Makes a Highlight or SelectionBox vanish before it is destroyed.
 ```
