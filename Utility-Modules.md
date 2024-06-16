@@ -6,3 +6,4 @@ As of the time of writing, there are three included utility modules:
 1. [Main](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-Main)
 2. [RbxColorPicker](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-RbxColorPicker)
 3. [numberUtil](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-numberUtil)
+4. [Cursor](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-Cursor)
