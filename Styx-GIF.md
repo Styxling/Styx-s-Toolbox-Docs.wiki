@@ -12,6 +12,7 @@ Displays a pixel animation of Styxling's avatar lying on their side, judging you
 {
 	type : string,
 	scaleType : Enum.ScaleType -- Defaults to Enum.ScaleType.Fit. Crop or Stretch are pretty amusing too.
+	height : number, -- optional; if nil, this will default to 48
 }
 ```
 
@@ -25,7 +26,7 @@ Displays a pixel animation of Styxling's avatar lying on their side, judging you
 # StyxGIF (Constructive)
 ## Constructor
 ```lua
-Page:StyxGIF(Data : TypeData) -- Universal constructor method of Page
+Page:StyxGIF(Data : TypeData) -- Creates a new element
 ```
 
 ## TypeData
@@ -33,6 +34,7 @@ Page:StyxGIF(Data : TypeData) -- Universal constructor method of Page
 TypeData = {
 	label : string,
 	scaleType : Enum.ScaleType -- Defaults to Enum.ScaleType.Fit. Crop or Stretch are pretty amusing too.
+	height : number, -- optional; if nil, this will default to 48
 	header : any, -- optional; if set to an existing header, it will become a child of that type and be able to hidden by it
 	key : string -- optional
 }
@@ -48,5 +50,6 @@ Uses the Basic Example as reference
 ```lua
 styx:Hide() -- Hides the Styx
 styx:Show() -- Shows the Styx
-styx:SetValue() -- :)
+styx:SetHeight(height : number) -- Sets the height for the container in pixels.
+styx:SetValue(value : any) -- :)
 ```
