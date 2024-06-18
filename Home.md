@@ -14,7 +14,7 @@ To create a new addon plugin, do the following:
 2. You'll find a button labeled "Create Template" which will create a template plugin and template tool for you. _It is important that you use the template as it contains vital code and attributes that the toolbox needs to find your addons._
 
 ## Addon Plugin Structure
-```lua
+```
 Top-Level Folder
 	PluginCore : Script		-- You may rename this script, but don't edit the code within it. Do not remove or edit any attributes found on the script.
 		Utils : Folder 		-- Contains modules utilized by tools
