@@ -23,13 +23,13 @@ end
 local InterfaceModule = require(script.Parent.Parent:WaitForChild("Interface"))
 local Interface = InterfaceModule.new(script, tool)
 
-local Page_SaySomething = Interface:addPage("Say Something", tool.SaySomething)
+local Page_SaySomething = Interface:NewPage("Say Something", tool.SaySomething)
 Page_SaySomething:String({
 	label = "Input",
 	default = "Something" -- I'm hilarious
 })
 
-local Page_SaySomethingALot = Interface:addPage("Say Something A Lot", tool.SaySomethingALot)
+local Page_SaySomethingALot = Interface:NewPage("Say Something A Lot", tool.SaySomethingALot)
 Page_SaySomethingALot:String({
 	label = "Input",
 	default = "Something A Lot" -- I'm hilarious
@@ -62,15 +62,18 @@ With a new interface created, you now can begin creating pages.
 # Adding Pages
 A page is where elements are shown as editable properties. Pages are intended for use with a single function, however there are certainly cases where it makes sense for multiple functions to be run from a single page. Tools can have as many pages as you want.
 
-To make a page, you'll use the addPage method of Interface:
+To make a page, you'll use the NewPage method of Interface:
 ```lua
-Interface:addPage(name : string, _function : string | (any) -> nil)
+Interface:NewPage(name : string, _function : string | (any) -> nil) -- Returns a new page class
+
+-- Example:
+local page = Interface:NewPage("Main", tool.MainFunction)
 ```
 Creates a new Page class of the given name. The _function can be a string (representing a function returned by your tool) or a function. If nothing is provided for the _function argument, no RUN button will be added. Though that may seem like a bad thing, the Button element type exists to fill a similar purpose, allowing you to have multiple functions tied to a page.
 
 To get an existing page we only know the name of, Interface has a getPage method:
 ```lua
-Interface:getPage(name : string)
+Interface:getPage(name : string) -- Returns the page
 ```
 
 
@@ -138,6 +141,8 @@ Keys work identically to how they do in the [Instructive Method](https://github.
 ### metaData
 metaData works similarly to how it does in the [Instructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys), however it is used as a return argument for the GetValueChangedSignal method of most elements. See each element's page above for details as to if this method exists and what exactly it returns.
 
+# Other Methods of Page
+
 ## RunFunction
 An extremely useful method of Page that's allows you to do what the default RUN button on a page does.
 
@@ -168,6 +173,26 @@ Shows the RUN button in the top-right corner of the page so long as the _functio
 Page:HideRunButton()
 ```
 Hides the RUN button in the top-right corner of the page. Note that if your page has a MouseClick element type it will automatically hide the RUN button as the mouse will instead be what runs the _function associated with the page.
+
+## GetPacket
+```lua
+function Page:GetPacket(elements : {[string] : any}) : {[string] : any}}
+```
+Returns a dictionary. To get specific values with custom keys, send through a dictionary where the values are elements. Example:
+```lua
+Page:GetPacket({num = NumberElement, str = StringElement, inst = InstanceElement})
+```
+If no argument is passed to the GetPacket method, the method will instead get the values from all value-returning elements on your page, using their keys as the keys in the returned table.
+
+## GetArguments
+```lua
+function Page:GetArguments(elements : {[string] : any}) : Tuple
+```
+Returns a tuple of values from a table of elements. Example:
+```lua
+Page:GetPacket({NumberElement, StringElement, InstanceElement})
+```
+If no argument is passed to the GetPacket method, the method will instead get the values from all value-returning elements on your page.
 
 # Next Steps
 You may want to pass on by the [Utility Modules](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Modules) page, but otherwise you should be ready to [test your tool](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Testing-&-Publishing).
