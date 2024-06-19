@@ -176,7 +176,7 @@ Hides the RUN button in the top-right corner of the page. Note that if your page
 
 ## GetPacket
 ```lua
-function Page:GetPacket(elements : {[string] : any}) : {[string] : any}}
+function Page:GetPacket(elements : {[string] : any}) : {[string] : any}
 ```
 Returns a dictionary. To get specific values with custom keys, send through a dictionary where the values are elements. Example:
 ```lua
