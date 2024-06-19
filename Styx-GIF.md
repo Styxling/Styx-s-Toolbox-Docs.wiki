@@ -7,7 +7,7 @@ As a reward for your efforts, here's the documentation for a hidden argument typ
 Displays a pixel animation of Styxling's avatar lying on their side, judging you for your life choices.
 
 # StyxGIF (Instructive)
-## Input Types
+## Input Properties
 ```lua
 {
 	type : string,
@@ -26,12 +26,12 @@ Displays a pixel animation of Styxling's avatar lying on their side, judging you
 # StyxGIF (Constructive)
 ## Constructor
 ```lua
-Page:StyxGIF(Data : TypeData) -- Creates a new element
+Page:StyxGIF(Data : InputProperties) -- Creates a new element class
 ```
 
-## TypeData
+## Input Properties
 ```lua
-TypeData = {
+InputProperties = {
 	label : string,
 	scaleType : Enum.ScaleType -- Defaults to Enum.ScaleType.Fit. Crop or Stretch are pretty amusing too.
 	height : number, -- optional; if nil, this will default to 48
