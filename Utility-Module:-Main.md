@@ -11,6 +11,10 @@ function Util.GetCFrameFromRaycastResult(raycastResult : RaycastResult) : CFrame
 	-- Returns a CFrame based on the surface normal of a RaycastResult.
 	-- Useful for placing objects so that their orientation matches that of the surface they're being placed on.
 
+function Util.GetMaterialFromVariant(materialVariant : string) : (Enum.Material, MaterialVariant)
+	-- Gets a Material and MaterialVariant from a string.
+	-- Useful if you use the MaterialVariant element type and you want to make sure a BasePart's Material property is set to match the MaterialVariant property's BaseMaterial
+
 function Util.GetPercent(input : number, min : number, max : number) : number
 	-- Returns a clamped number between 0 and 1 that describes how far between the min and max the input is. 
 	-- For example, if input is 10, min is 0, and max is 20, the return value would be 0.5.
