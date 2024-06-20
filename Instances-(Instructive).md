@@ -7,7 +7,7 @@ Right clicking on the UI sets your current selection as the value. Left clicking
 {
 	type : string,
 	label : string,
-	limits : {min : number, max : number}, -- optional; if not included, there are no constraints on the number of items in the delivered array.
+	limits : {max : number}, -- optional; if not included, there are no constraints on the number of items in the delivered array.
 	whitelist : {string}, -- optional
 	blacklist : {string}, -- optional
 	key : string, -- optional
@@ -29,26 +29,7 @@ _Note that you cannot use a whitelist and a blacklist at the same time. If both 
 ```
 
 ## limits
-You can set a minimum and maximum number of items required via the limits property. Note that the user can always set zero items; it is up to your tool to handle that situation.
-
-There are a few ways you can enter limits:
-```lua
--- This would set both the minimum and maximum value to 5
-limits = 5 
-
--- Sets both the minimum and maximum values. Both examples below do the same thing
-limits = {
-	min = 1,
-	max = 10
-}
-limits = {1, 10}
-
--- Sets the minimum, but the maximum number of items is unbounded
-limits = {min = 3}
-
--- Sets the maximum, and the minimum number of items is zero as you cannot have negative numbers of instances
-limits = {max = 1}
-```
+You can set a minimum and maximum number of items required via the limits property. Note that the user can always set zero items; it is up to your tool to handle that situation. As such, the min value will be ignored.
 
 ## Whitelists and blacklists
 These lists are to be filled with strings for the various ClassNames or Super Classes you want to be whitelisted/blacklisted.
