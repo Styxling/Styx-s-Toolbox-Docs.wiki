@@ -7,7 +7,7 @@ Right clicking on the UI sets your current selection as the value. Left clicking
 {
 	type : string,
 	label : string,
-	limits : {max : number}, -- optional; if not included, there are no constraints on the number of items in the delivered array.
+	maxItems : number, -- optional; if not included, there are no constraints on the number of items in the delivered array.
 	whitelist : {string}, -- optional
 	blacklist : {string}, -- optional
 	key : string, -- optional
@@ -28,8 +28,8 @@ _Note that you cannot use a whitelist and a blacklist at the same time. If both 
 }
 ```
 
-## limits
-You can set a minimum and maximum number of items required via the limits property. Note that the user can always set zero items; it is up to your tool to handle that situation. As such, the min value will be ignored.
+## maxItems
+Allows you to set an upper limit to the number of instances that this element's value can hold.
 
 ## Whitelists and blacklists
 These lists are to be filled with strings for the various ClassNames or Super Classes you want to be whitelisted/blacklisted.
