@@ -13,7 +13,8 @@ function Util.GetCFrameFromRaycastResult(raycastResult : RaycastResult) : CFrame
 
 function Util.GetMaterialFromVariant(materialVariant : string) : (Enum.Material, MaterialVariant)
 	-- Gets a Material and MaterialVariant from a string.
-	-- Useful if you use the MaterialVariant element type and you want to make sure a BasePart's Material property is set to match the MaterialVariant property's BaseMaterial
+	-- Useful if you use the MaterialVariant element type and you want to make sure a BasePart's Material property is set to match the MaterialVariant property's BaseMaterial.
+	-- If an invalid MaterialVariant name is provided, both return values will be nil
 
 function Util.GetPercent(input : number, min : number, max : number) : number
 	-- Returns a clamped number between 0 and 1 that describes how far between the min and max the input is. 
