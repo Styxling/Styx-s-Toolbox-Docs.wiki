@@ -9,4 +9,6 @@ These are the included utility modules:
 4. [Cursor](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-Cursor)
 5. [MaterialSync](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-MaterialSync)
 6. [ColorSync](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-ColorSync)
-7. [Roact 1.4.4](https://github.com/Roblox/roact/releases)
+7. [Roact](https://github.com/Roblox/roact/releases)
+
+The Roact included in the toolbox is version 1.4.4.
