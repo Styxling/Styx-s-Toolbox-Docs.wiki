@@ -249,5 +249,24 @@ end
 return Plugin
 ```
 
+## Creating A New Widget
+Tools are allowed to have their own widget. This is achieved by adding the "widget" property to the top-level table and setting it to true. Example:
+```lua
+{
+	widget = true,
+	{
+		label = "A Function", 
+		_function = "Main", 
+		elements = {}
+	},
+	{
+		label = "Another Function", 
+		_function = "Main", 
+		elements = {}
+	},
+}
+```
+Also note that if multiple tools that use the mouse are open, mouse clicks will be detected by both tools. Therefor, it is recommended that you only create independent widgets for tools that do not use mouse inputs to execute functions.
+
 # Next Steps
 You may want to pass on by the [Utility Modules](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Modules) page, but otherwise you should be ready to [test your tool](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Testing-&-Publishing).
