@@ -199,13 +199,28 @@ Example:
 metaData = {id = 1} -- metaData can be set to anything you want, not just a table
 ```
 
-# Another Example
+## Creating A New Widget
+Tools are allowed to have their own widget. This is achieved by adding the "widget" property to the top-level table and setting it to true. See the Advanced Example below for an example that includes this.
+
+Note that if multiple tools that use the mouse are open, mouse clicks will be detected by both tools. Therefor, it is recommended that you only create independent widgets for tools that do not use mouse inputs to execute functions.
+
+# Advanced Example
+
+<details>
+<summary>Click to expand</summary>
+
 ```lua
 local Plugin = {}
+
+function Plugin.Add(num, num2)
+	print(num + num2)
+end
+
 Plugin.GUI = {
+	widget = true, -- This will tell the toolbox to make this tool have its own widget. Fancy!
 	{
 		label = "Add Two Numbers", 
-		_function = "Add", 
+		_function = Plugin.Add, -- If Plugin.Sub hasn't been declared yet, the page won't work correctly
 		elements = {
 			{
 				type = "Number",
@@ -222,51 +237,43 @@ Plugin.GUI = {
 
 	{
 		label = "Subtract Two Numbers", 
-		_function = Plugin.Sub, 
+		_function = "Sub", -- Using a string allows you to declare the function anywhere in this script.
 		elements = {
 			{
 				type = "Number",
 				label = "Number 1",
-				default = 3
+				default = 3,
+				key = "num_1"
 			},
 			{
 				type = "Number",
 				label = "Number 2",
-				default = 1
+				default = 1,
+				key = "num_2",
+				metaData = {
+					anything = "can be put here",
+					imANumber = true
+				},
+				onChange = function(value, name, metaData)
+					print(value)
+					print(name)
+					print("MetaData:")
+					for i, v in pairs(metaData) do
+						print(tostring(i).." = "..tostring(v))
+					end
+				end,
 			},
 		}
 	}
 }
 
-function Plugin.Add(num, num2)
-	print(num + num2)
-end
-
-function Plugin.Sub(num, num2)
-	print(num - num2)
+function Plugin.Sub(data)
+	print(data.num_1 - data.num_2)
 end
 
 return Plugin
 ```
-
-## Creating A New Widget
-Tools are allowed to have their own widget. This is achieved by adding the "widget" property to the top-level table and setting it to true. Example:
-```lua
-{
-	widget = true,
-	{
-		label = "A Function", 
-		_function = "Main", 
-		elements = {}
-	},
-	{
-		label = "Another Function", 
-		_function = "Main", 
-		elements = {}
-	},
-}
-```
-Also note that if multiple tools that use the mouse are open, mouse clicks will be detected by both tools. Therefor, it is recommended that you only create independent widgets for tools that do not use mouse inputs to execute functions.
+</details>
 
 # Next Steps
 You may want to pass on by the [Utility Modules](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Modules) page, but otherwise you should be ready to [test your tool](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Testing-&-Publishing).
