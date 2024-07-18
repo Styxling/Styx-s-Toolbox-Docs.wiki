@@ -55,13 +55,15 @@ function Util.NewStyxPart(Part : BasePart, CanCollide : boolean) : BasePart
 function Util.Random(Min : number, Max : number) : number
 	-- Unlike math.random() which returns an integer, this returns a number that can have up to three decimal places..
 
-function Util.Record(name : string, func : Function, ... : any) : any
+function Util.Record(name : string, func : Function, ... : any) : (boolean, string | any)
 	--[[ 
 		Does a ChangeHistoryService recording and wraps the provided function in a pcall before running it. 
 		If the toolbox's Unsafe Mode setting is enabled, the function will NOT be wrapped in a pcall and no 
 		recordings will be made to ChangeHistoryService.
 		The name is used in the text argument for ChangeHistoryService:TryBeginRecording(string)
 		Additional arguments passed will be sent to the provided function as arguments.
+		
+		Returns a boolean stating if the function ran without error or not, followed by either an error message (string) if it errored or what the executed function returned if the function ran successfully
 	]]
 function Util.Round(x : number, p : number) : number
 	-- Returns x but rounded based on p. P represents the nearest number divisible by to round to (EX: 10, 1, 0.1, 0.001, 0.0001)
