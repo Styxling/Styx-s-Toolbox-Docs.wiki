@@ -53,6 +53,14 @@ To create a GUI for your tool (including the buttons on the main menu) you'll fi
 ```lua
 Interface.new(module : ModuleScript, code : {any}) -- The module argument must be the ModuleScript that is your tool. The code argument is the table of functions returned by your tool's module.
 ```
+If you want your tool to have its very own studio widget, use the newWidget constructor instead:
+```lua
+Interface.newWidget(module : ModuleScript, code : {any}, dockWidgetPluginGuiInfo : DockWidgetPluginGuiInfo)
+-- Note that the DockWidgetPluginGuiInfo is optional, and that only the only properties that will be used from a provided DockWidgetPluginGuiInfo object are the FloatingXSize and FloatingYSize properties.
+--[[ 
+	Also note that if multiple tools that use the mouse are open, mouse clicks will be detected by both tools. 
+	Therefor, it is recommended that you only create independent widgets for tools that do not use mouse inputs to execute functions.
+```
 With a new interface created, you now can begin creating pages.
 
 
