@@ -35,13 +35,13 @@ function Util.MergeDictionaries(AddTo : {}, AddFrom : {}, canOverWrite : boolean
 	-- Returns AddTo.
 
 function Util.MinMaxRandom(Data : {min : number, max : number}) : number
-	-- Accepts a dictionary with the keys min and max. Returns a random double between the two. You can pass the dictionary sent by a MinMax element to this to receive a new random number.
+	-- Accepts a dictionary with the keys min and max. Returns a random double between the two. You can pass the dictionary sent by a MinMax element or a MinMaxSlider element to receive a new random number.
 
 function Util.MinMaxVector3Random(Data : {min : Vector3, max : Vector3}) : Vector3
-	-- Accepts a dictionary with the keys min and max which are both Vector3 values. Returns a Vector3 where each axis was randomly generated based on the same axis in the min and max values. You can pass the dictionary sent by a MinMaxVector3 element to this to receive a new random Vector3.
+	-- Accepts a dictionary with the keys min and max which are both Vector3 values. Returns a Vector3 where each axis was randomly generated based on the same axis in the min and max values. You can pass the dictionary sent by a MinMaxVector3 element to receive a new random Vector3.
 
 function Util.MinMaxVector2Random(Data : {min : Vector2, max : Vector2}) : Vector2
-	-- Accepts a dictionary with the keys min and max which are both Vector2 values. Returns a Vector3 where each axis was randomly generated based on the same axis in the min and max values. You can pass the dictionary sent by a MinMaxVector2 element to this to receive a new random Vector2.
+	-- Accepts a dictionary with the keys min and max which are both Vector2 values. Returns a Vector3 where each axis was randomly generated based on the same axis in the min and max values. You can pass the dictionary sent by a MinMaxVector2 element to receive a new random Vector2.
 
 function Util.MouseHit(mouse : PluginMouse, dontIgnoreWater : boolean) : RaycastResult?
 	-- Takes the plugin mouse as an argument. That can be gotten by any module by passing the string "mouse" to the BindableFunction named "Bindable" inside the PluginCore script.
