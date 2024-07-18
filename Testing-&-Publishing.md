@@ -6,7 +6,7 @@ The toolbox allows for temporary tools and util modules to be added from the set
 With your temporary tool added, go back to the toolbox's main menu. You'll find the temporary tool listed with the other tools.
 
 ## DoBeforeToolboxDestroys
-When destroying a test tool, the toolbox doesn't account for instances created by the tool that aren't inside the tool's known interface or the tool's module. To ensure all items are destroyed, you can add a function named "DoBeforeToolboxDestroys" to your tool's return table.
+When destroying a test tool, the toolbox doesn't account for instances created by the tool that aren't inside the tool's known interface or the tool's module. To ensure all items are destroyed, events are disconnected, and loops are ended, you can add a function named "DoBeforeToolboxDestroys" to your tool's return table.
 ```lua
 function tool.DoBeforeToolboxDestroys()
 -- Your custom cleanup code
