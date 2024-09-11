@@ -192,7 +192,7 @@ end
 When an element's stored value is changed (EX: the user changes a number) onChange will executed and have the element's new value, the element's name (label property), and the element's metaData property sent as arguments.
 
 ## metaData
-The metaData property is an optional additional property that can contain any information the user wishes. It is sent an element's onChange function when the function is one if the onChange property was set. It exists so that, if the element's label isn't specific enough to identify the source of the signal, your code can use the metaData to identify the source and know what to do with it.
+The metaData property is an optional additional property that can contain any information you want it to. It is sent an element's onChange function when the function is one if the onChange property was set. It exists so that, if the element's label isn't specific enough to identify the source of the signal, your code can use the metaData to identify the source and know what to do with it.
 
 Example:
 ```lua
@@ -220,7 +220,7 @@ Plugin.GUI = {
 	widget = true, -- This will tell the toolbox to make this tool have its own widget. Fancy!
 	{
 		label = "Add Two Numbers", 
-		_function = Plugin.Add, -- If Plugin.Sub hasn't been declared yet, the page won't work correctly
+		_function = Plugin.Add, -- If Plugin.Add hasn't been declared yet, the page won't work correctly
 		elements = {
 			{
 				type = "Number",
@@ -237,7 +237,7 @@ Plugin.GUI = {
 
 	{
 		label = "Subtract Two Numbers", 
-		_function = "Sub", -- Using a string allows you to declare the function anywhere in this script.
+		_function = "Sub", -- Using a string allows you to declare the function anywhere in the tool's top-level script, before or after the GUI table is created.
 		elements = {
 			{
 				type = "Number",
