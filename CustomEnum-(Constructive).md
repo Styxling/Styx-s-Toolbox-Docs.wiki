@@ -21,7 +21,7 @@ InputProperties = {
 	label : string,
 	values : {string},
 	default : string | number, -- If no default value is provided, the value defaults to the first item in the values table.
-	sortOrder : Enum.SortOrder, -- Defines if the order of the values will be displayed as they are in the table or in alphabetical order. Defaults to Enum.SortOrder.Name
+	sortOrder : Enum.SortOrder, -- optional; Defines if the order of the values will be displayed as they are in the table or in alphabetical order. Defaults to Enum.SortOrder.Name
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it
 	key : string, -- optional
 	metaData : {any} -- optional; used as one of the responses from the GetValueChangedSignal method
