@@ -1,6 +1,6 @@
 You're a rather nosy one, aren't you?
 
-![yeah, i'm judging you](https://lh3.googleusercontent.com/u/0/drive-viewer/AKGpihYwHN9ENqAms2EXHQGcOwlli9f1BQE6UesfOc4f4jB5IagUd_9cPWAwk8HXMg3-qud147V2Gw1u1mCeF-IBQnHBMgQ7IEmB-Q=w1163-h953)
+![yeah, i'm judging you](https://cdn.discordapp.com/attachments/796079610932232253/1283219115904991232/tinystyx.gif?ex=66e2326e&is=66e0e0ee&hm=9707d479b77f4024d5474a2091089933630f6db016b16eaa73954e69f2b03783&)
 
 As a reward for your efforts, here's the documentation for a hidden argument type. This type doesn't return anything and is purely cosmetic.
 
