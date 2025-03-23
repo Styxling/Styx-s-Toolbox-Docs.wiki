@@ -10,7 +10,7 @@ There are several more components to creating tools to cover. First we'll be cov
 The toolbox loads addon content from other plugins, allowing you to store your addon content as a local plugin or publish it for others to use.
 
 To create a new addon plugin, do the following:
-1. In the toolbox plugin widget, navigate to the settings (gear icon in the upper left corner of the main menu) and scroll to the bottom. 
+1. In the toolbox plugin widget, navigate to the settings by clicking on the gear icon in the upper left corner of the main menu.
 2. You'll find a button labeled "Create Template" which will create a template plugin and template tool for you. _It is important that you use the template as it contains vital code and attributes that the toolbox needs to find your addons._
 
 ## Addon Plugin Structure
