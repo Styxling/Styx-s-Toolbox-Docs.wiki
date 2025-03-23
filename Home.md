@@ -75,7 +75,7 @@ If you want the toolbox to have an active hand in building/managing your UI, the
 ### [The Instructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method))
 The simpler of the two methods that trades functionality for simplicity. For especially simple tools where you only need the user to input a few variables then press "GO", this is probably the method you'll want to use.
 
-### [The Constructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-builds-it-(Constructive-Method))
+### [The Constructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-2:-Toolbox-makes-it-(Constructive-Method))
 This method allows for far more complex UIs. The toolbox will still do some of the heavy lifting, creating the interface elements and handling some of their behavior, but you get far more control over said behavior. This comes at the cost of some additional complexity and being more involved.
 
 ***Examples have been placed near the top of the above two pages. These examples will create the exact same interface, however they use the respective page's method of creating UIs.***
