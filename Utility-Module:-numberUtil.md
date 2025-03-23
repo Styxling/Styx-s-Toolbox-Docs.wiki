@@ -6,7 +6,6 @@ script.Parent.Parent.Utils.numberUtil
 ```
 
 A module used by all number-related interfaces for managing clamping and precision (rounding).
-Because of that, this may be a bit less useful to you.
 
 ## Functions:
 ```lua
