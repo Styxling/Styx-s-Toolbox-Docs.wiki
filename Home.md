@@ -4,6 +4,8 @@ Styx's Toolbox, simply referred to as the toolbox for the rest of the documentat
 
 This wiki serves to guide you through the process of creating custom tools for Styx's Toolbox. I'm extremely proud of the toolbox and hope that you'll find creating your own additions to it to be an easy process once learned.
 
+_Please take note of the navigation list on the right._
+
 # Creating a plugin to house addon content.
 There are several more components to creating tools to cover. First we'll be covering the baseline knowledge you'll need for making tools.
 
@@ -45,7 +47,7 @@ Top-Level Plugin Object
 Your addon's tools will be moved into the toolbox's tools folder, as will the addon's utils be moved into the toolbox's utils folder. This will all happen before your tool modules have require() used to get their contents, so rest assured that the utils will be in the proper place before that happens.
 
 # Tools
-Tools are ModuleScripts that return a table of functions. **To be crystal clear: these must be FUNCTIONS, not methods.** The toolbox cannot work _directly_ with custom classes. If you're unfamiliar with the differences between [function and methods](https://create.roblox.com/docs/luau/functions).
+Tools are ModuleScripts that return a table of functions. **To be crystal clear: these must be FUNCTIONS, not methods.** The toolbox cannot work _directly_ with custom classes. If you're unfamiliar with the differences between function and methods, [click here to learn about them](https://create.roblox.com/docs/luau/functions).
 
 If your tool doesn't need to be active at all times (EX: your tool does things via you clicking in the workspace, but you'd rather it not do that if you have another tool open) you'll want your tool to have the following functions:
 ```lua
