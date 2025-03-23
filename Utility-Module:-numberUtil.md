@@ -46,3 +46,17 @@ function numberUtil:clamp(x : number) : number
 		-- 2. x is constrained between the min and max values. If only the max exists, x will have no minimum value. If only the min exists, x will have no maximum value. If neither min or max exist, no constraining happens. 
 	-- x post-calculations is then returned.
 ```
+
+## Class Example
+```lua
+numberUtil = require(script.Parent.Parent.Utils.numberUtil)
+newNum = numberUtil.new(0, 10, 0.1)
+print(newNum:clamp(6.12314)) --> prints 6.1
+print(newNum:clamp(-1.74574)) --> prints 0
+
+newNum.min = -10
+print(newNum:clamp(-3.7857)) --> prints -3.8
+
+newNum.precision = 0.2
+print(newNum:clamp(-2.14)) --> prints -2.2
+```
