@@ -30,11 +30,11 @@ Page_SaySomething:String({
 })
 
 local Page_SaySomethingALot = Interface:NewPage("Say Something A Lot", tool.SaySomethingALot)
-Page_SaySomethingALot:String({
+local str = Page_SaySomethingALot:String({
 	label = "Input",
 	default = "Something A Lot" -- I'm hilarious
 })
-Page_SaySomethingALot:Number({
+local num = Page_SaySomethingALot:Number({
 	label = "Number",
 	default = 5,
 	limits = {
