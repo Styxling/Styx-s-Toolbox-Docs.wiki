@@ -24,7 +24,7 @@ function Util.GetPercent(input : number, min : number, max : number) : number
 function Util.Highlight(Color : Color3, Adornee : Instance, AutoVanish : boolean) : Highlight
 	-- Creates a Highlight object with the given color. Adornee can be nil.
 	-- If AutoVanish is true, the highlight will fade away and be destroyed after 1.5 seconds; intended to be use as a visual effect.
-	-- If you don't want to make the Highlight vanish right away, you can use Util.VanishHighlight(Highlight) at your leisure.
+	-- If you don't want to make the Highlight vanish right away, you can use Util.VanishEffect(Highlight) at your leisure.
 
 function Util.Lerp(A : number, B : number, T : number) : number
 	-- Lerps between A and B based on T which is a number between 0 and 1.
@@ -87,6 +87,6 @@ function Util.SelectionBox(Color : Color3, Adornee : Instance, AutoVanish : bool
 function Util.ShuffleTable(_table : {}, newRandom : Random | nil)
 	-- Randomizes a table given to it. If newRandom is nil, the util module will use its own Random instance.
 
-function Util.VanishHighlight(Object : (Highlight | SelectionBox))
+function Util.VanishEffect(Object : (Highlight | SelectionBox))
 	-- Makes a Highlight or SelectionBox vanish before it is destroyed.
 ```
