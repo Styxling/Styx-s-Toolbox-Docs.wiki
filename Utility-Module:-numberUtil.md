@@ -1,11 +1,10 @@
 # numberUtil
+A module used by all number-related interfaces for managing clamping and precision (rounding).
 
 To access from your tool's top-level module:
 ```lua
 script.Parent.Parent.Utils.numberUtil
 ```
-
-A module used by all number-related interfaces for managing clamping and precision (rounding).
 
 ## Functions:
 ```lua
