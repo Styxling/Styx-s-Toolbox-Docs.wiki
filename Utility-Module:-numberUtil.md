@@ -20,11 +20,16 @@ function numberUtil.getNumbersFromString(_string : string) : {number}
 	--	Input: "7,-9, --2"			Output: {7, -9} -- The double dashes confuse the function, so it'll end up ignoring them and the numbers tied to them
 	--	Input: "1, 6.5.4"			Output: {1} -- This also trips up the system a bit because tonumber("6.5.4") returns nil
 
-function Number.getMinMax(v1 : number, v2 : number) : {min : number, max : number}
+function numberUtil.getMinMax(v1 : number, v2 : number) : {min : number, max : number}
 	-- Figures out which number is the max and which is the min then returns the result as a dictionary.
 
+function numberUtil.round(x : number, precision : number) : number
+	-- Returns x but rounded based on p. P represents the nearest number divisible by to round to (EX: 10, 1, 0.1, 0.001, 0.0001)
+	-- This means that if p is 0.2 and x is 10.578 it will return 10.6.
+	-- Note that floating point errors may occur.
+
 -- Class constructor:
-function Number.new(min : number, max : number, precision : number)
+function numberUtil.new(min : number, max : number, precision : number)
 	-- Creates a new number class for clamping values.
 	-- All arguments are optional and will only be applied when using the clamp method below if they exist.
 	-- To change the min, max, and precision values of the class post-creation, the property names are exactly as they appear in the function arguments.
@@ -34,7 +39,7 @@ function Number.new(min : number, max : number, precision : number)
 
 ## Methods
 ```lua
-function Number:clamp(x : number) : number
+function numberUtil:clamp(x : number) : number
 	-- Method of the number class detailed in the above section.
 	-- x is passed through two calculations:
 		-- 1. x is rounded based on the precision number. If the precision number is 1, x will be rounded to the nearest integer. If the precision is 0.1, x will be rounded to the nearest number divisible by 0.1. If the precision is 0.02, x will be rounded to the nearest number divisible by 0.02.
