@@ -32,7 +32,7 @@ IconColor : Color3		-- The ImageColor tint of the icon
 
 ## The Toolbox Structure
 
-You'll need a basic idea of the structure of the toolbox so you can access things like the plugin mouse.
+You'll need a basic idea of the structure of the toolbox so you can access utility modules and the interface system.
 The structure is as follows:
 ```lua
 Top-Level Plugin Object
