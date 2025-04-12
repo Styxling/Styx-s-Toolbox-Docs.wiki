@@ -37,7 +37,7 @@ IconColor : Color3		-- The ImageColor tint of the icon
 You'll need a basic idea of the structure of the toolbox so you can access utility modules and the interface system.
 The structure is as follows:
 ```lua
-Top-Level Plugin Object
+TOOLBOX : Folder
 	Utils : Folder 			-- Contains modules utilized by tools
 		Main : ModuleScript 	-- The primary included util module. Documentation is linked below and to the right of this page
 	Tools : Folder			-- Stores all toolbox tools, including addon tools
