@@ -1,8 +1,8 @@
 # Cursor
 
-To access from your tool's top-level module:
+To access:
 ```lua
-script.Parent.Parent.Utils.Cursor
+local Util = require(script:FindFirstAncestor("TOOLBOX").Utils.Cursor)
 ```
 
 Creates a part that tracks mouse movement and shows the mouse's hit position through raycasting. The part can be two shapes, "ball" or "stick", with "stick" adhering to the normal of the surface it's on.
