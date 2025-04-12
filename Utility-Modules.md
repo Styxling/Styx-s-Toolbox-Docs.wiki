@@ -11,4 +11,4 @@ These are the included utility modules:
 6. [ColorSync](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Utility-Module:-ColorSync)
 7. [Roact](https://github.com/Roblox/roact/releases)
 
-The Roact included in the toolbox is version 1.4.4.
+_The Roact included in the toolbox is version 1.4.4._
