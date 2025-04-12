@@ -1,8 +1,8 @@
 # RbxColorPicker
 
-To access from your tool's top-level module:
+To access:
 ```lua
-script.Parent.Parent.Utils.RbxColorPicker
+local Util = require(script:FindFirstAncestor("TOOLBOX").Utils.RbxColorPicker)
 ```
 
 This is a custom-made color picker designed to be as similar as possible to Roblox's but with a few extra bells and whistles.
