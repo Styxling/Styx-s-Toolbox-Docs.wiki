@@ -1,8 +1,8 @@
 # ColorSync
 
-To access from your tool's top-level module:
+To access:
 ```lua
-script.Parent.Parent.Utils.ColorSync
+local Util = require(script:FindFirstAncestor("TOOLBOX").Utils.ColorSync)
 ```
 
 Allows Color and BrickColor elements to correct each other when changed.
