@@ -1,9 +1,9 @@
 # numberUtil
 A module used by all number-related interfaces for managing clamping and precision (rounding).
 
-To access from your tool's top-level module:
+To access:
 ```lua
-script.Parent.Parent.Utils.numberUtil
+local Util = require(script:FindFirstAncestor("TOOLBOX").Utils.numberUtil)
 ```
 
 ## Functions:
