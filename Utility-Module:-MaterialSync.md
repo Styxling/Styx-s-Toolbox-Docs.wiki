@@ -1,8 +1,8 @@
 # MaterialSync
 
-To access from your tool's top-level module:
+To access:
 ```lua
-script.Parent.Parent.Utils.MaterialSync
+local Util = require(script:FindFirstAncestor("TOOLBOX").Utils.MaterialSync)
 ```
 
 Allows Material and MaterialVariant elements to correct each other when changed. If the MaterialVariant element is updated, the Material element will have its value changed to match the MaterialVariant object's base material. If the Material element is updated, the MaterialVariant object will have its value reset if the MaterialVariant's base material is different from the Material element's output.
