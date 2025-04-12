@@ -1,8 +1,8 @@
 # Main
 
-To access from your tool's top-level module:
+To access:
 ```lua
-script.Parent.Parent.Utils.Main
+local Util = require(script:FindFirstAncestor("TOOLBOX").Utils.Main)
 ```
 
 The main function you'll need to know about is the "Record" function.
