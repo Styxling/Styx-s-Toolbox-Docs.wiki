@@ -51,15 +51,25 @@ Tools are ModuleScripts that return a table of functions. **To be crystal clear:
 
 If your tool doesn't need to be active at all times (EX: your tool does things via you clicking in the workspace, but you'd rather it not do that if you have another tool open) you'll want your tool to have the following functions:
 ```lua
+-- NOTE: All functions here are optional; if they aren't included, the toolbox just won't try to run them.
 local tool = {}
-function tool.Activate() -- The toolbox will run this when it brings up your tool's UI
+function tool.Activate() -- Runs when your tool is selected
 	-- Does something
 end
 				
-function tool.Deactivate() -- The toolbox will run this when it closes up your tool's UI
+function tool.Deactivate() -- Runs when your tool is closed
 	-- Undoes something
 end
-	
+
+function tool.UpdateUIColors() -- Runs when the toolbox detects that the user has switched their studio theme
+	-- Recolor some stuff
+	-- Use settings().Studio.Theme:GetColor(Enum.StudioStyleGuideColor) to get a color from the theme
+end
+
+function tool.DoBeforeToolboxDestroys() -- Only used if the tool is loaded as a temp tool. Runs when the temp tool is destroyed
+	-- Your custom cleanup code
+end
+
 return tool
 ```
 If the above functions don't exist, the toolbox simply won't run them, so if you don't have a need for them don't feel inclined to include them.
