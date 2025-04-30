@@ -54,63 +54,21 @@ By using multiple buttons, you can run several different functions from one page
 ## color & textColor
 color sets the background color of the button. textColor sets the text's color.
 
-## Extending Functionality
-You can set up your own listeners by accessing the Button property of the return value from the constructor. You can even replicate the behavior of the _function property if you utilize Page's methods.
-
-Let's start with a basic example of this expanded functionality:
-```lua
--- Assume a variable named "Page" exists
-local newButton = Page:Button({
-	text = "Explode World",
-	color = Color3.new(1, 0, 0)
-})
-
-newButton.Button.Activated:Connect(function() -- You can also use the usual MouseButton1Down or whatever other methods of TextButton that you want since you're directly referencing a TextButton
-	newButton.Text = "KABOOM!"
-	for i=1, 3 do
-		newButton.TextColor3 = Color3.new(1, 0, 0)
-		newButton.TextColor3 = Color3.new(1, 1, 1)
-		task.wait(0.2)
-		newButton.TextColor3 = Color3.new(1, 1, 1)
-		newButton.TextColor3 = Color3.new(1, 0, 0)
-		task.wait(0.2)
-	end
-	newButton.Text = "Explode World"
-end)
-```
-
-Time for another example that will this time replicate the behavior of the _function property:
-```lua
--- Assume a variable named "Page" exists
-local newButton = Page:Button({
-	text = "Run Function"
-})
-
-newButton.Button.Activated:Connect(function()
-	Page:RunFunction(Page.module.Run)
-	-- Page.module is equal to the return value of your tool's module.
-	-- Page.module.Run is therefor equal to a function named "Run"
-
-	-- By using the RunFunction method, we have the toolbox gather the return values from all elements on the page and pass them on to Page.module.Run
-end)
-
--- This example works the exact same way as setting the button up like:
-local newButton = Page:Button({
-	text = "Run Function",
-	_function = "Run"
-})
-```
-
 ## Methods
 Uses the Basic Example as reference
 ```lua
 button:Hide() -- Hides the UI
 button:Show() -- Shows the UI
-button:SetFunction(_function : () -> nil | nil) -- Sets the function run by clicking the button to whatever you want. You can set it to nil to make the button do nothing.
-button:GetFunction() : () -> nil -- Gets the function that'll be run by clicking the button if one has been set.
-button:SetBackgroundColor(color : Color3) -- Sets the button's background color
-button:SetTextColor(textColor : Color3) -- Sets the button's text color
-button:GetText() : string -- Gets the button's text
+button:SetFunction(_function : (any) -> nil | nil) -- Sets the function run by clicking the button to whatever you want. You can set it to nil to make the button do nothing.
+button:GetFunction() : (any) -> nil -- Gets the function that'll be run by clicking the button if one has been set.
+
+button:SetBackgroundColor(backgroundColor : Color3) -- Sets the button's background color
 button:SetText(text : string) -- Sets the button's text
-button:GetValueChangedSignal(_function : (boolean, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the button's text is changed. Sends the new value, the element's label text, and the metaData table if one exists for the element.
+button:SetTextColor(textColor : Color3) -- Sets the button's text color
+
+button:GetBackgroundColor() : Color3 -- Gets the button's background color
+button:GetText() : string -- Gets the button's text
+button:GetTextColor() : Color3 -- Gets the button's text color
+
+button:GetValueChangedSignal(_function : (string, string, {any}, string) -> nil,) : RBXScriptConnection -- Sets up a custom listener that fires when the button's Text, TextColor3, BackgroundColor3, or Function is changed. Sends the new value, the element's label text, the metaData if any exists for the element, and the name of the property that changed.
 ```
