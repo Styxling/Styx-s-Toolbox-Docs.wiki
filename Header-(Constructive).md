@@ -9,6 +9,7 @@ Page:Header(Data : InputProperties) -- Returns an element class
 InputProperties = {
 	label : string,
 	header : any, -- optional; if set to an existing header, this element will become a child of that header and be able to hidden by it. Unlike in the Instructive Method of UI building, headers in the Constructive Method can be nested
+	expanded : boolean, -- optional; if set to false, the header will have its children elements hidden by default. Default value is true
 	metaData : {any} -- optional
 }
 ```
@@ -26,6 +27,8 @@ Uses the Basic Example as reference
 ```lua
 header:Hide() -- Hides the header and its children
 header:Show() -- Shows the header and its children
+header:Collapse() -- Collapses the header (hiding child elements)
+header:Expand() -- Expands the header (showing child elements that are not individually hidden)
 header:GetText() -> string -- Gets the current text on the header
 header:SetText(value : string) -- Sets the header's text
 header:GetValueChangedSignal(_function : (string, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the header's text is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
