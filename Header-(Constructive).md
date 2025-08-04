@@ -25,11 +25,15 @@ local header = Page:Header({
 ## Methods
 Uses the Basic Example as reference
 ```lua
+-- Actions
 header:Hide() -- Hides the header and its children
 header:Show() -- Shows the header and its children
 header:Collapse() -- Collapses the header (hiding child elements)
 header:Expand() -- Expands the header (showing child elements that are not individually hidden)
 header:GetText() -> string -- Gets the current text on the header
 header:SetText(value : string) -- Sets the header's text
+
+-- Listeners
+header:OnExpandChanged(_function : (boolean) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires whenever the element is expanded or collapsed. Passes along a boolean that is true if the element is expanded and false if the element is collapsed.
 header:GetValueChangedSignal(_function : (string, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the header's text is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
