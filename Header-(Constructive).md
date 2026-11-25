@@ -17,8 +17,15 @@ InputProperties = {
 
 ## Basic Example
 ```lua
-local header = Page:Header({
+local example_header = Page:Header({
 	label = "Properties"
+})
+```
+To set another element's header as the example header above, simply use the header property:
+```lua
+local color = Page:Color({
+	label = "Color3",
+	header = example_header
 })
 ```
 
