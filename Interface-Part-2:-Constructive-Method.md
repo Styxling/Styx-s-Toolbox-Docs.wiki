@@ -149,6 +149,10 @@ Keys work identically to how they do in the [Instructive Method](https://github.
 ### metaData
 metaData works similarly to how it does in the [Instructive Method](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Interface-Part-1:-Toolbox-builds-it-(Instructive-Method)#keys), however it is used as a return argument for the GetValueChangedSignal method of most elements. See each element's page above for details as to if this method exists and what exactly it returns.
 
+### header
+In order to place an element within a header's list of elements it can hide, the header itself can be passed along as the value of the optional "header" property.
+To see code examples, visit the [Header](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/Header-(Constructive)) page.
+
 # Other Methods of Page
 
 ## RunFunction
