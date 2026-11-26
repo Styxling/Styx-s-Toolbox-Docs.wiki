@@ -1,6 +1,7 @@
 Returns an EnumItem.
 
-Creates a dropdown UI containing all EnumItems in a given Enum type. If you wish to constrict the options, consider using a Dropdown element and then converting the return value into an EnumItem.
+Creates a dropdown UI containing all EnumItems in a given Enum type. If you wish to constrict the options, consider using a [Dropdown](https://github.com/Styxling/Styx-s-Toolbox-Docs/wiki/CustomEnum-(Constructive)) element and then converting the return value into an EnumItem.
+(https://create.roblox.com/docs/reference/engine/datatypes/Enum)[https://create.roblox.com/docs/reference/engine/datatypes/Enum]
 
 ```lua
 Page:Enum(Data : InputProperties) -- Returns an element class
@@ -23,7 +24,7 @@ InputProperties = {
 ## Basic Example
 ```lua
 local enum = Page:Enum({
-	label = "Direction",
+	label = "Reject Char Deletions",
 	enum = Enum.RejectCharacterDeletions, -- This has the items "Enabled", "Disabled", and "Default"
 	default = "Disabled" -- This can also be an enum value such as Enum.RejectCharacterDeletions.Enabled.
 })
@@ -36,5 +37,7 @@ enum:Hide() -- Hides the UI
 enum:Show() -- Shows the UI
 enum:GetValue() -> EnumItem -- Gets the current value
 enum:SetValue(value : EnumItem | string) -- Sets the current value
+enum:SetSortOrder(Enum.SortOrder) -- Sets the SortOrder property of the dropdown's UIListLayout
+enum:SetMaxItemsDisplayed(number) -- Sets the maxItemsDisplayed property
 enum:GetValueChangedSignal(_function : (EnumItem, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
