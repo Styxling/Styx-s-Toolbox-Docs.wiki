@@ -30,5 +30,7 @@ variant:Hide() -- Hides the UI
 variant:Show() -- Shows the UI
 variant:GetValue() -> string -- Gets the current value
 variant:SetValue(value : string | MaterialVariant) -- Sets the current value
+variant:SetSortOrder(Enum.SortOrder) -- Sets the SortOrder property of the dropdown's UIListLayout
+variant:SetMaxItemsDisplayed(number) -- Sets the maxItemsDisplayed property
 variant:GetValueChangedSignal(_function : (string, string, {any}) -> nil) : RBXScriptConnection -- Sets up a custom listener that fires when the value is changed. Sends the new value, the element's label text, and the metadata table if one exists for the element.
 ```
